@@ -1,0 +1,135 @@
+{
+  "id": "09",
+  "slug": "audio",
+  "title": "语音与音频智能",
+  "summary": "语音与音频的声学表示、语音识别、说话人分离、语音合成与实时语音交互。",
+  "requires": [
+    "04",
+    "07"
+  ],
+  "scope": [
+    "声学特征与频谱",
+    "自动语音识别 ASR",
+    "说话人分离与音频分类",
+    "文本到语音 TTS",
+    "神经音频编解码与实时对话"
+  ],
+  "sections": [
+    {
+      "id": "courses",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Hugging Face 音频课程",
+          "url": "https://huggingface.co/learn/audio-course/zh-CN/chapter0/introduction",
+          "type": "课程",
+          "lang": "中",
+          "note": "官方中文课 · 频谱、分类、ASR 与 TTS"
+        },
+        {
+          "title": "Stanford CS224S · Spoken Language Processing",
+          "url": "https://web.stanford.edu/class/cs224s/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 语音处理课程 · 大纲、讲义与作业"
+        },
+        {
+          "title": "Speech and Language Processing (3rd ed.)",
+          "url": "https://web.stanford.edu/~jurafsky/slp3/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Jurafsky 等 · 含声学特征、ASR 与 TTS"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "核心论文与原理",
+      "resources": [
+        {
+          "title": "Sequence Modeling With CTC",
+          "url": "https://distill.pub/2017/ctc/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Distill 2017 · CTC 序列对齐交互式图解"
+        },
+        {
+          "title": "wav2vec 2.0: Self-Supervised Learning of Speech Representations",
+          "url": "https://arxiv.org/abs/2006.11477",
+          "type": "论文",
+          "lang": "英",
+          "note": "Meta AI 2020 · 自监督语音表征学习"
+        },
+        {
+          "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "url": "https://arxiv.org/abs/2212.04356",
+          "type": "论文",
+          "lang": "英",
+          "note": "OpenAI 2022 · Whisper 大规模弱监督识别"
+        },
+        {
+          "title": "High Fidelity Neural Audio Compression (EnCodec)",
+          "url": "https://arxiv.org/abs/2210.13438",
+          "type": "论文",
+          "lang": "英",
+          "note": "Meta AI 2022 · 残差向量量化与音频编解码"
+        },
+        {
+          "title": "Moshi: A Speech-Text Foundation Model for Real-Time Dialogue",
+          "url": "https://arxiv.org/abs/2410.00037",
+          "type": "论文",
+          "lang": "英",
+          "note": "Kyutai 2024 · 全双工端到端实时语音模型"
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "开源实现、文档与基准",
+      "resources": [
+        {
+          "title": "TorchAudio 官方文档",
+          "url": "https://docs.pytorch.org/audio/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch 音频特征变换、加载与模型手册"
+        },
+        {
+          "title": "OpenAI Whisper",
+          "url": "https://github.com/openai/whisper",
+          "type": "代码",
+          "lang": "英",
+          "note": "多语言自动语音识别与翻译开源实现"
+        },
+        {
+          "title": "CosyVoice",
+          "url": "https://github.com/QwenAudio/CosyVoice",
+          "type": "代码",
+          "lang": "英",
+          "note": "阿里通义 · 多语言零样本与流式语音合成"
+        },
+        {
+          "title": "pyannote.audio",
+          "url": "https://github.com/pyannote/pyannote-audio",
+          "type": "代码",
+          "lang": "英",
+          "note": "开源说话人分离与语音活动检测工具库"
+        },
+        {
+          "title": "WebRTC Overview",
+          "url": "https://webrtc.org/getting-started/overview",
+          "type": "文档",
+          "lang": "英",
+          "note": "实时音视频采集、媒体流与低延迟传输文档"
+        },
+        {
+          "title": "LibriSpeech ASR Corpus",
+          "url": "https://www.openslr.org/12",
+          "type": "基准",
+          "lang": "英",
+          "note": "OpenSLR · 1000 小时英语语音识别经典语料"
+        }
+      ]
+    }
+  ]
+}

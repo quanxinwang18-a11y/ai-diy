@@ -1,0 +1,149 @@
+{
+  "id": "15",
+  "slug": "multimodal",
+  "title": "多模态智能",
+  "summary": "图文与音视频跨模态对齐、视觉语言模型架构、长文档与时空理解以及多模态幻觉与能力评测。",
+  "requires": [
+    "08",
+    "09",
+    "12"
+  ],
+  "scope": [
+    "图文对比学习",
+    "视觉语言模型 VLM",
+    "文档与空间定位",
+    "音视频跨模态对齐",
+    "多模态幻觉与基准评测"
+  ],
+  "sections": [
+    {
+      "id": "courses-articles",
+      "title": "课程与原理解析",
+      "resources": [
+        {
+          "title": "CMU 11-777 · Multimodal Machine Learning",
+          "url": "https://github.com/CMU-MultiComp-Lab/mmml-course",
+          "type": "课程",
+          "lang": "英",
+          "note": "CMU MultiComp Lab · 多模态表示、对齐与融合"
+        },
+        {
+          "title": "Stanford CS231n · Deep Learning for Computer Vision",
+          "url": "https://cs231n.stanford.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 视觉课 · 含图文对齐与视频理解讲义"
+        },
+        {
+          "title": "Hugging Face · 视觉语言模型详解",
+          "url": "https://huggingface.co/blog/zh/vlms",
+          "type": "文章",
+          "lang": "中",
+          "note": "官方中文长文 · VLM 编码、投影与训练架构"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "跨模态与 VLM 核心论文",
+      "resources": [
+        {
+          "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+          "url": "https://arxiv.org/abs/2103.00020",
+          "type": "论文",
+          "lang": "英",
+          "note": "OpenAI 2021 · 大规模图文对比学习与零样本"
+        },
+        {
+          "title": "Sigmoid Loss for Language Image Pre-Training (SigLIP)",
+          "url": "https://arxiv.org/abs/2303.15343",
+          "type": "论文",
+          "lang": "英",
+          "note": "Google 2023 · 成对 Sigmoid 视觉语言预训练"
+        },
+        {
+          "title": "Large-Scale Contrastive Language-Audio Pretraining (CLAP)",
+          "url": "https://arxiv.org/abs/2211.06687",
+          "type": "论文",
+          "lang": "英",
+          "note": "LAION 2023 · 文本与通用音频双塔对比表示"
+        },
+        {
+          "title": "BLIP-2: Bootstrapping Language-Image Pre-training",
+          "url": "https://arxiv.org/abs/2301.12597",
+          "type": "论文",
+          "lang": "英",
+          "note": "Salesforce 2023 · 冻结视觉与语言桥接"
+        },
+        {
+          "title": "Visual Instruction Tuning (LLaVA)",
+          "url": "https://arxiv.org/abs/2304.08485",
+          "type": "论文",
+          "lang": "英",
+          "note": "Liu 等 2023 · 两阶段视觉指令微调架构"
+        },
+        {
+          "title": "Qwen2.5-VL Technical Report",
+          "url": "https://arxiv.org/abs/2502.13923",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里通义 2025 · 动态分辨率、文档与长视频"
+        }
+      ]
+    },
+    {
+      "id": "code-docs",
+      "title": "开源实现与文档",
+      "resources": [
+        {
+          "title": "Qwen3-VL",
+          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "type": "代码",
+          "lang": "英",
+          "note": "阿里通义 · 2D 定位、长文档与视频理解示例集"
+        },
+        {
+          "title": "Hugging Face Transformers 中文文档",
+          "url": "https://huggingface.co/docs/transformers/zh/index",
+          "type": "文档",
+          "lang": "中",
+          "note": "官方中文文档 · 含 VLM、图像描述与 CLAP 接口"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "title": "评测框架与基准",
+      "resources": [
+        {
+          "title": "MMMU: Massive Multi-discipline Multimodal Understanding",
+          "url": "https://arxiv.org/abs/2311.16502",
+          "type": "基准",
+          "lang": "英",
+          "note": "CVPR 2024 · 大学学科与专业图表多模态基准"
+        },
+        {
+          "title": "POPE: Evaluating Object Hallucination in Large VLMs",
+          "url": "https://arxiv.org/abs/2305.10355",
+          "type": "基准",
+          "lang": "英",
+          "note": "EMNLP 2023 · 多模态物体幻觉系统评测方法"
+        },
+        {
+          "title": "Video-MME: Comprehensive Evaluation Benchmark for Video MLLMs",
+          "url": "https://arxiv.org/abs/2405.21075",
+          "type": "基准",
+          "lang": "英",
+          "note": "CVPR 2025 · 含多时长、字幕与音轨视频基准"
+        },
+        {
+          "title": "lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+          "type": "代码",
+          "lang": "英",
+          "note": "开源多模态大模型统一评测工具套件"
+        }
+      ]
+    }
+  ]
+}

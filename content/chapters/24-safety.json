@@ -1,0 +1,130 @@
+{
+  "id": "24",
+  "slug": "safety",
+  "title": "AI 安全、隐私与治理",
+  "summary": "AI 系统的威胁建模、红队测试、差分隐私、公平性评估、安全对齐与风险治理框架。",
+  "requires": [
+    "06",
+    "21",
+    "23"
+  ],
+  "scope": [
+    "系统安全与威胁建模",
+    "红队测试与对抗评估",
+    "差分隐私与数据溯源",
+    "公平性与分组偏差",
+    "安全对齐与前沿政策",
+    "风险治理与合规标准"
+  ],
+  "sections": [
+    {
+      "id": "security-and-redteaming",
+      "title": "系统安全与红队工具",
+      "resources": [
+        {
+          "title": "Google Secure AI Framework (SAIF)",
+          "url": "https://saif.google/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google · AI 系统组件安全边界与防护控制框架"
+        },
+        {
+          "title": "OWASP Top 10 for LLM Applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "type": "报告",
+          "lang": "英",
+          "note": "OWASP · 大模型提示注入、越权与数据泄露风险目录"
+        },
+        {
+          "title": "MITRE ATLAS",
+          "url": "https://atlas.mitre.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "MITRE · AI 系统对抗威胁战术、技术与案例库"
+        },
+        {
+          "title": "Microsoft PyRIT",
+          "url": "https://github.com/Azure/PyRIT",
+          "type": "代码",
+          "lang": "英",
+          "note": "Microsoft · 生成式 AI 自动化红队测试开源框架"
+        }
+      ]
+    },
+    {
+      "id": "privacy-and-fairness",
+      "title": "隐私、公平性与模型透明",
+      "resources": [
+        {
+          "title": "Programming Differential Privacy（中文版）",
+          "url": "https://programming-dp.com/cn/index.html",
+          "type": "教材",
+          "lang": "中",
+          "note": "Near & Abuah · 差分隐私理论与编程中文开源书"
+        },
+        {
+          "title": "Model Cards for Model Reporting",
+          "url": "https://arxiv.org/abs/1810.03993",
+          "type": "论文",
+          "lang": "英",
+          "note": "FAccT 2019 · 模型适用范围与评测披露"
+        },
+        {
+          "title": "Hugging Face Hub · Model Cards",
+          "url": "https://huggingface.co/docs/hub/model-cards",
+          "type": "文档",
+          "lang": "英",
+          "note": "Hugging Face · 模型卡规范、数据来源与评测元数据"
+        },
+        {
+          "title": "Fairlearn User Guide",
+          "url": "https://fairlearn.org/main/user_guide/index.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "Fairlearn · 群体公平性指标评估与偏差缓解工具"
+        },
+        {
+          "title": "Google 机器学习速成课 · 公平性",
+          "url": "https://developers.google.com/machine-learning/crash-course/fairness?hl=zh-cn",
+          "type": "课程",
+          "lang": "中",
+          "note": "Google · 机器学习偏差识别与分组评估中文模块"
+        }
+      ]
+    },
+    {
+      "id": "alignment-and-governance",
+      "title": "安全对齐与风险治理",
+      "resources": [
+        {
+          "title": "Constitutional AI: Harmlessness from AI Feedback",
+          "url": "https://arxiv.org/abs/2212.08073",
+          "type": "论文",
+          "lang": "英",
+          "note": "Anthropic 2022 · 原则驱动与 RLAIF 对齐"
+        },
+        {
+          "title": "Anthropic Responsible Scaling Policy (RSP)",
+          "url": "https://www.anthropic.com/responsible-scaling-policy",
+          "type": "报告",
+          "lang": "英",
+          "note": "Anthropic · 前沿模型能力阈值与安全等级政策"
+        },
+        {
+          "title": "NIST AI Risk Management Framework (AI RMF)",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "type": "报告",
+          "lang": "英",
+          "note": "NIST · 涵盖治理、映射、度量与管理的可信 AI 框架"
+        },
+        {
+          "title": "国家人工智能产业综合标准化体系建设指南（2024 版）",
+          "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2024/art_87c0ceb25bea473ea732ea4a6fb5e470.html",
+          "type": "报告",
+          "lang": "中",
+          "note": "工信部等四部门 2024 · 中国 AI 标准与安全治理"
+        }
+      ]
+    }
+  ]
+}

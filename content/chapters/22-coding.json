@@ -1,0 +1,143 @@
+{
+  "id": "22",
+  "slug": "coding",
+  "title": "AI 辅助软件工程",
+  "summary": "编码智能体的仓库上下文理解、工程环境治理、自动化测试验证、补丁基准与研发效能实证。",
+  "requires": [
+    "16",
+    "21"
+  ],
+  "scope": [
+    "软件测试与代码评审",
+    "仓库级上下文与检索",
+    "编码智能体与 ACI",
+    "工程环境与 CI 验证",
+    "代码生成与补丁基准",
+    "研发效率实证评估"
+  ],
+  "sections": [
+    {
+      "id": "courses-and-fundamentals",
+      "title": "课程与软件工程基础",
+      "resources": [
+        {
+          "title": "Stanford CS146S · The Modern Software Developer",
+          "url": "https://themodernsoftware.dev/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · AI 时代软件开发课程、讲座与作业"
+        },
+        {
+          "title": "Software Engineering at Google",
+          "url": "https://abseil.io/resources/swe-book/html/toc.html",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · 代码评审、单元测试与工程规范全书"
+        },
+        {
+          "title": "Pro Git 中文版",
+          "url": "https://git-scm.com/book/zh/v2",
+          "type": "教材",
+          "lang": "中",
+          "note": "Chacon & Straub · Git 版本控制官方中文教材"
+        },
+        {
+          "title": "pytest Documentation",
+          "url": "https://docs.pytest.org/en/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "pytest · 参数化测试、Fixture 与回归验证文档"
+        },
+        {
+          "title": "GitHub Actions 中文文档",
+          "url": "https://docs.github.com/zh/actions",
+          "type": "文档",
+          "lang": "中",
+          "note": "GitHub · 自动化构建、测试矩阵与持续集成文档"
+        }
+      ]
+    },
+    {
+      "id": "agents-and-practices",
+      "title": "编码智能体与实践",
+      "resources": [
+        {
+          "title": "OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "type": "代码",
+          "lang": "英",
+          "note": "OpenHands · 开源软件开发智能体平台与沙箱"
+        },
+        {
+          "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+          "url": "https://arxiv.org/abs/2405.15793",
+          "type": "论文",
+          "lang": "英",
+          "note": "Yang 等 NeurIPS 2024 · 智能体计算机接口设计"
+        },
+        {
+          "title": "OpenAI · Harness Engineering",
+          "url": "https://openai.com/index/harness-engineering/",
+          "type": "文章",
+          "lang": "英",
+          "note": "OpenAI · 面向编码智能体的仓库环境与反馈建设"
+        },
+        {
+          "title": "Andrew Ng · Using Coding Agents",
+          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-using-coding-agents-andrew-ng-h8yxc/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Andrew Ng · 编码智能体工作流与技能图谱"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks-and-studies",
+      "title": "评测基准与实证研究",
+      "resources": [
+        {
+          "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+          "url": "https://arxiv.org/abs/2310.06770",
+          "type": "论文",
+          "lang": "英",
+          "note": "ICLR 2024 · 真实 GitHub Issue 修复基准"
+        },
+        {
+          "title": "SWE-bench",
+          "url": "https://github.com/swe-bench/SWE-bench",
+          "type": "基准",
+          "lang": "英",
+          "note": "Princeton NLP · 仓库级补丁评测数据集与测试容器"
+        },
+        {
+          "title": "Evaluating Large Language Models Trained on Code (HumanEval)",
+          "url": "https://arxiv.org/abs/2107.03374",
+          "type": "论文",
+          "lang": "英",
+          "note": "Chen 等 2021 · 函数级代码生成与 pass@k 指标"
+        },
+        {
+          "title": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
+          "url": "https://arxiv.org/abs/2306.03091",
+          "type": "论文",
+          "lang": "英",
+          "note": "Liu 等 ICLR 2024 · 跨文件仓库级代码上下文基准"
+        },
+        {
+          "title": "Why We No Longer Evaluate SWE-bench Verified",
+          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "type": "文章",
+          "lang": "英",
+          "note": "OpenAI · Verified 子集覆盖与污染复核"
+        },
+        {
+          "title": "METR · Impact of Early-2025 AI on Open-Source Developer Productivity",
+          "url": "https://arxiv.org/abs/2507.09089",
+          "type": "论文",
+          "lang": "英",
+          "note": "METR 2025 · 开源开发者 AI 辅助随机对照研究"
+        }
+      ]
+    }
+  ]
+}

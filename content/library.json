@@ -1,0 +1,228 @@
+{
+  "environment": [
+    {
+      "id": "local",
+      "title": "本地开发工具链",
+      "resources": [
+        {
+          "title": "Python 官方文档 · venv",
+          "url": "https://docs.python.org/zh-cn/3/tutorial/venv.html",
+          "type": "文档",
+          "lang": "中",
+          "note": "Python 标准虚拟环境管理"
+        },
+        {
+          "title": "uv · Python 包与环境管理",
+          "url": "https://docs.astral.sh/uv/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Astral · 高速依赖与版本工具"
+        },
+        {
+          "title": "Pro Git 中文版",
+          "url": "https://git-scm.com/book/zh/v2",
+          "type": "教材",
+          "lang": "中",
+          "note": "Git 官方开源参考书"
+        },
+        {
+          "title": "PyTorch 官方入门教程",
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "张量、自动微分与基础训练"
+        },
+        {
+          "title": "Docker 官方文档",
+          "url": "https://docs.docker.com/",
+          "type": "文档",
+          "lang": "英",
+          "note": "容器化构建与实验环境复现"
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "title": "在线环境与云端算力",
+      "resources": [
+        {
+          "title": "Google Colab",
+          "url": "https://colab.research.google.com/",
+          "type": "文档",
+          "lang": "英",
+          "note": "云端 Notebook 与 GPU/TPU 环境"
+        },
+        {
+          "title": "Kaggle Notebooks",
+          "url": "https://www.kaggle.com/code",
+          "type": "文档",
+          "lang": "英",
+          "note": "公开数据集与云端算力平台"
+        },
+        {
+          "title": "Hugging Face Hub & Spaces",
+          "url": "https://huggingface.co/",
+          "type": "文档",
+          "lang": "英",
+          "note": "开源权重、数据集与在线演示"
+        },
+        {
+          "title": "Full Stack Deep Learning · Cloud GPUs",
+          "url": "https://fullstackdeeplearning.com/cloud-gpus/",
+          "type": "文章",
+          "lang": "英",
+          "note": "主流云厂商 GPU 选型与成本对比"
+        },
+        {
+          "title": "vLLM Ascend 官方文档",
+          "url": "https://docs.vllm.ai/projects/ascend/zh-cn/main/",
+          "type": "文档",
+          "lang": "中",
+          "note": "昇腾 NPU 推理部署环境参考"
+        }
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "research-labs",
+      "title": "前沿实验室与工程博客",
+      "resources": [
+        {
+          "title": "Anthropic Research",
+          "url": "https://www.anthropic.com/research",
+          "type": "文章",
+          "lang": "英",
+          "note": "对齐、可解释性、安全与经济影响"
+        },
+        {
+          "title": "Anthropic Engineering",
+          "url": "https://www.anthropic.com/engineering",
+          "type": "文章",
+          "lang": "英",
+          "note": "Agent、上下文工程与评测实践"
+        },
+        {
+          "title": "OpenAI Research",
+          "url": "https://openai.com/research/",
+          "type": "文章",
+          "lang": "英",
+          "note": "基础模型、推理能力与安全研究"
+        },
+        {
+          "title": "Google DeepMind Research",
+          "url": "https://deepmind.google/research/",
+          "type": "文章",
+          "lang": "英",
+          "note": "多模态、强化学习与科学智能"
+        },
+        {
+          "title": "Meta AI Research (FAIR)",
+          "url": "https://ai.meta.com/research/",
+          "type": "文章",
+          "lang": "英",
+          "note": "开源模型、视觉与系统研究"
+        },
+        {
+          "title": "Transformer Circuits Thread",
+          "url": "https://transformer-circuits.pub/",
+          "type": "文章",
+          "lang": "英",
+          "note": "机制可解释性系列研究论文"
+        },
+        {
+          "title": "Lilian Weng · Lil'Log",
+          "url": "https://lilianweng.github.io/",
+          "type": "文章",
+          "lang": "英",
+          "note": "深度学习、LLM 与 Agent 技术综述"
+        },
+        {
+          "title": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog",
+          "type": "文章",
+          "lang": "英",
+          "note": "开源模型、系统优化与社区专栏"
+        },
+        {
+          "title": "Stanford CRFM",
+          "url": "https://crfm.stanford.edu/",
+          "type": "文章",
+          "lang": "英",
+          "note": "基础模型研究中心与 HELM 评测"
+        }
+      ]
+    },
+    {
+      "id": "paper-trackers",
+      "title": "论文检索、公开评审与行业指数",
+      "resources": [
+        {
+          "title": "arXiv · cs.AI Recent",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "type": "文档",
+          "lang": "英",
+          "note": "AI 领域预印本主发布平台"
+        },
+        {
+          "title": "OpenReview",
+          "url": "https://openreview.net/",
+          "type": "文档",
+          "lang": "英",
+          "note": "顶会论文、公开评审与作者回应"
+        },
+        {
+          "title": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers",
+          "type": "文档",
+          "lang": "英",
+          "note": "社区每日高关注论文聚合"
+        },
+        {
+          "title": "Semantic Scholar",
+          "url": "https://www.semanticscholar.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "AI2 · 学术引文图谱与文献检索"
+        },
+        {
+          "title": "Stanford HAI · AI Index",
+          "url": "https://hai.stanford.edu/ai-index",
+          "type": "报告",
+          "lang": "英",
+          "note": "斯坦福年度 AI 产业与技术报告"
+        },
+        {
+          "title": "Epoch AI",
+          "url": "https://epoch.ai/",
+          "type": "报告",
+          "lang": "英",
+          "note": "算力趋势、训练成本与数据规模研究"
+        },
+        {
+          "title": "RUCAIBox · LLM Survey",
+          "url": "https://github.com/RUCAIBox/LLMSurvey",
+          "type": "代码",
+          "lang": "英",
+          "note": "人大开源大语言模型文献综述库"
+        }
+      ]
+    }
+  ],
+  "credits": [
+    {
+      "title": "CS 自学指南 (CSDIY)",
+      "url": "https://csdiy.wiki/",
+      "type": "文档",
+      "lang": "中",
+      "note": "开源计算机自学目录的启发来源"
+    },
+    {
+      "title": "Anthropic Research",
+      "url": "https://www.anthropic.com/research",
+      "type": "文章",
+      "lang": "英",
+      "note": "页面排版、配色与编辑美学参考"
+    }
+  ]
+}

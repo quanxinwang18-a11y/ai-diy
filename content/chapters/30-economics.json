@@ -1,0 +1,136 @@
+{
+  "id": "30",
+  "slug": "economics",
+  "title": "AI 产业链与商业经济",
+  "summary": "AI 芯片与算力供给链、数据中心能耗、推理单位经济性、平台效应与宏观劳动影响。",
+  "requires": [
+    "17",
+    "20",
+    "23"
+  ],
+  "scope": [
+    "算力与芯片供给链",
+    "数据中心电力与能耗",
+    "推理单价与单位经济性",
+    "需求价格弹性与网络效应",
+    "产业采用与劳动生产率"
+  ],
+  "sections": [
+    {
+      "id": "industry-reports",
+      "title": "产业链、算力与能源报告",
+      "resources": [
+        {
+          "title": "Epoch AI",
+          "url": "https://epoch.ai/",
+          "type": "报告",
+          "lang": "英",
+          "note": "训练算力趋势、硬件供给与 AI 经济数据研究"
+        },
+        {
+          "title": "Stanford HAI · AI Index",
+          "url": "https://hai.stanford.edu/ai-index",
+          "type": "报告",
+          "lang": "英",
+          "note": "Stanford HAI · 全球 AI 产业与性能年报"
+        },
+        {
+          "title": "IEA · Energy and AI",
+          "url": "https://www.iea.org/reports/energy-and-ai",
+          "type": "报告",
+          "lang": "英",
+          "note": "国际能源署 · 全球数据中心电力需求与能源供给"
+        },
+        {
+          "title": "OECD · Competition in AI Infrastructure",
+          "url": "https://www.oecd.org/en/publications/competition-in-artificial-intelligence-infrastructure_623d1874-en.html",
+          "type": "报告",
+          "lang": "英",
+          "note": "OECD · 芯片、云算力与基础模型上下游竞争分析"
+        },
+        {
+          "title": "国家人工智能产业综合标准化体系建设指南（2024 版）",
+          "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2024/art_87c0ceb25bea473ea732ea4a6fb5e470.html",
+          "type": "报告",
+          "lang": "中",
+          "note": "工信部等四部门 · AI 基础层与行业应用产业架构"
+        }
+      ]
+    },
+    {
+      "id": "cost-benchmarks",
+      "title": "成本核算与算力基准",
+      "resources": [
+        {
+          "title": "FinOps for AI Overview",
+          "url": "https://www.finops.org/wg/finops-for-ai-overview/",
+          "type": "文档",
+          "lang": "英",
+          "note": "FinOps · AI 算力用量与云成本治理"
+        },
+        {
+          "title": "FinOps · Cloud Unit Economics",
+          "url": "https://www.finops.org/framework/capabilities/unit-economics/",
+          "type": "文档",
+          "lang": "英",
+          "note": "FinOps Foundation · 固定成本摊薄与单任务核算"
+        },
+        {
+          "title": "MLPerf Inference: Datacenter",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+          "type": "基准",
+          "lang": "英",
+          "note": "MLCommons · 数据中心级模型吞吐与系统配置基准"
+        },
+        {
+          "title": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/",
+          "type": "基准",
+          "lang": "英",
+          "note": "主流模型 API 推理单价、吞吐与延迟独立追踪"
+        }
+      ]
+    },
+    {
+      "id": "economics-labor",
+      "title": "经济学教材与劳动实证",
+      "resources": [
+        {
+          "title": "CORE Econ · Doing Economics",
+          "url": "https://books.core-econ.org/doing-economics/",
+          "type": "教材",
+          "lang": "英",
+          "note": "CORE · 供需弹性与经验数据定量分析开源教材"
+        },
+        {
+          "title": "Networks, Crowds, and Markets",
+          "url": "https://www.cs.cornell.edu/home/kleinber/networks-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Cornell · 网络效应、平台与市场结构"
+        },
+        {
+          "title": "Anthropic Economic Index",
+          "url": "https://www.anthropic.com/economic-index",
+          "type": "报告",
+          "lang": "英",
+          "note": "Anthropic · 基于真实任务分布的 AI 职业影响追踪"
+        },
+        {
+          "title": "GPTs are GPTs: Labor Market Impact Potential",
+          "url": "https://arxiv.org/abs/2303.10130",
+          "type": "论文",
+          "lang": "英",
+          "note": "Science 2024 · 大模型职业暴露度实证"
+        },
+        {
+          "title": "Generative AI at Work",
+          "url": "https://arxiv.org/abs/2304.11771",
+          "type": "论文",
+          "lang": "英",
+          "note": "2023 · 企业现场生产率与任务实证"
+        }
+      ]
+    }
+  ]
+}

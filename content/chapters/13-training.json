@@ -1,0 +1,157 @@
+{
+  "id": "13",
+  "slug": "training",
+  "title": "模型训练与后训练",
+  "summary": "大模型预训练配方、监督微调与参数高效适配、偏好对齐、可验证奖励强化学习与推理时扩展。",
+  "requires": [
+    "05",
+    "06",
+    "12"
+  ],
+  "scope": [
+    "预训练与混合精度",
+    "监督微调 SFT",
+    "LoRA 与参数高效微调",
+    "RLHF 与偏好对齐",
+    "GRPO 与可验证奖励",
+    "推理时计算扩展"
+  ],
+  "sections": [
+    {
+      "id": "courses",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含缩放律、对齐与 RLVR 作业"
+        },
+        {
+          "title": "CMU 10-714 · Deep Learning Systems",
+          "url": "https://dlsyscourse.org/",
+          "type": "课程",
+          "lang": "英",
+          "note": "CMU 课程 · 含大模型训练、低精度与检查点"
+        },
+        {
+          "title": "RLHF Book",
+          "url": "https://rlhfbook.com/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Nathan Lambert · 奖励模型、RLHF 与直接对齐"
+        },
+        {
+          "title": "Happy-LLM",
+          "url": "https://github.com/datawhalechina/happy-llm",
+          "type": "教材",
+          "lang": "中",
+          "note": "Datawhale · 含 SFT、微调与智能体强化学习"
+        }
+      ]
+    },
+    {
+      "id": "sft-peft",
+      "title": "微调与高效适配论文",
+      "resources": [
+        {
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "url": "https://arxiv.org/abs/2106.09685",
+          "type": "论文",
+          "lang": "英",
+          "note": "Microsoft 2021 · 低秩参数高效微调方法"
+        },
+        {
+          "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+          "url": "https://arxiv.org/abs/2212.10560",
+          "type": "论文",
+          "lang": "英",
+          "note": "UW & AI2 2022 · 合成指令数据构造范式"
+        },
+        {
+          "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+          "url": "https://arxiv.org/abs/2305.14314",
+          "type": "论文",
+          "lang": "英",
+          "note": "UW 2023 · 4-bit 量化权重与低秩适配器训练"
+        }
+      ]
+    },
+    {
+      "id": "alignment-rl",
+      "title": "偏好对齐与推理强化学习",
+      "resources": [
+        {
+          "title": "Training Language Models to Follow Instructions with Human Feedback",
+          "url": "https://arxiv.org/abs/2203.02155",
+          "type": "论文",
+          "lang": "英",
+          "note": "OpenAI 2022 · InstructGPT 对齐范式"
+        },
+        {
+          "title": "Direct Preference Optimization (DPO)",
+          "url": "https://arxiv.org/abs/2305.18290",
+          "type": "论文",
+          "lang": "英",
+          "note": "Stanford 2023 · 无需显式奖励模型的偏好优化"
+        },
+        {
+          "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning (GRPO)",
+          "url": "https://arxiv.org/abs/2402.03300",
+          "type": "论文",
+          "lang": "英",
+          "note": "DeepSeek 2024 · 群组相对策略优化 GRPO"
+        },
+        {
+          "title": "Scaling LLM Test-Time Compute Optimally",
+          "url": "https://arxiv.org/abs/2408.03314",
+          "type": "论文",
+          "lang": "英",
+          "note": "DeepMind 等 2024 · 推理时计算最优扩展"
+        },
+        {
+          "title": "DeepSeek-R1: Incentivizing Reasoning Capability via RL",
+          "url": "https://arxiv.org/abs/2501.12948",
+          "type": "论文",
+          "lang": "英",
+          "note": "DeepSeek 2025 · 可验证奖励强化学习与蒸馏"
+        }
+      ]
+    },
+    {
+      "id": "frameworks",
+      "title": "训练与后训练框架",
+      "resources": [
+        {
+          "title": "LLaMA-Factory 中文文档",
+          "url": "https://llamafactory.readthedocs.io/zh-cn/latest/",
+          "type": "文档",
+          "lang": "中",
+          "note": "开源中文微调框架 · SFT、LoRA 与偏好对齐"
+        },
+        {
+          "title": "Hugging Face TRL 官方文档",
+          "url": "https://huggingface.co/docs/trl/index",
+          "type": "文档",
+          "lang": "英",
+          "note": "HF 后训练库 · SFT、DPO 与 GRPO 文档"
+        },
+        {
+          "title": "veRL (Volcano Engine Reinforcement Learning)",
+          "url": "https://github.com/verl-project/verl",
+          "type": "代码",
+          "lang": "英",
+          "note": "大规模 LLM 强化学习后训练开源框架"
+        },
+        {
+          "title": "PyTorch Automatic Mixed Precision",
+          "url": "https://docs.pytorch.org/tutorials/recipes/recipes/amp_recipe.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch 官方 · 自动混合精度与梯度缩放手册"
+        }
+      ]
+    }
+  ]
+}

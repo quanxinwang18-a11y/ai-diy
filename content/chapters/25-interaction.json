@@ -1,0 +1,135 @@
+{
+  "id": "25",
+  "slug": "interaction",
+  "title": "人机交互与 AI 产品",
+  "summary": "AI 产品的任务界定、交互范式、信任校准、无障碍规范与可用性实验评估。",
+  "requires": [
+    "16",
+    "23"
+  ],
+  "scope": [
+    "问题构建与心智模型",
+    "语言与混合交互范式",
+    "信任校准与自动化偏误",
+    "错误恢复与无障碍",
+    "可用性测试与实验"
+  ],
+  "sections": [
+    {
+      "id": "courses-guides",
+      "title": "课程与设计指南",
+      "resources": [
+        {
+          "title": "Stanford CS147 · Human-Computer Interaction Design",
+          "url": "https://hci.stanford.edu/courses/cs147/2025/au/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 人机交互、原型设计与启发式评估课程"
+        },
+        {
+          "title": "Google · 机器学习问题构建",
+          "url": "https://developers.google.com/machine-learning/problem-framing?hl=zh-cn",
+          "type": "课程",
+          "lang": "中",
+          "note": "Google ML · 任务建模、用户需求与成功指标界定"
+        },
+        {
+          "title": "FSDL · UX for Language User Interfaces",
+          "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/ux-for-luis/",
+          "type": "课程",
+          "lang": "英",
+          "note": "FSDL 2023 · 语言交互界面的形态与设计模式"
+        },
+        {
+          "title": "Google PAIR · People + AI Guidebook",
+          "url": "https://pair.withgoogle.com/guidebook/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google PAIR · 心智模型、可解释性与错误恢复指南"
+        },
+        {
+          "title": "Microsoft · HAX Toolkit",
+          "url": "https://www.microsoft.com/en-us/haxtoolkit/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Microsoft · 人机交互四阶段设计工具包与案例库"
+        },
+        {
+          "title": "Apple HIG · Machine Learning",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/machine-learning",
+          "type": "文档",
+          "lang": "英",
+          "note": "Apple · 端侧与系统级 AI 交互设计规范"
+        }
+      ]
+    },
+    {
+      "id": "usability-standards",
+      "title": "可用性与产品方法",
+      "resources": [
+        {
+          "title": "Nielsen Norman Group · 10 Usability Heuristics",
+          "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Jakob Nielsen · 界面可用性十大启发式原则"
+        },
+        {
+          "title": "W3C · WCAG 2.2 Quick Reference",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+          "type": "文档",
+          "lang": "英",
+          "note": "W3C · Web 无障碍、键盘操作与输入辅助规范"
+        },
+        {
+          "title": "GOV.UK · Using Moderated Usability Testing",
+          "url": "https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing",
+          "type": "文档",
+          "lang": "英",
+          "note": "GOV.UK · 主持式可用性测试设计与执行指南"
+        },
+        {
+          "title": "Andrew Ng · Shaping What to Build",
+          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-shaping-build-andrew-ng-td7uc",
+          "type": "文章",
+          "lang": "英",
+          "note": "Andrew Ng · AI 产品定义与用户价值边界"
+        }
+      ]
+    },
+    {
+      "id": "research-experiments",
+      "title": "交互研究与实证论文",
+      "resources": [
+        {
+          "title": "Guidelines for Human-AI Interaction",
+          "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/",
+          "type": "论文",
+          "lang": "英",
+          "note": "CHI 2019 · 18 条人机交互准则"
+        },
+        {
+          "title": "To Trust or to Think",
+          "url": "https://arxiv.org/abs/2102.09692",
+          "type": "论文",
+          "lang": "英",
+          "note": "CSCW 2021 · 认知强制与过度依赖"
+        },
+        {
+          "title": "Generative AI at Work",
+          "url": "https://arxiv.org/abs/2304.11771",
+          "type": "论文",
+          "lang": "英",
+          "note": "2023 · 企业客服现场生产率实证"
+        },
+        {
+          "title": "Twelve Common Metric Interpretation Pitfalls",
+          "url": "https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/",
+          "type": "论文",
+          "lang": "英",
+          "note": "KDD 2017 · 线上实验指标解释陷阱"
+        }
+      ]
+    }
+  ]
+}

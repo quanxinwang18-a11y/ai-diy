@@ -1,0 +1,158 @@
+{
+  "id": "32",
+  "slug": "research",
+  "title": "AI 前沿研究",
+  "summary": "AI 论文阅读与统计检验方法、实验独立复现规范、前沿文献追踪入口与开放方向代表研究。",
+  "requires": [
+    "12",
+    "13",
+    "23"
+  ],
+  "scope": [
+    "论文阅读与消融分析",
+    "独立复现与检验规范",
+    "预印本与公开评审",
+    "测试时计算扩展",
+    "非注意力序列架构",
+    "长上下文与评测复核"
+  ],
+  "sections": [
+    {
+      "id": "methods-reproducibility",
+      "title": "研究方法与复现规范",
+      "resources": [
+        {
+          "title": "S. Keshav · How to Read a Paper",
+          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "type": "文章",
+          "lang": "英",
+          "note": "Waterloo · 学术论文三遍阅读法指南"
+        },
+        {
+          "title": "Joelle Pineau · ML Reproducibility Checklist",
+          "url": "https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf",
+          "type": "文档",
+          "lang": "英",
+          "note": "McGill / FAIR · 机器学习实验与代码复现清单"
+        },
+        {
+          "title": "NeurIPS Paper Checklist Guidelines",
+          "url": "https://neurips.cc/public/guides/PaperChecklist",
+          "type": "文档",
+          "lang": "英",
+          "note": "NeurIPS · 复现性、统计误差与算力资源披露规范"
+        },
+        {
+          "title": "Improving Reproducibility in Machine Learning",
+          "url": "https://jmlr.org/papers/v22/20-303.html",
+          "type": "论文",
+          "lang": "英",
+          "note": "JMLR 2021 · 顶会复现计划实证总结"
+        },
+        {
+          "title": "Testing Statistical Significance in NLP",
+          "url": "https://aclanthology.org/P18-1128/",
+          "type": "论文",
+          "lang": "英",
+          "note": "ACL 2018 · NLP 显著性检验选择指南"
+        },
+        {
+          "title": "Reproduced Papers",
+          "url": "https://reproducedpapers.org/",
+          "type": "基准",
+          "lang": "英",
+          "note": "TU Delft · 开放机器学习论文独立复现报告库"
+        }
+      ]
+    },
+    {
+      "id": "frontier-tracking",
+      "title": "前沿追踪与研究索引",
+      "resources": [
+        {
+          "title": "arXiv · cs.AI Recent",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "type": "文档",
+          "lang": "英",
+          "note": "Cornell arXiv · 人工智能最新预印本索引"
+        },
+        {
+          "title": "OpenReview",
+          "url": "https://openreview.net/",
+          "type": "文档",
+          "lang": "英",
+          "note": "顶会论文、公开同行评审与作者回应平台"
+        },
+        {
+          "title": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers",
+          "type": "文档",
+          "lang": "英",
+          "note": "Hugging Face · 社区每日高关注论文聚合"
+        },
+        {
+          "title": "RUCAIBox · A Survey of Large Language Models",
+          "url": "https://github.com/RUCAIBox/LLMSurvey",
+          "type": "代码",
+          "lang": "英",
+          "note": "中国人民大学 · 大语言模型系统综述与文献脉络"
+        },
+        {
+          "title": "Anthropic Research",
+          "url": "https://www.anthropic.com/research",
+          "type": "文章",
+          "lang": "英",
+          "note": "Anthropic · 对齐、可解释性与前沿模型研究"
+        },
+        {
+          "title": "Google DeepMind Research",
+          "url": "https://deepmind.google/research/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Google DeepMind · 前沿基础研究与发表索引"
+        }
+      ]
+    },
+    {
+      "id": "open-frontier",
+      "title": "开放前沿代表论文",
+      "resources": [
+        {
+          "title": "Scaling LLM Test-Time Compute Optimally",
+          "url": "https://arxiv.org/abs/2408.03314",
+          "type": "论文",
+          "lang": "英",
+          "note": "Snell et al., 2024 · 测试时计算最优分配规律"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling",
+          "url": "https://arxiv.org/abs/2312.00752",
+          "type": "论文",
+          "lang": "英",
+          "note": "Gu & Dao, 2023 · 选择性状态空间线性序列架构"
+        },
+        {
+          "title": "Lost in the Middle: Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/",
+          "type": "论文",
+          "lang": "英",
+          "note": "TACL 2024 · 长上下文位置敏感度对照"
+        },
+        {
+          "title": "Masked Autoencoders Are Scalable Vision Learners",
+          "url": "https://arxiv.org/abs/2111.06377",
+          "type": "论文",
+          "lang": "英",
+          "note": "CVPR 2022 · 视觉自监督预训练与消融"
+        },
+        {
+          "title": "OpenAI · Why We No Longer Evaluate SWE-bench Verified",
+          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "type": "文章",
+          "lang": "英",
+          "note": "OpenAI, 2026 · 基准测试污染与缺陷复核分析"
+        }
+      ]
+    }
+  ]
+}

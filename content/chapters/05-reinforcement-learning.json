@@ -1,0 +1,150 @@
+{
+  "id": "05",
+  "slug": "reinforcement-learning",
+  "title": "强化学习与智能决策",
+  "summary": "马尔可夫决策过程、动态规划、时序差分、策略梯度、PPO 与离线强化学习等序贯决策理论与方法。",
+  "requires": [
+    "02",
+    "04"
+  ],
+  "scope": [
+    "马尔可夫决策过程",
+    "价值函数与时序差分",
+    "探索与利用权衡",
+    "策略梯度与演员评论家",
+    "PPO 与信赖域优化",
+    "离线与基于模型强化学习"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Reinforcement Learning: An Introduction (2nd Edition)",
+          "url": "http://incompleteideas.net/book/the-book-2nd.html",
+          "type": "教材",
+          "lang": "英",
+          "note": "Sutton & Barto · 强化学习权威教材"
+        },
+        {
+          "title": "UC Berkeley CS285 · Deep Reinforcement Learning",
+          "url": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Sergey Levine · 深度与离线强化学习课程"
+        },
+        {
+          "title": "David Silver · Reinforcement Learning Course",
+          "url": "https://www.davidsilver.uk/teaching/",
+          "type": "课程",
+          "lang": "英",
+          "note": "UCL · David Silver 强化学习 10 讲"
+        },
+        {
+          "title": "Stanford CS234 · Reinforcement Learning",
+          "url": "https://web.stanford.edu/class/cs234/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 强化学习理论与序贯决策公开课"
+        },
+        {
+          "title": "Hugging Face Deep RL Course",
+          "url": "https://huggingface.co/learn/deep-rl-course/en/unit0/introduction",
+          "type": "课程",
+          "lang": "英",
+          "note": "Hugging Face · 深度强化学习开源实践课程"
+        },
+        {
+          "title": "蘑菇书 EasyRL",
+          "url": "https://github.com/datawhalechina/easy-rl",
+          "type": "教材",
+          "lang": "中",
+          "note": "Datawhale · 蘑菇书中文开源强化学习教程"
+        },
+        {
+          "title": "动手学强化学习",
+          "url": "https://hrl.boyuai.com/",
+          "type": "教材",
+          "lang": "中",
+          "note": "上海交大张伟楠等 · 中文开源强化学习教材"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "关键论文",
+      "resources": [
+        {
+          "title": "Playing Atari with Deep Reinforcement Learning (DQN)",
+          "url": "https://arxiv.org/abs/1312.5602",
+          "type": "论文",
+          "lang": "英",
+          "note": "Mnih 等 2013 · 深度 Q 网络 DQN 原论文"
+        },
+        {
+          "title": "High-Dimensional Continuous Control Using GAE",
+          "url": "https://arxiv.org/abs/1506.02438",
+          "type": "论文",
+          "lang": "英",
+          "note": "Schulman 等 2015 · 广义优势估计原论文"
+        },
+        {
+          "title": "Proximal Policy Optimization Algorithms (PPO)",
+          "url": "https://arxiv.org/abs/1707.06347",
+          "type": "论文",
+          "lang": "英",
+          "note": "Schulman 等 2017 · 近端策略优化原论文"
+        },
+        {
+          "title": "Soft Actor-Critic (SAC)",
+          "url": "https://arxiv.org/abs/1801.01290",
+          "type": "论文",
+          "lang": "英",
+          "note": "Haarnoja 等 2018 · 最大熵离策略连续控制"
+        },
+        {
+          "title": "Offline Reinforcement Learning: Tutorial, Review, and Perspectives",
+          "url": "https://arxiv.org/abs/2005.01643",
+          "type": "论文",
+          "lang": "英",
+          "note": "Levine 等 2020 · 离线强化学习综述论文"
+        }
+      ]
+    },
+    {
+      "id": "docs-code",
+      "title": "文档与开源实现",
+      "resources": [
+        {
+          "title": "OpenAI Spinning Up in Deep RL",
+          "url": "https://spinningup.openai.com/",
+          "type": "文档",
+          "lang": "英",
+          "note": "OpenAI · 深度强化学习核心概念与算法指南"
+        },
+        {
+          "title": "Gymnasium 官方文档",
+          "url": "https://gymnasium.farama.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Farama · 标准强化学习仿真环境接口文档"
+        },
+        {
+          "title": "CleanRL",
+          "url": "https://github.com/vwxyzjn/cleanrl",
+          "type": "代码",
+          "lang": "英",
+          "note": "单文件可读性导向深度强化学习算法库"
+        },
+        {
+          "title": "Stable-Baselines3",
+          "url": "https://github.com/DLR-RM/stable-baselines3",
+          "type": "代码",
+          "lang": "英",
+          "note": "DLR-RM · PyTorch 强化学习算法实现库"
+        }
+      ]
+    }
+  ]
+}

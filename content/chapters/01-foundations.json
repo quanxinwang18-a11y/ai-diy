@@ -1,0 +1,147 @@
+{
+  "id": "01",
+  "slug": "foundations",
+  "title": "数学与计算机基础",
+  "summary": "人工智能所需的线性代数、微积分、概率统计、凸优化、算法数据结构与数值计算基础。",
+  "requires": [],
+  "scope": [
+    "线性代数与矩阵",
+    "微积分与自动微分",
+    "概率统计与信息论",
+    "凸优化与数值稳定",
+    "算法与数据结构",
+    "虚拟内存与数组计算"
+  ],
+  "sections": [
+    {
+      "id": "math",
+      "title": "数学与统计基础",
+      "resources": [
+        {
+          "title": "Mathematics for Machine Learning",
+          "url": "https://mml-book.github.io/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Deisenroth 等 · 线代、微积分、概率与优化"
+        },
+        {
+          "title": "3Blue1Brown · Essence of Linear Algebra",
+          "url": "https://www.3blue1brown.com/topics/linear-algebra",
+          "type": "课程",
+          "lang": "英",
+          "note": "Grant Sanderson · 线性代数几何直观系列"
+        },
+        {
+          "title": "MIT 18.06 · Linear Algebra",
+          "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Gilbert Strang · MIT 线性代数公开课"
+        },
+        {
+          "title": "Stanford CS229 · Linear Algebra Review",
+          "url": "https://cs229.stanford.edu/section/cs229-linalg.pdf",
+          "type": "文档",
+          "lang": "英",
+          "note": "Stanford · 矩阵微积分、投影与特征分解讲义"
+        },
+        {
+          "title": "Convex Optimization",
+          "url": "https://web.stanford.edu/~boyd/cvxbook/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Boyd & Vandenberghe · 凸集、对偶与优化"
+        },
+        {
+          "title": "OpenIntro Statistics",
+          "url": "https://www.openintro.org/book/os/",
+          "type": "教材",
+          "lang": "英",
+          "note": "开源统计学教材 · 分布、抽样与统计推断"
+        },
+        {
+          "title": "Think Stats 3e",
+          "url": "https://allendowney.github.io/ThinkStats/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Allen Downey · Python 概率与统计教材"
+        },
+        {
+          "title": "Deep Learning",
+          "url": "https://www.deeplearningbook.org/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Goodfellow 等 · 第 2–4 章数理与数值计算"
+        }
+      ]
+    },
+    {
+      "id": "cs-systems",
+      "title": "算法与计算机系统",
+      "resources": [
+        {
+          "title": "Harvard CS50x · Introduction to Computer Science",
+          "url": "https://cs50.harvard.edu/x/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Harvard · 计算机科学、算法与内存基础"
+        },
+        {
+          "title": "MIT 6.006 · Introduction to Algorithms",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT 2020 · 数据结构、哈希、图算法与动态规划"
+        },
+        {
+          "title": "Operating Systems: Three Easy Pieces (OSTEP)",
+          "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+          "type": "教材",
+          "lang": "英",
+          "note": "UW-Madison · 虚拟内存、页表与并发系统"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "编程与数值计算",
+      "resources": [
+        {
+          "title": "Python 官方教程",
+          "url": "https://docs.python.org/zh-cn/3/tutorial/",
+          "type": "文档",
+          "lang": "中",
+          "note": "Python 官方 · 语言基础、数据结构与模块"
+        },
+        {
+          "title": "NumPy 官方入门文档",
+          "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "NumPy 官方 · 多维数组、广播与矩阵运算"
+        },
+        {
+          "title": "PyTorch · Learn the Basics",
+          "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch 官方 · 张量、自动微分与优化循环"
+        },
+        {
+          "title": "动手学深度学习",
+          "url": "https://zh.d2l.ai/",
+          "type": "教材",
+          "lang": "中",
+          "note": "李沐等 · 预备数理、自动微分与梯度下降"
+        },
+        {
+          "title": "CVXPY 官方文档",
+          "url": "https://www.cvxpy.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Stanford · Python 凸优化建模与求解库"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "18",
+  "slug": "compilers",
+  "title": "AI 编译器与计算框架",
+  "summary": "深度学习框架的自动微分、计算图捕获、多级中间表示、算子融合与自动调度编译栈。",
+  "requires": [
+    "04",
+    "17"
+  ],
+  "scope": [
+    "自动微分与计算图",
+    "图捕获与动态形状",
+    "多级中间表示 IR",
+    "张量调度与自动调优",
+    "算子融合与代码生成",
+    "多后端编译栈"
+  ],
+  "sections": [
+    {
+      "id": "courses-and-books",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "机器学习编译（MLC）",
+          "url": "https://book-zh.mlc.ai/",
+          "type": "教材",
+          "lang": "中",
+          "note": "陈天奇团队 · 机器学习编译中文开源教材"
+        },
+        {
+          "title": "CMU 10-714 · Deep Learning Systems",
+          "url": "https://dlsyscourse.org/",
+          "type": "课程",
+          "lang": "英",
+          "note": "CMU · 自动微分、计算图与 NDArray 框架实现"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含算子、Triton 与编译讲义"
+        },
+        {
+          "title": "How to Scale Your Model",
+          "url": "https://jax-ml.github.io/scaling-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google DeepMind · 含 JAX 编译与性能剖析"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "核心论文",
+      "resources": [
+        {
+          "title": "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning",
+          "url": "https://arxiv.org/abs/1802.04799",
+          "type": "论文",
+          "lang": "英",
+          "note": "Chen 等 OSDI 2018 · 计算调度分离与代码生成"
+        },
+        {
+          "title": "MLIR: A Compiler Infrastructure for the End of Moore's Law",
+          "url": "https://arxiv.org/abs/2002.11054",
+          "type": "论文",
+          "lang": "英",
+          "note": "Lattner 等 CGO 2021 · 多级中间表示与方言"
+        },
+        {
+          "title": "PyTorch 2: Dynamic Python Bytecode Transformation and Graph Compilation",
+          "url": "https://docs.pytorch.org/assets/pytorch2-2.pdf",
+          "type": "论文",
+          "lang": "英",
+          "note": "ASPLOS 2024 · Dynamo 与 Inductor"
+        }
+      ]
+    },
+    {
+      "id": "frameworks-and-compilers",
+      "title": "编译器与框架实现",
+      "resources": [
+        {
+          "title": "PyTorch Compiler Documentation",
+          "url": "https://docs.pytorch.org/docs/stable/torch.compiler.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch · torch.compile、图中断与导出文档"
+        },
+        {
+          "title": "MLIR Documentation",
+          "url": "https://mlir.llvm.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "LLVM · MLIR 方言、Pass 与编译器基础设施文档"
+        },
+        {
+          "title": "JAX Documentation",
+          "url": "https://docs.jax.dev/en/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google · 函数式变换、jit 编译与 XLA 后端"
+        },
+        {
+          "title": "Triton Language",
+          "url": "https://triton-lang.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "OpenAI · 块级 GPU 核函数语言与编译文档"
+        },
+        {
+          "title": "OpenXLA / xla",
+          "url": "https://github.com/openxla/xla",
+          "type": "代码",
+          "lang": "英",
+          "note": "OpenXLA · 机器学习线性代数优化编译器源码"
+        },
+        {
+          "title": "Apache TVM",
+          "url": "https://github.com/apache/tvm",
+          "type": "代码",
+          "lang": "英",
+          "note": "Apache · 端到端张量程序与多硬件编译栈"
+        }
+      ]
+    }
+  ]
+}

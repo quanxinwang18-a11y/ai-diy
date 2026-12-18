@@ -1,0 +1,151 @@
+{
+  "id": "21",
+  "slug": "production",
+  "title": "AI 平台与生产工程",
+  "summary": "AI 系统的实验追踪、模型注册、服务网关、容器编排、可观测性、灰度发布与可靠性工程。",
+  "requires": [
+    "06",
+    "16",
+    "20"
+  ],
+  "scope": [
+    "实验与版本追溯",
+    "MLOps 与 LLMOps",
+    "API 服务与模型网关",
+    "容器编排与模型服务",
+    "链路追踪与可观测性",
+    "SLO、灰度与过载容错"
+  ],
+  "sections": [
+    {
+      "id": "courses-and-books",
+      "title": "课程与可靠性教材",
+      "resources": [
+        {
+          "title": "Full Stack Deep Learning 2022",
+          "url": "https://fullstackdeeplearning.com/course/2022/",
+          "type": "课程",
+          "lang": "英",
+          "note": "FSDL 2022 · 实验管理、部署与模型监控课程"
+        },
+        {
+          "title": "FSDL LLM Bootcamp",
+          "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/",
+          "type": "课程",
+          "lang": "英",
+          "note": "FSDL 2023 · LLMOps 与大模型生产工程课程"
+        },
+        {
+          "title": "MLOps Zoomcamp",
+          "url": "https://github.com/DataTalksClub/mlops-zoomcamp",
+          "type": "课程",
+          "lang": "英",
+          "note": "DataTalksClub · 实验追踪、编排、部署与监控"
+        },
+        {
+          "title": "Google Site Reliability Engineering",
+          "url": "https://sre.google/sre-book/table-of-contents/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · SLO、监控、过载处理与级联故障"
+        },
+        {
+          "title": "The Site Reliability Workbook",
+          "url": "https://sre.google/workbook/table-of-contents/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · SLO 落地、数据流水线与灰度发布"
+        }
+      ]
+    },
+    {
+      "id": "papers-and-guides",
+      "title": "生产工程论文与指南",
+      "resources": [
+        {
+          "title": "Hidden Technical Debt in Machine Learning Systems",
+          "url": "https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Google NeurIPS 2015 · ML 系统技术债"
+        },
+        {
+          "title": "The ML Test Score: A Rubric for ML Production Readiness",
+          "url": "https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Google 2017 · 生产就绪测试与债务清单"
+        },
+        {
+          "title": "Google 机器学习规则",
+          "url": "https://developers.google.com/machine-learning/guides/rules-of-ml?hl=zh-cn",
+          "type": "文档",
+          "lang": "中",
+          "note": "Google · 机器学习工程与训练服务偏差实践指南"
+        },
+        {
+          "title": "OpenAI · Harness Engineering",
+          "url": "https://openai.com/index/harness-engineering/",
+          "type": "文章",
+          "lang": "英",
+          "note": "OpenAI · AI 工程环境、约束与反馈闭环实践"
+        },
+        {
+          "title": "Andrew Ng · Building and Deploying Applications",
+          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-building-deploying-applications-andrew-ng-gyn5e",
+          "type": "文章",
+          "lang": "英",
+          "note": "Andrew Ng · AI 应用构建与生产部署能力框架"
+        }
+      ]
+    },
+    {
+      "id": "platforms-and-tooling",
+      "title": "服务网关、编排与观测",
+      "resources": [
+        {
+          "title": "FastAPI 中文文档",
+          "url": "https://fastapi.tiangolo.com/zh/",
+          "type": "文档",
+          "lang": "中",
+          "note": "FastAPI · 异步接口、流式响应与参数校验框架"
+        },
+        {
+          "title": "LiteLLM Documentation",
+          "url": "https://docs.litellm.ai/",
+          "type": "文档",
+          "lang": "英",
+          "note": "LiteLLM · 多模型统一网关、路由与预算控制"
+        },
+        {
+          "title": "Kubernetes 概念概览",
+          "url": "https://kubernetes.io/zh-cn/docs/concepts/overview/",
+          "type": "文档",
+          "lang": "中",
+          "note": "CNCF · 容器编排、滚动更新与弹性伸缩中文文档"
+        },
+        {
+          "title": "KServe Documentation",
+          "url": "https://kserve.github.io/website/",
+          "type": "文档",
+          "lang": "英",
+          "note": "KServe · Kubernetes 原生模型推理服务标准"
+        },
+        {
+          "title": "MLflow Documentation",
+          "url": "https://mlflow.org/docs/latest/ml/",
+          "type": "文档",
+          "lang": "英",
+          "note": "MLflow · 实验追踪、制品管理与模型注册中心"
+        },
+        {
+          "title": "Langfuse Documentation",
+          "url": "https://langfuse.com/docs",
+          "type": "文档",
+          "lang": "英",
+          "note": "Langfuse · LLM 链路追踪、提示版本与可观测平台"
+        }
+      ]
+    }
+  ]
+}

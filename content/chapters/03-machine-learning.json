@@ -1,0 +1,142 @@
+{
+  "id": "03",
+  "slug": "machine-learning",
+  "title": "机器学习",
+  "summary": "监督与无监督学习模型、广义线性与核方法、集成树模型、泛化理论、正则化与概率校准体系。",
+  "requires": [
+    "01"
+  ],
+  "scope": [
+    "线性与广义线性模型",
+    "决策树与梯度提升",
+    "核方法与支持向量机",
+    "无监督聚类与降维",
+    "泛化界与偏差方差",
+    "模型选择与概率校准"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与经典教材",
+      "resources": [
+        {
+          "title": "Stanford CS229 · Machine Learning",
+          "url": "https://cs229.stanford.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 监督学习、学习理论与无监督方法"
+        },
+        {
+          "title": "Google 机器学习速成课",
+          "url": "https://developers.google.com/machine-learning/crash-course?hl=zh-cn",
+          "type": "课程",
+          "lang": "中",
+          "note": "Google · 线性模型、分类、特征工程与过拟合"
+        },
+        {
+          "title": "Inria · Machine Learning in Python with scikit-learn",
+          "url": "https://inria.github.io/scikit-learn-mooc/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Inria · scikit-learn 开源机器学习课"
+        },
+        {
+          "title": "An Introduction to Statistical Learning (ISLP)",
+          "url": "https://www.statlearning.com/",
+          "type": "教材",
+          "lang": "英",
+          "note": "James 等 · 统计学习导论与 Python 教材"
+        },
+        {
+          "title": "The Elements of Statistical Learning (ESL 2e)",
+          "url": "https://hastie.su.domains/ElemStatLearn/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Hastie 等 · 统计学习理论与集成方法教材"
+        },
+        {
+          "title": "Probabilistic Machine Learning: An Introduction",
+          "url": "https://probml.github.io/pml-book/book1.html",
+          "type": "教材",
+          "lang": "英",
+          "note": "Kevin Murphy · 概率视角机器学习教材"
+        },
+        {
+          "title": "Understanding Machine Learning: From Theory to Algorithms",
+          "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Shalev-Shwartz 等 · 统计学习理论教材"
+        },
+        {
+          "title": "Datawhale 南瓜书 (PumpkinBook)",
+          "url": "https://github.com/datawhalechina/pumpkin-book",
+          "type": "教材",
+          "lang": "中",
+          "note": "Datawhale · 《机器学习》数学公式开源推导"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "代表性论文",
+      "resources": [
+        {
+          "title": "XGBoost: A Scalable Tree Boosting System",
+          "url": "https://arxiv.org/abs/1603.02754",
+          "type": "论文",
+          "lang": "英",
+          "note": "Chen 等 2016 · 梯度提升树系统原论文"
+        },
+        {
+          "title": "A Unified Approach to Interpreting Model Predictions (SHAP)",
+          "url": "https://arxiv.org/abs/1705.07874",
+          "type": "论文",
+          "lang": "英",
+          "note": "Lundberg 等 2017 · Shapley 特征归因"
+        },
+        {
+          "title": "Why Do Tree-Based Models Still Outperform Deep Learning on Tabular Data?",
+          "url": "https://arxiv.org/abs/2207.08815",
+          "type": "论文",
+          "lang": "英",
+          "note": "Grinsztajn 等 2022 · 表格数据模型评测"
+        }
+      ]
+    },
+    {
+      "id": "frameworks-docs",
+      "title": "框架文档与开源工具",
+      "resources": [
+        {
+          "title": "scikit-learn 用户指南",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "scikit-learn 官方 · 经典模型、校准与选模"
+        },
+        {
+          "title": "XGBoost 官方文档",
+          "url": "https://xgboost.readthedocs.io/en/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "XGBoost 官方 · 梯度提升树算法与分布式文档"
+        },
+        {
+          "title": "LightGBM 官方文档",
+          "url": "https://lightgbm.readthedocs.io/en/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Microsoft · 直方图高效梯度提升决策树框架"
+        },
+        {
+          "title": "SHAP",
+          "url": "https://github.com/shap/shap",
+          "type": "代码",
+          "lang": "英",
+          "note": "开源模型可解释性库 · 树模型与通用归因计算"
+        }
+      ]
+    }
+  ]
+}

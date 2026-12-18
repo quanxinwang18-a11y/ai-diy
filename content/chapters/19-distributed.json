@@ -1,0 +1,130 @@
+{
+  "id": "19",
+  "slug": "distributed",
+  "title": "分布式训练与算力集群",
+  "summary": "大模型多卡与多节点并行训练策略、集合通信、显存分片、集群互连与故障容错恢复。",
+  "requires": [
+    "12",
+    "13",
+    "17"
+  ],
+  "scope": [
+    "显存构成与分片",
+    "数据与状态并行",
+    "张量、流水线与专家并行",
+    "集合通信与集群互连",
+    "激活重算与通信重叠",
+    "分布式检查点与容错"
+  ],
+  "sections": [
+    {
+      "id": "courses-and-books",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "How to Scale Your Model",
+          "url": "https://jax-ml.github.io/scaling-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google DeepMind · 矩阵切分、并行训练与集群缩放"
+        },
+        {
+          "title": "The Ultra-Scale Playbook",
+          "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook",
+          "type": "教材",
+          "lang": "英",
+          "note": "Hugging Face · 大模型 5D 并行与集群训练手册"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含并行训练讲义与系统作业"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "核心论文",
+      "resources": [
+        {
+          "title": "Megatron-LM: Training Multi-Billion Parameter Language Models",
+          "url": "https://arxiv.org/abs/1909.08053",
+          "type": "论文",
+          "lang": "英",
+          "note": "NVIDIA 2019 · Transformer 层内张量并行"
+        },
+        {
+          "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+          "url": "https://arxiv.org/abs/1910.02054",
+          "type": "论文",
+          "lang": "英",
+          "note": "Microsoft 2020 · 三阶段状态分片显存优化"
+        },
+        {
+          "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+          "url": "https://arxiv.org/abs/2304.11277",
+          "type": "论文",
+          "lang": "英",
+          "note": "Zhao 等 VLDB 2023 · 全分片数据并行架构实践"
+        },
+        {
+          "title": "MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs",
+          "url": "https://arxiv.org/abs/2402.15627",
+          "type": "论文",
+          "lang": "英",
+          "note": "Jiang 等 NSDI 2024 · 万卡集群训练与容错实践"
+        }
+      ]
+    },
+    {
+      "id": "systems-and-docs",
+      "title": "框架文档与通信库",
+      "resources": [
+        {
+          "title": "PyTorch Distributed Overview",
+          "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch · DDP、FSDP、TP、检查点与容错总览"
+        },
+        {
+          "title": "PyTorch · Activation Checkpointing Techniques",
+          "url": "https://pytorch.org/blog/activation-checkpointing-techniques/",
+          "type": "文章",
+          "lang": "英",
+          "note": "PyTorch · 激活重算策略与显存吞吐权衡"
+        },
+        {
+          "title": "NVIDIA NCCL User Guide",
+          "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/index.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · 多卡多机集合通信原语与调优指南"
+        },
+        {
+          "title": "NVIDIA / nccl-tests",
+          "url": "https://github.com/NVIDIA/nccl-tests",
+          "type": "代码",
+          "lang": "英",
+          "note": "NVIDIA · All-Reduce 等集合通信带宽基准工具"
+        },
+        {
+          "title": "NVIDIA / Megatron-LM",
+          "url": "https://github.com/NVIDIA/Megatron-LM",
+          "type": "代码",
+          "lang": "英",
+          "note": "NVIDIA · 大规模 3D 与上下文并行训练框架"
+        },
+        {
+          "title": "DeepSpeed",
+          "url": "https://github.com/deepspeedai/DeepSpeed",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepSpeed · ZeRO 分片与大规模训练优化库"
+        }
+      ]
+    }
+  ]
+}

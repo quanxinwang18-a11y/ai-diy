@@ -1,0 +1,136 @@
+{
+  "id": "17",
+  "slug": "hardware",
+  "title": "AI 计算机体系结构",
+  "summary": "AI 芯片与并行体系结构、存储层次、Roofline 性能模型、算子分块与硬件剖析方法。",
+  "requires": [
+    "01",
+    "04"
+  ],
+  "scope": [
+    "多核与 GPU 架构",
+    "存储层次与带宽",
+    "Roofline 模型",
+    "算子融合与分块",
+    "混合精度计算",
+    "TPU 与专用加速器"
+  ],
+  "sections": [
+    {
+      "id": "courses",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Stanford CS149 · Parallel Computing",
+          "url": "https://gfxcourses.stanford.edu/cs149/fall24/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2024 · 多核与 GPU 并行架构"
+        },
+        {
+          "title": "CMU 10-714 · Deep Learning Systems",
+          "url": "https://dlsyscourse.org/",
+          "type": "课程",
+          "lang": "英",
+          "note": "CMU · 深度学习硬件加速与系统课程"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含 GPU 体系结构与算子讲义"
+        },
+        {
+          "title": "How to Scale Your Model",
+          "url": "https://jax-ml.github.io/scaling-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "DeepMind · Roofline、TPU 与 GPU"
+        }
+      ]
+    },
+    {
+      "id": "docs-and-articles",
+      "title": "文档与工程长文",
+      "resources": [
+        {
+          "title": "NVIDIA CUDA C++ Programming Guide",
+          "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · CUDA 线程模型、内存层次与硬件规范"
+        },
+        {
+          "title": "NVIDIA · Matrix Multiplication Background User's Guide",
+          "url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · Tensor Core 与 GEMM 分块"
+        },
+        {
+          "title": "NVIDIA Nsight Compute Profiling Guide",
+          "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · 核函数剖析、访存分析与 Roofline"
+        },
+        {
+          "title": "Making Deep Learning Go Brrrr From First Principles",
+          "url": "https://horace.io/brrr_intro.html",
+          "type": "文章",
+          "lang": "英",
+          "note": "Horace He 2022 · 计算、带宽与开销三类瓶颈"
+        }
+      ]
+    },
+    {
+      "id": "kernels-and-benchmarks",
+      "title": "论文、内核库与基准",
+      "resources": [
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135",
+          "type": "论文",
+          "lang": "英",
+          "note": "Dao 等 2022 · IO 感知分块精确注意力"
+        },
+        {
+          "title": "FlashAttention-2: Faster Attention with Better Parallelism",
+          "url": "https://arxiv.org/abs/2307.08691",
+          "type": "论文",
+          "lang": "英",
+          "note": "Tri Dao ICLR 2024 · 线程块并行与工作划分优化"
+        },
+        {
+          "title": "Triton Language",
+          "url": "https://triton-lang.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "OpenAI · GPU 算子编程语言、文档与教程"
+        },
+        {
+          "title": "Dao-AILab / flash-attention",
+          "url": "https://github.com/Dao-AILab/flash-attention",
+          "type": "代码",
+          "lang": "英",
+          "note": "官方 CUDA 与 CUTLASS 高效注意力实现"
+        },
+        {
+          "title": "NVIDIA CUTLASS",
+          "url": "https://github.com/NVIDIA/cutlass",
+          "type": "代码",
+          "lang": "英",
+          "note": "NVIDIA · GEMM 与 Tensor Core 模板库"
+        },
+        {
+          "title": "MLPerf Inference: Datacenter",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+          "type": "基准",
+          "lang": "英",
+          "note": "MLCommons · 数据中心加速器标准性能基准"
+        }
+      ]
+    }
+  ]
+}

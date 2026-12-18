@@ -1,0 +1,164 @@
+{
+  "id": "23",
+  "slug": "evaluation",
+  "title": "AI 评估与实验科学",
+  "summary": "大模型与智能体离线评测体系、裁判偏差、统计显著性与功效分析、A/B 实验与因果推断。",
+  "requires": [
+    "03",
+    "06"
+  ],
+  "scope": [
+    "多维基准与评测框架",
+    "Agent 终态与可靠性",
+    "LLM 裁判与偏差校准",
+    "置信区间与显著性检验",
+    "样本量功效与 A/B 实验",
+    "反事实与因果推断"
+  ],
+  "sections": [
+    {
+      "id": "eval-frameworks",
+      "title": "评测框架、基准与指南",
+      "resources": [
+        {
+          "title": "HELM · Holistic Evaluation of Language Models",
+          "url": "https://crfm.stanford.edu/helm/",
+          "type": "基准",
+          "lang": "英",
+          "note": "Stanford CRFM · 多场景多指标语言模型透明评测"
+        },
+        {
+          "title": "τ-bench: Tool-Agent-User Interaction Benchmark",
+          "url": "https://arxiv.org/abs/2406.12045",
+          "type": "基准",
+          "lang": "英",
+          "note": "Yao 等 2024 · 工具终态验证与 pass^k"
+        },
+        {
+          "title": "EleutherAI / lm-evaluation-harness",
+          "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+          "type": "代码",
+          "lang": "英",
+          "note": "EleutherAI · 开源通用语言模型评测框架"
+        },
+        {
+          "title": "UK AISI / Inspect AI",
+          "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+          "type": "代码",
+          "lang": "英",
+          "note": "UK AISI · 开源大模型与智能体标准化评测框架"
+        },
+        {
+          "title": "Anthropic · Demystifying Evals for AI Agents",
+          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+          "type": "文章",
+          "lang": "英",
+          "note": "Anthropic · 智能体评测集、评分器与可靠性设计"
+        },
+        {
+          "title": "Your AI Product Needs Evals",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Hamel Husain · 产品级离线与在线评测工程方法"
+        },
+        {
+          "title": "Google 良好的数据分析指南",
+          "url": "https://developers.google.com/machine-learning/guides/good-data-analysis?hl=zh-cn",
+          "type": "文档",
+          "lang": "中",
+          "note": "Google · 数据切片、异常排查与分析完整性"
+        }
+      ]
+    },
+    {
+      "id": "eval-papers",
+      "title": "裁判偏差与实验方法论文",
+      "resources": [
+        {
+          "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+          "url": "https://arxiv.org/abs/2306.05685",
+          "type": "论文",
+          "lang": "英",
+          "note": "NeurIPS 2023 · LLM 裁判位置与长度偏差"
+        },
+        {
+          "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+          "url": "https://arxiv.org/abs/2403.04132",
+          "type": "论文",
+          "lang": "英",
+          "note": "ICML 2024 · 匿名成对人类偏好排序评测"
+        },
+        {
+          "title": "The Hitchhiker's Guide to Testing Statistical Significance in NLP",
+          "url": "https://aclanthology.org/P18-1128/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Dror 等 ACL 2018 · NLP 显著性检验与多重校正"
+        },
+        {
+          "title": "Diagnosing Sample Ratio Mismatch in Online Controlled Experiments",
+          "url": "https://www.microsoft.com/en-us/research/publication/diagnosing-sample-ratio-mismatch-in-online-controlled-experiments-a-taxonomy-and-rules-of-thumb-for-practitioners/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Microsoft KDD 2019 · 样本比例失配诊断"
+        },
+        {
+          "title": "A Dirty Dozen: Twelve Metric Interpretation Pitfalls in Online Experiments",
+          "url": "https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Microsoft KDD 2017 · 在线实验指标陷阱"
+        }
+      ]
+    },
+    {
+      "id": "courses-and-causality",
+      "title": "因果推断与统计课程",
+      "resources": [
+        {
+          "title": "Introduction to Causal Inference",
+          "url": "https://www.bradyneal.com/causal-inference-course",
+          "type": "课程",
+          "lang": "英",
+          "note": "Brady Neal · 潜在结果、因果图与双重差分课程"
+        },
+        {
+          "title": "Causal Inference for the Brave and True",
+          "url": "https://matheusfacure.github.io/python-causality-handbook/landing-page.html",
+          "type": "教材",
+          "lang": "英",
+          "note": "Matheus Facure · Python 因果推断开源书"
+        },
+        {
+          "title": "An Introduction to Statistical Learning (ISLP)",
+          "url": "https://www.statlearning.com/",
+          "type": "教材",
+          "lang": "英",
+          "note": "James 等 · 重采样 Bootstrap 与多重检验教材"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含大语言模型评测方法专题讲义"
+        },
+        {
+          "title": "Stanford CS224N · Natural Language Processing with Deep Learning",
+          "url": "https://web.stanford.edu/class/cs224n/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 含语言模型评测与基准分析课程材料"
+        },
+        {
+          "title": "Evan Miller · Sample Size Calculator",
+          "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "Evan Miller · A/B 实验统计功效与样本量计算工具"
+        }
+      ]
+    }
+  ]
+}

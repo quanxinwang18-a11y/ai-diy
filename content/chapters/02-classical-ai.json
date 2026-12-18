@@ -1,0 +1,127 @@
+{
+  "id": "02",
+  "slug": "classical-ai",
+  "title": "人工智能基础理论",
+  "summary": "状态空间搜索、博弈树剪枝、逻辑推理、约束满足问题与概率图模型推断等经典人工智能基础理论。",
+  "requires": [
+    "01"
+  ],
+  "scope": [
+    "状态空间与启发式搜索",
+    "对抗博弈与蒙特卡洛树",
+    "知识表示与逻辑推理",
+    "约束满足与组合优化",
+    "贝叶斯网络与概率推断"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与经典教材",
+      "resources": [
+        {
+          "title": "Artificial Intelligence: A Modern Approach (AIMA 4e)",
+          "url": "https://aima.cs.berkeley.edu/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Russell & Norvig · 人工智能权威教材"
+        },
+        {
+          "title": "Artificial Intelligence: Foundations of Computational Agents (3e)",
+          "url": "https://artint.info/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Poole & Mackworth · 开源计算智能体教材"
+        },
+        {
+          "title": "Harvard CS50's Introduction to AI with Python",
+          "url": "https://cs50.harvard.edu/ai/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Harvard · 搜索、知识表示、不确定性与优化"
+        },
+        {
+          "title": "UC Berkeley CS188 · Introduction to Artificial Intelligence",
+          "url": "https://inst.eecs.berkeley.edu/~cs188/",
+          "type": "课程",
+          "lang": "英",
+          "note": "UC Berkeley · 搜索、博弈、CSP 与贝叶斯网络"
+        },
+        {
+          "title": "Stanford CS221 · Artificial Intelligence",
+          "url": "https://web.stanford.edu/class/cs221/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 搜索、MDP、博弈、逻辑与图模型"
+        },
+        {
+          "title": "Elements of AI",
+          "url": "https://www.elementsofai.com/",
+          "type": "课程",
+          "lang": "英",
+          "note": "赫尔辛基大学 · 人工智能基础概念与问题求解"
+        }
+      ]
+    },
+    {
+      "id": "pgm-papers",
+      "title": "图模型讲义与论文",
+      "resources": [
+        {
+          "title": "Stanford CS228 · Probabilistic Graphical Models Notes",
+          "url": "https://ermongroup.github.io/cs228-notes/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Stanford · 贝叶斯网络、马尔可夫网与概率推断"
+        },
+        {
+          "title": "CMU 10-708 · Probabilistic Graphical Models",
+          "url": "https://www.cs.cmu.edu/~epxing/Class/10708-20/",
+          "type": "课程",
+          "lang": "英",
+          "note": "CMU 2020 · 概率图模型表示、推断与学习"
+        },
+        {
+          "title": "Mastering Chess and Shogi by Self-Play (AlphaZero)",
+          "url": "https://arxiv.org/abs/1712.01815",
+          "type": "论文",
+          "lang": "英",
+          "note": "DeepMind 2017 · 神经网络与蒙特卡洛树搜索"
+        }
+      ]
+    },
+    {
+      "id": "solvers-code",
+      "title": "开源实现与求解器",
+      "resources": [
+        {
+          "title": "aima-python",
+          "url": "https://github.com/aimacode/aima-python",
+          "type": "代码",
+          "lang": "英",
+          "note": "AIMA 官方 · 搜索、逻辑与 CSP 算法实现"
+        },
+        {
+          "title": "Google OR-Tools",
+          "url": "https://developers.google.com/optimization?hl=zh-cn",
+          "type": "文档",
+          "lang": "中",
+          "note": "Google · 约束规划、路径规划与线性优化"
+        },
+        {
+          "title": "Z3 Theorem Prover",
+          "url": "https://github.com/Z3Prover/z3",
+          "type": "代码",
+          "lang": "英",
+          "note": "Microsoft · 开源 SMT 与自动定理证明器"
+        },
+        {
+          "title": "Red Blob Games · Introduction to A*",
+          "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+          "type": "文章",
+          "lang": "英",
+          "note": "Amit Patel · 广度优先与 A* 算法交互图解"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "27",
+  "slug": "autonomy-edge",
+  "title": "自动驾驶与智能终端",
+  "summary": "自动驾驶的定位建图、多传感器感知、端到端规划，以及端侧模型压缩与运行时部署。",
+  "requires": [
+    "17",
+    "20",
+    "26"
+  ],
+  "scope": [
+    "传感器标定与同步定位建图",
+    "鸟瞰图感知与轨迹预测",
+    "端到端自动驾驶架构",
+    "模型剪枝与量化压缩",
+    "端侧运行时与帧预算"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Robotics: Perception, Planning, and Control",
+          "url": "https://www.roboticsbook.org/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Georgia Tech · 感知、SLAM 与状态估计"
+        },
+        {
+          "title": "StachnissLab · Mobile Sensing and SLAM Courses",
+          "url": "https://www.ipb.uni-bonn.de/teaching/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Bonn · SLAM 与概率机器人公开课程"
+        },
+        {
+          "title": "MIT 6.5940 · TinyML and Efficient Deep Learning",
+          "url": "https://efficientml.ai/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT · 剪枝、量化、NAS 与端侧推理"
+        }
+      ]
+    },
+    {
+      "id": "autonomous-driving",
+      "title": "自动驾驶论文与仿真",
+      "resources": [
+        {
+          "title": "Planning-oriented Autonomous Driving (UniAD)",
+          "url": "https://arxiv.org/abs/2212.10156",
+          "type": "论文",
+          "lang": "英",
+          "note": "CVPR 2023 最佳论文 · 端到端规划"
+        },
+        {
+          "title": "BEVFormer: Spatiotemporal Transformers for BEV",
+          "url": "https://arxiv.org/abs/2203.17270",
+          "type": "论文",
+          "lang": "英",
+          "note": "ECCV 2022 · 多相机鸟瞰图时空感知"
+        },
+        {
+          "title": "Waymo Open Dataset",
+          "url": "https://waymo.com/open/about/",
+          "type": "基准",
+          "lang": "英",
+          "note": "Waymo · 感知、运动预测与端到端驾驶公开数据集"
+        },
+        {
+          "title": "nuScenes Dataset",
+          "url": "https://www.nuscenes.org/",
+          "type": "基准",
+          "lang": "英",
+          "note": "Motional · 多传感器自动驾驶感知与预测基准"
+        },
+        {
+          "title": "CARLA Simulator Documentation",
+          "url": "https://carla.readthedocs.io/en/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "开源城市自动驾驶仿真器、传感器与交通流文档"
+        },
+        {
+          "title": "Autoware",
+          "url": "https://github.com/autowarefoundation/autoware",
+          "type": "代码",
+          "lang": "英",
+          "note": "开源全栈自动驾驶软件与工具链"
+        }
+      ]
+    },
+    {
+      "id": "edge-runtime",
+      "title": "端侧运行时与基准",
+      "resources": [
+        {
+          "title": "PyTorch ExecuTorch Documentation",
+          "url": "https://docs.pytorch.org/executorch/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "PyTorch · 移动端与嵌入式设备端侧推理运行时"
+        },
+        {
+          "title": "ggml-org / llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "type": "代码",
+          "lang": "英",
+          "note": "C/C++ 跨平台本地与端侧大语言模型量化引擎"
+        },
+        {
+          "title": "ONNX Runtime",
+          "url": "https://onnxruntime.ai/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Microsoft · 跨硬件与端侧加速推理引擎文档"
+        },
+        {
+          "title": "Google AI Edge · LiteRT",
+          "url": "https://ai.google.dev/edge/litert",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google · 移动端与微控制器端侧推理框架"
+        },
+        {
+          "title": "MLPerf Inference: Edge",
+          "url": "https://mlcommons.org/benchmarks/inference-edge/",
+          "type": "基准",
+          "lang": "英",
+          "note": "MLCommons · 端侧单流、多流与离线延迟功耗基准"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "08",
+  "slug": "vision",
+  "title": "计算机视觉与空间智能",
+  "summary": "图像识别、目标检测与分割、视觉自监督表征、多视图几何、三维重建、新视角合成与文档版面理解。",
+  "requires": [
+    "01",
+    "04"
+  ],
+  "scope": [
+    "分类、检测与分割",
+    "ViT 与视觉自监督",
+    "相机模型与多视图几何",
+    "三维表示与新视角合成",
+    "视频与空间理解",
+    "OCR 与文档版面解析"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "Stanford CS231n · Deep Learning for Computer Vision",
+          "url": "https://cs231n.stanford.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 视觉识别、检测分割、视频与三维视觉"
+        },
+        {
+          "title": "Stanford CS231n 课程讲义",
+          "url": "https://cs231n.github.io/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Stanford · 卷积网络与视觉深度学习开源讲义"
+        },
+        {
+          "title": "Stanford CS231A · Computer Vision, From 3D Reconstruction to Recognition",
+          "url": "https://web.stanford.edu/class/cs231a/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford · 相机投影、极线几何与立体视觉课程"
+        },
+        {
+          "title": "Computer Vision: Algorithms and Applications (2nd Edition)",
+          "url": "https://szeliski.org/Book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Szeliski 2022 · 计算机视觉开源经典教材"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "核心论文",
+      "resources": [
+        {
+          "title": "An Image is Worth 16x16 Words (ViT)",
+          "url": "https://arxiv.org/abs/2010.11929",
+          "type": "论文",
+          "lang": "英",
+          "note": "Google 2020 · ViT 视觉架构原论文"
+        },
+        {
+          "title": "End-to-End Object Detection with Transformers (DETR)",
+          "url": "https://arxiv.org/abs/2005.12872",
+          "type": "论文",
+          "lang": "英",
+          "note": "Carion 等 2020 · 端到端集合预测目标检测"
+        },
+        {
+          "title": "Masked Autoencoders Are Scalable Vision Learners (MAE)",
+          "url": "https://arxiv.org/abs/2111.06377",
+          "type": "论文",
+          "lang": "英",
+          "note": "He 等 2021 · 掩码自编码器视觉自监督预训练"
+        },
+        {
+          "title": "DINOv2: Learning Robust Visual Features without Supervision",
+          "url": "https://arxiv.org/abs/2304.07193",
+          "type": "论文",
+          "lang": "英",
+          "note": "Oquab 等 2023 · 无监督通用视觉特征基础模型"
+        },
+        {
+          "title": "Segment Anything (SAM)",
+          "url": "https://arxiv.org/abs/2304.02643",
+          "type": "论文",
+          "lang": "英",
+          "note": "Kirillov 等 2023 · 可提示通用图像分割模型"
+        },
+        {
+          "title": "NeRF: Representing Scenes as Neural Radiance Fields",
+          "url": "https://arxiv.org/abs/2003.08934",
+          "type": "论文",
+          "lang": "英",
+          "note": "Mildenhall 等 2020 · 神经辐射场新视角合成"
+        },
+        {
+          "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+          "url": "https://arxiv.org/abs/2308.04079",
+          "type": "论文",
+          "lang": "英",
+          "note": "Kerbl 等 2023 · 实时三维高斯溅射重建渲染"
+        }
+      ]
+    },
+    {
+      "id": "projects-benchmarks",
+      "title": "开源项目、文档与基准",
+      "resources": [
+        {
+          "title": "Habitat-Lab",
+          "url": "https://github.com/facebookresearch/habitat-lab",
+          "type": "代码",
+          "lang": "英",
+          "note": "Meta AI · 三维具身视觉仿真与多传感器平台"
+        },
+        {
+          "title": "timm (PyTorch Image Models)",
+          "url": "https://github.com/huggingface/pytorch-image-models",
+          "type": "代码",
+          "lang": "英",
+          "note": "Hugging Face · 视觉骨干网络与预训练权重库"
+        },
+        {
+          "title": "Qwen3-VL",
+          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "type": "代码",
+          "lang": "英",
+          "note": "Qwen · 视觉理解、OCR 与复杂文档解析模型"
+        },
+        {
+          "title": "PaddleOCR 官方文档",
+          "url": "https://www.paddleocr.ai/latest/",
+          "type": "文档",
+          "lang": "中",
+          "note": "飞桨 · 通用 OCR、版面分析与表格结构识别"
+        },
+        {
+          "title": "Docling",
+          "url": "https://github.com/docling-project/docling",
+          "type": "代码",
+          "lang": "英",
+          "note": "IBM · 开源 PDF 与多格式文档结构解析"
+        },
+        {
+          "title": "COCO Dataset",
+          "url": "https://cocodataset.org/",
+          "type": "基准",
+          "lang": "英",
+          "note": "目标检测、实例分割与关键点标准评测基准"
+        }
+      ]
+    }
+  ]
+}

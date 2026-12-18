@@ -1,0 +1,131 @@
+{
+  "id": "29",
+  "slug": "industry",
+  "title": "AI 行业应用",
+  "summary": "制造质检、时序预测与运筹优化、金融风控、医疗健康、教育客服与遥感等行业应用。",
+  "requires": [
+    "06",
+    "08",
+    "23",
+    "25"
+  ],
+  "scope": [
+    "工业视觉与异常检测",
+    "时序预测与滚动回测",
+    "运筹优化与路径排班",
+    "金融反欺诈与标签延迟",
+    "医疗健康与临床数据",
+    "遥感影像与空间泄漏"
+  ],
+  "sections": [
+    {
+      "id": "forecasting-or",
+      "title": "时序预测与运筹优化",
+      "resources": [
+        {
+          "title": "预测：方法与实践（第 3 版）",
+          "url": "https://otexts.com/fpp3cn/",
+          "type": "教材",
+          "lang": "中",
+          "note": "Hyndman 等 · 经典时序预测开源中文版"
+        },
+        {
+          "title": "Google OR-Tools",
+          "url": "https://developers.google.com/optimization?hl=zh-cn",
+          "type": "文档",
+          "lang": "中",
+          "note": "Google · 线性规划、车辆路径与人员排班优化库"
+        },
+        {
+          "title": "Chronos: Learning the Language of Time Series",
+          "url": "https://arxiv.org/abs/2403.07815",
+          "type": "论文",
+          "lang": "英",
+          "note": "Amazon 2024 · 预训练时序基础模型"
+        },
+        {
+          "title": "M5 Forecasting Accuracy",
+          "url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/overview",
+          "type": "基准",
+          "lang": "英",
+          "note": "Walmart · 零售层级需求预测标准评测竞赛"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing-finance-health",
+      "title": "制造、金融与医疗",
+      "resources": [
+        {
+          "title": "MVTec Anomaly Detection Datasets",
+          "url": "https://www.mvtec.com/company/research/datasets",
+          "type": "基准",
+          "lang": "英",
+          "note": "MVTec · 工业表面缺陷检测与定位基准数据集家族"
+        },
+        {
+          "title": "Machine Learning for Credit Card Fraud Detection",
+          "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/",
+          "type": "教材",
+          "lang": "英",
+          "note": "ULB · 不平衡样本、日期切分与延迟标签风控手册"
+        },
+        {
+          "title": "MIT 6.S897 · Machine Learning for Healthcare",
+          "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT · 电子病历与临床队列建模课程"
+        },
+        {
+          "title": "PhysioNet",
+          "url": "https://physionet.org/",
+          "type": "基准",
+          "lang": "英",
+          "note": "MIT · MIMIC 等公开临床生理信号与医疗数据平台"
+        },
+        {
+          "title": "High-Performance Medicine: Human and AI",
+          "url": "https://www.nature.com/articles/s41591-018-0300-7",
+          "type": "论文",
+          "lang": "英",
+          "note": "Nature Medicine 2019 · 临床 AI 综述"
+        }
+      ]
+    },
+    {
+      "id": "service-geospatial",
+      "title": "服务、教育与遥感",
+      "resources": [
+        {
+          "title": "Generative AI at Work",
+          "url": "https://arxiv.org/abs/2304.11771",
+          "type": "论文",
+          "lang": "英",
+          "note": "2023 · 企业客服现场生产率实证"
+        },
+        {
+          "title": "Riiid Answer Correctness Prediction",
+          "url": "https://www.kaggle.com/competitions/riiid-test-answer-prediction/overview",
+          "type": "基准",
+          "lang": "英",
+          "note": "EdNet · 知识追踪与学生作答序列预测公开基准"
+        },
+        {
+          "title": "Earth Data Science · Multispectral Remote Sensing",
+          "url": "https://www.earthdatascience.org/courses/use-data-open-source-python/multispectral-remote-sensing/",
+          "type": "课程",
+          "lang": "英",
+          "note": "CU Boulder · 开源 Python 遥感栅格处理课程"
+        },
+        {
+          "title": "Google Earth Engine Guides",
+          "url": "https://developers.google.com/earth-engine/guides",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google · 卫星影像云计算与地理空间分析平台"
+        }
+      ]
+    }
+  ]
+}

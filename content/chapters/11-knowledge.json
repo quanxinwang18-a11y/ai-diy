@@ -1,0 +1,170 @@
+{
+  "id": "11",
+  "slug": "knowledge",
+  "title": "知识工程与信息检索",
+  "summary": "知识图谱与图表示学习、全文与稠密向量检索、近似近邻索引、RAG 与结构化查询。",
+  "requires": [
+    "06",
+    "07",
+    "10"
+  ],
+  "scope": [
+    "全文检索与混合召回",
+    "向量索引与 ANN",
+    "检索增强生成 RAG",
+    "知识图谱与语义层",
+    "图神经网络与 GraphRAG"
+  ],
+  "sections": [
+    {
+      "id": "ir-vector",
+      "title": "检索引擎与向量索引",
+      "resources": [
+        {
+          "title": "Practical BM25: The BM25 Algorithm and Its Variables",
+          "url": "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables",
+          "type": "文章",
+          "lang": "英",
+          "note": "Elastic · BM25 词频饱和与长度归一化原理"
+        },
+        {
+          "title": "Elasticsearch · Ranking and Reranking",
+          "url": "https://www.elastic.co/docs/solutions/search/ranking",
+          "type": "文档",
+          "lang": "英",
+          "note": "多路召回、RRF 倒数排名融合与重排文档"
+        },
+        {
+          "title": "Sentence Transformers 官方文档",
+          "url": "https://www.sbert.net/",
+          "type": "文档",
+          "lang": "英",
+          "note": "双编码器稠密检索、负样本训练与交叉重排"
+        },
+        {
+          "title": "Efficient and Robust ANN Search Using HNSW Graphs",
+          "url": "https://arxiv.org/abs/1603.09320",
+          "type": "论文",
+          "lang": "英",
+          "note": "Malkov & Yashunin · 分层导航小世界图索引"
+        },
+        {
+          "title": "Faiss",
+          "url": "https://github.com/facebookresearch/faiss",
+          "type": "代码",
+          "lang": "英",
+          "note": "Meta AI · FLAT、IVF、PQ 与 HNSW 向量库"
+        },
+        {
+          "title": "Milvus 中文文档",
+          "url": "https://milvus.io/docs/zh",
+          "type": "文档",
+          "lang": "中",
+          "note": "开源向量数据库中文手册 · 索引与分布式检索"
+        }
+      ]
+    },
+    {
+      "id": "rag",
+      "title": "RAG 与结构化查询",
+      "resources": [
+        {
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "url": "https://arxiv.org/abs/2005.11401",
+          "type": "论文",
+          "lang": "英",
+          "note": "Lewis 等 2020 · RAG 检索增强生成奠基论文"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/",
+          "type": "论文",
+          "lang": "英",
+          "note": "TACL 2024 · 长上下文证据位置敏感性研究"
+        },
+        {
+          "title": "All-in-RAG",
+          "url": "https://datawhalechina.github.io/all-in-rag/",
+          "type": "教材",
+          "lang": "中",
+          "note": "Datawhale 中文教程 · 索引、混合检索与 SQL"
+        },
+        {
+          "title": "Ragas 官方文档",
+          "url": "https://docs.ragas.io/en/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "RAG 检索命中率、忠实度与答案质量评估框架"
+        },
+        {
+          "title": "dbt MetricFlow",
+          "url": "https://docs.getdbt.com/docs/build/about-metricflow",
+          "type": "文档",
+          "lang": "英",
+          "note": "面向指标口径与结构化查询的统一语义层"
+        }
+      ]
+    },
+    {
+      "id": "graphs",
+      "title": "知识图谱与图学习",
+      "resources": [
+        {
+          "title": "Knowledge Graphs",
+          "url": "https://kgbook.org/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Hogan 等 · 图数据模型、查询、本体与嵌入"
+        },
+        {
+          "title": "Graph Representation Learning",
+          "url": "https://www.cs.mcgill.ca/~wlh/grl_book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Hamilton · 图嵌入与图神经网络开源教材"
+        },
+        {
+          "title": "Stanford CS224W · Machine Learning with Graphs",
+          "url": "https://web.stanford.edu/class/cs224w/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Jure Leskovec · 图表示学习与消息传递课程"
+        },
+        {
+          "title": "PyTorch Geometric (PyG) 官方文档",
+          "url": "https://pytorch-geometric.readthedocs.io/en/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "图神经网络框架官方文档与节点边预测教程"
+        },
+        {
+          "title": "Microsoft GraphRAG",
+          "url": "https://microsoft.github.io/graphrag/",
+          "type": "代码",
+          "lang": "英",
+          "note": "微软开源 · 社区摘要与全局/局部图检索框架"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "title": "检索与查询基准",
+      "resources": [
+        {
+          "title": "BEIR: Heterogeneous Benchmark for Information Retrieval",
+          "url": "https://arxiv.org/abs/2104.08663",
+          "type": "基准",
+          "lang": "英",
+          "note": "NeurIPS 2021 · 跨 18 数据集零样本检索基准"
+        },
+        {
+          "title": "Yale Spider",
+          "url": "https://yale-lily.github.io/spider",
+          "type": "基准",
+          "lang": "英",
+          "note": "耶鲁大学 · 跨领域复杂 Text-to-SQL 基准"
+        }
+      ]
+    }
+  ]
+}

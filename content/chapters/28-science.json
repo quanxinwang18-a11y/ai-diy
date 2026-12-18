@@ -1,0 +1,144 @@
+{
+  "id": "28",
+  "slug": "science",
+  "title": "AI for Science",
+  "summary": "科学计算数值基线、物理约束神经网络、神经算子，以及生命科学、气象与材料发现模型。",
+  "requires": [
+    "01",
+    "04",
+    "06"
+  ],
+  "scope": [
+    "数值求解与离散误差",
+    "物理约束与可微模拟",
+    "神经算子与偏微分方程",
+    "蛋白质与生物分子预测",
+    "全球气象与地球系统",
+    "材料发现与实验验证"
+  ],
+  "sections": [
+    {
+      "id": "foundations",
+      "title": "教材、文档与综述",
+      "resources": [
+        {
+          "title": "Physics-based Deep Learning",
+          "url": "https://physicsbaseddeeplearning.org/",
+          "type": "教材",
+          "lang": "英",
+          "note": "TUM · 物理约束与可微模拟开源教材"
+        },
+        {
+          "title": "SciPy · Integration and ODEs",
+          "url": "https://docs.scipy.org/doc/scipy/reference/integrate.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "SciPy · 常微分方程数值求解与误差容限参考"
+        },
+        {
+          "title": "Scientific Discovery in the Age of AI",
+          "url": "https://www.nature.com/articles/s41586-023-06221-2",
+          "type": "论文",
+          "lang": "英",
+          "note": "Nature 2023 · AI 科学发现全景综述"
+        },
+        {
+          "title": "Google DeepMind · GraphCast Overview",
+          "url": "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Google DeepMind · 全球中期气象预报模型解析"
+        }
+      ]
+    },
+    {
+      "id": "landmark-papers",
+      "title": "里程碑论文",
+      "resources": [
+        {
+          "title": "Physics Informed Deep Learning (PINNs)",
+          "url": "https://arxiv.org/abs/1711.10561",
+          "type": "论文",
+          "lang": "英",
+          "note": "2017 · 物理方程残差约束神经网络"
+        },
+        {
+          "title": "Fourier Neural Operator for Parametric PDEs",
+          "url": "https://arxiv.org/abs/2010.08895",
+          "type": "论文",
+          "lang": "英",
+          "note": "ICLR 2021 · 傅里叶神经算子求解框架"
+        },
+        {
+          "title": "Highly Accurate Protein Structure Prediction (AlphaFold 2)",
+          "url": "https://www.nature.com/articles/s41586-021-03819-2",
+          "type": "论文",
+          "lang": "英",
+          "note": "Nature 2021 · 原子级蛋白质结构预测"
+        },
+        {
+          "title": "Biomolecular Interactions with AlphaFold 3",
+          "url": "https://www.nature.com/articles/s41586-024-07487-w",
+          "type": "论文",
+          "lang": "英",
+          "note": "Nature 2024 · 生物分子复合物扩散模型"
+        },
+        {
+          "title": "Global Weather Forecasting with GraphCast",
+          "url": "https://arxiv.org/abs/2212.12794",
+          "type": "论文",
+          "lang": "英",
+          "note": "Science 2023 · 图网络全球中期天气预报"
+        },
+        {
+          "title": "Scaling Deep Learning for Materials Discovery (GNoME)",
+          "url": "https://www.nature.com/articles/s41586-023-06735-9",
+          "type": "论文",
+          "lang": "英",
+          "note": "Nature 2023 · 晶体材料稳定性发现"
+        }
+      ]
+    },
+    {
+      "id": "code-benchmarks",
+      "title": "开源框架与基准",
+      "resources": [
+        {
+          "title": "neuraloperator / neuraloperator",
+          "url": "https://github.com/neuraloperator/neuraloperator",
+          "type": "代码",
+          "lang": "英",
+          "note": "PyTorch 神经算子与 FNO 官方库"
+        },
+        {
+          "title": "lululxvi / DeepXDE",
+          "url": "https://github.com/lululxvi/deepxde",
+          "type": "代码",
+          "lang": "英",
+          "note": "物理信息神经网络与 DeepONet 科学机器学习库"
+        },
+        {
+          "title": "Google DeepMind / WeatherNext",
+          "url": "https://github.com/google-deepmind/weathernext",
+          "type": "代码",
+          "lang": "英",
+          "note": "GraphCast 与 GenCast 气象模型官方代码仓库"
+        },
+        {
+          "title": "WeatherBench 2",
+          "url": "https://github.com/google-research/weatherbench2",
+          "type": "基准",
+          "lang": "英",
+          "note": "Google Research · 全球数据驱动气象预报评测基准"
+        },
+        {
+          "title": "PDEBench",
+          "url": "https://github.com/pdebench/PDEBench",
+          "type": "基准",
+          "lang": "英",
+          "note": "NeurIPS 2022 · 偏微分方程科学计算基准数据集"
+        }
+      ]
+    }
+  ]
+}

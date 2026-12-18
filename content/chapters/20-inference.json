@@ -1,0 +1,184 @@
+{
+  "id": "20",
+  "slug": "inference",
+  "title": "大模型推理与部署",
+  "summary": "大语言模型推理引擎的 KV Cache 管理、连续批处理、投机解码、低比特量化、PD 分离与压测。",
+  "requires": [
+    "12",
+    "17"
+  ],
+  "scope": [
+    "Prefill 与 Decode",
+    "KV Cache 与前缀复用",
+    "连续批处理与调度",
+    "低比特量化与投机解码",
+    "PD 分离与多节点路由",
+    "时延、吞吐与 Goodput"
+  ],
+  "sections": [
+    {
+      "id": "foundations",
+      "title": "教材、课程与工程解析",
+      "resources": [
+        {
+          "title": "How to Scale Your Model",
+          "url": "https://jax-ml.github.io/scaling-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google DeepMind · 推理显存、延迟与服务缩放"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 含大模型推理与解码讲义"
+        },
+        {
+          "title": "Mastering LLM Techniques: Inference Optimization",
+          "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+          "type": "文章",
+          "lang": "英",
+          "note": "NVIDIA · KV Cache、批处理与推理瓶颈解析"
+        },
+        {
+          "title": "Hugging Face · KV Cache Quantization",
+          "url": "https://huggingface.co/blog/kv-cache-quantization",
+          "type": "文章",
+          "lang": "英",
+          "note": "Hugging Face · KV 缓存低比特量化与显存分析"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "核心系统论文",
+      "resources": [
+        {
+          "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+          "url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+          "type": "论文",
+          "lang": "英",
+          "note": "Yu 等 OSDI 2022 · 迭代级连续批处理调度"
+        },
+        {
+          "title": "Efficient Memory Management for LLM Serving with PagedAttention",
+          "url": "https://arxiv.org/abs/2309.06180",
+          "type": "论文",
+          "lang": "英",
+          "note": "Kwon 等 SOSP 2023 · vLLM 分页注意力架构"
+        },
+        {
+          "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+          "url": "https://arxiv.org/abs/2312.07104",
+          "type": "论文",
+          "lang": "英",
+          "note": "Zheng 等 2024 · RadixAttention"
+        },
+        {
+          "title": "DistServe: Disaggregating Prefill and Decoding for LLM Serving",
+          "url": "https://arxiv.org/abs/2401.09670",
+          "type": "论文",
+          "lang": "英",
+          "note": "Zhong 等 OSDI 2024 · 预填充与解码分离架构"
+        },
+        {
+          "title": "Fast Inference from Transformers via Speculative Decoding",
+          "url": "https://arxiv.org/abs/2211.17192",
+          "type": "论文",
+          "lang": "英",
+          "note": "Leviathan 等 ICML 2023 · 草稿验证无损加速"
+        },
+        {
+          "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+          "url": "https://arxiv.org/abs/2306.00978",
+          "type": "论文",
+          "lang": "英",
+          "note": "MIT MLSys 2024 · 激活感知 4-bit 量化"
+        }
+      ]
+    },
+    {
+      "id": "engines",
+      "title": "推理引擎、路由与文档",
+      "resources": [
+        {
+          "title": "vLLM Documentation",
+          "url": "https://docs.vllm.ai/en/stable/",
+          "type": "文档",
+          "lang": "英",
+          "note": "vLLM · 服务配置、前缀缓存、投机解码与压测文档"
+        },
+        {
+          "title": "vLLM",
+          "url": "https://github.com/vllm-project/vllm",
+          "type": "代码",
+          "lang": "英",
+          "note": "vLLM Project · 高吞吐开源大模型推理引擎"
+        },
+        {
+          "title": "vLLM Ascend 官方文档",
+          "url": "https://docs.vllm.ai/projects/ascend/zh-cn/main/",
+          "type": "文档",
+          "lang": "中",
+          "note": "vLLM Ascend · 昇腾 NPU 推理后端中文文档"
+        },
+        {
+          "title": "SGLang Documentation",
+          "url": "https://docs.sglang.io/",
+          "type": "文档",
+          "lang": "英",
+          "note": "SGLang · RadixCache 与 PD 分离文档"
+        },
+        {
+          "title": "SGLang Learning Materials",
+          "url": "https://github.com/sgl-project/sgl-learning-materials",
+          "type": "文档",
+          "lang": "英",
+          "note": "SGLang 团队 · 调度、并行与服务架构资料汇编"
+        },
+        {
+          "title": "NVIDIA TensorRT-LLM",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM",
+          "type": "代码",
+          "lang": "英",
+          "note": "NVIDIA · GPU 高性能推理算子与量化引擎"
+        },
+        {
+          "title": "NVIDIA Dynamo Documentation",
+          "url": "https://docs.nvidia.com/dynamo/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · 分布式分离推理编排与缓存感知路由"
+        },
+        {
+          "title": "llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "type": "代码",
+          "lang": "英",
+          "note": "ggml-org · GGUF 量化与本地推理引擎"
+        }
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "title": "压测与标准基准",
+      "resources": [
+        {
+          "title": "GenAI-Bench",
+          "url": "https://sgl-project.github.io/genai-bench/",
+          "type": "基准",
+          "lang": "英",
+          "note": "SGLang 团队 · 在线推理吞吐与延迟场景压测框架"
+        },
+        {
+          "title": "MLPerf Inference: Datacenter",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+          "type": "基准",
+          "lang": "英",
+          "note": "MLCommons · Server 与 Offline 基准"
+        }
+      ]
+    }
+  ]
+}

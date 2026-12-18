@@ -1,0 +1,163 @@
+{
+  "id": "14",
+  "slug": "generative-models",
+  "title": "深度生成模型",
+  "summary": "自回归、VAE、GAN、可逆流、扩散模型与流匹配的数学原理，以及图像与视频生成评估。",
+  "requires": [
+    "04",
+    "12"
+  ],
+  "scope": [
+    "自回归与似然建模",
+    "VAE 与 GAN",
+    "得分匹配与扩散模型",
+    "潜空间扩散与 DiT",
+    "流匹配与连续流",
+    "视频生成与时空建模"
+  ],
+  "sections": [
+    {
+      "id": "courses",
+      "title": "课程与入门资料",
+      "resources": [
+        {
+          "title": "Stanford CS236 · Deep Generative Models",
+          "url": "https://deepgenerativemodels.github.io/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 课程 · 自回归、VAE、流模型与 GAN"
+        },
+        {
+          "title": "MIT 6.S978 · Deep Generative Models",
+          "url": "https://mit-6s978.github.io/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT 2024 · 生成模型算法与图像生成实现"
+        },
+        {
+          "title": "MIT 6.S184 · Generative AI with Stochastic Differential Equations",
+          "url": "https://diffusion.csail.mit.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT · 连续时间视角下的流匹配与扩散模型"
+        },
+        {
+          "title": "Stanford CS231n · Deep Learning for Computer Vision",
+          "url": "https://cs231n.stanford.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 视觉课 · 含生成模型、扩散与作业"
+        },
+        {
+          "title": "Hugging Face Diffusion Models Course",
+          "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
+          "type": "课程",
+          "lang": "英",
+          "note": "开源实践课 · 扩散原理、条件引导与潜扩散"
+        }
+      ]
+    },
+    {
+      "id": "foundations",
+      "title": "经典生成与扩散论文",
+      "resources": [
+        {
+          "title": "Auto-Encoding Variational Bayes",
+          "url": "https://arxiv.org/abs/1312.6114",
+          "type": "论文",
+          "lang": "英",
+          "note": "Kingma 等 2013 · 变分自编码器 VAE"
+        },
+        {
+          "title": "Generative Adversarial Nets",
+          "url": "https://arxiv.org/abs/1406.2661",
+          "type": "论文",
+          "lang": "英",
+          "note": "Goodfellow 等 2014 · 生成对抗网络 GAN"
+        },
+        {
+          "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+          "url": "https://arxiv.org/abs/1907.05600",
+          "type": "论文",
+          "lang": "英",
+          "note": "Song & Ermon 2019 · 分数匹配与朗之万采样"
+        },
+        {
+          "title": "Yang Song · Score-Based Generative Modeling",
+          "url": "https://yang-song.net/blog/2021/score/",
+          "type": "文章",
+          "lang": "英",
+          "note": "作者长文 · 基于分数与 SDE 的统一扩散视角"
+        },
+        {
+          "title": "Denoising Diffusion Probabilistic Models (DDPM)",
+          "url": "https://arxiv.org/abs/2006.11239",
+          "type": "论文",
+          "lang": "英",
+          "note": "Ho 等 2020 · 去噪扩散概率模型奠基论文"
+        },
+        {
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "url": "https://arxiv.org/abs/2112.10752",
+          "type": "论文",
+          "lang": "英",
+          "note": "Rombach 等 2022 · 潜空间扩散 LDM"
+        }
+      ]
+    },
+    {
+      "id": "modern-gen",
+      "title": "现代图像与视频生成",
+      "resources": [
+        {
+          "title": "Flow Matching for Generative Modeling",
+          "url": "https://arxiv.org/abs/2210.02747",
+          "type": "论文",
+          "lang": "英",
+          "note": "Lipman 等 2023 · 连续流与条件速度场匹配"
+        },
+        {
+          "title": "Scalable Diffusion Models with Transformers (DiT)",
+          "url": "https://arxiv.org/abs/2212.09748",
+          "type": "论文",
+          "lang": "英",
+          "note": "Peebles & Xie 2023 · DiT 扩散架构"
+        },
+        {
+          "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+          "url": "https://arxiv.org/abs/2503.20314",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里通义 2025 · 开源视频扩散架构与时空压缩"
+        },
+        {
+          "title": "Video Generation Models as World Simulators",
+          "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
+          "type": "报告",
+          "lang": "英",
+          "note": "OpenAI 2024 · Sora 时空块表示研究报告"
+        }
+      ]
+    },
+    {
+      "id": "tools-eval",
+      "title": "开发框架与评测基准",
+      "resources": [
+        {
+          "title": "Hugging Face Diffusers 中文文档",
+          "url": "https://huggingface.co/docs/diffusers/zh/index",
+          "type": "文档",
+          "lang": "中",
+          "note": "主流扩散模型管道、调度器与训练中文手册"
+        },
+        {
+          "title": "VBench",
+          "url": "https://vchitect.github.io/VBench-project/",
+          "type": "基准",
+          "lang": "英",
+          "note": "视频生成分维度基准 · 画质、运动与一致性"
+        }
+      ]
+    }
+  ]
+}

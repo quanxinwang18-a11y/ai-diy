@@ -1,0 +1,135 @@
+{
+  "id": "10",
+  "slug": "ranking",
+  "title": "搜索、推荐与广告",
+  "summary": "信息检索相关性度量、多阶段召回与排序、学习排序、曝光偏差校正与广告拍卖机制。",
+  "requires": [
+    "03",
+    "06"
+  ],
+  "scope": [
+    "相关性与排序指标",
+    "召回与粗精排架构",
+    "Learning to Rank",
+    "位置与曝光偏差",
+    "广告竞价与机制设计"
+  ],
+  "sections": [
+    {
+      "id": "courses",
+      "title": "课程与经典教材",
+      "resources": [
+        {
+          "title": "Introduction to Information Retrieval",
+          "url": "https://nlp.stanford.edu/IR-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Manning 等 · 经典信息检索与排序教材"
+        },
+        {
+          "title": "Google 推荐系统课程",
+          "url": "https://developers.google.com/machine-learning/recommendation?hl=zh-cn",
+          "type": "课程",
+          "lang": "中",
+          "note": "Google 官方中文课 · 候选生成、打分与重排"
+        },
+        {
+          "title": "Datawhale Fun-Rec",
+          "url": "https://github.com/datawhalechina/fun-rec",
+          "type": "教材",
+          "lang": "中",
+          "note": "开源中文推荐教程 · 召回、排序与重排实践"
+        },
+        {
+          "title": "Networks, Crowds, and Markets",
+          "url": "https://www.cs.cornell.edu/home/kleinber/networks-book/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Easley & Kleinberg · 含匹配市场与广告拍卖"
+        },
+        {
+          "title": "Stanford MS&E 233 · Game Theory, Data Science and AI",
+          "url": "https://web.stanford.edu/class/msande233/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 课程 · 拍卖理论、定价与市场机制"
+        },
+        {
+          "title": "Tim Roughgarden · Algorithmic Game Theory",
+          "url": "https://timroughgarden.org/f13/f13.html",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 经典课 · 机制设计与广义二价拍卖"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "title": "排序模型与偏差论文",
+      "resources": [
+        {
+          "title": "From RankNet to LambdaRank to LambdaMART: An Overview",
+          "url": "https://www.microsoft.com/en-us/research/publication/from-ranknet-to-lambdarank-to-lambdamart-an-overview/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Chris Burges 2010 · 学习排序算法经典综述"
+        },
+        {
+          "title": "Wide & Deep Learning for Recommender Systems",
+          "url": "https://arxiv.org/abs/1606.07792",
+          "type": "论文",
+          "lang": "英",
+          "note": "Google 2016 · 记忆与泛化联合排序架构"
+        },
+        {
+          "title": "Deep Interest Network for Click-Through Rate Prediction",
+          "url": "https://arxiv.org/abs/1706.06978",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里巴巴 2018 · 面向候选物品的注意力 CTR"
+        },
+        {
+          "title": "Unbiased Learning-to-Rank with Biased Feedback",
+          "url": "https://arxiv.org/abs/1608.04468",
+          "type": "论文",
+          "lang": "英",
+          "note": "Joachims 等 2017 · 位置偏差与逆倾向加权"
+        }
+      ]
+    },
+    {
+      "id": "frameworks",
+      "title": "开源框架与排序文档",
+      "resources": [
+        {
+          "title": "Microsoft Recommenders",
+          "url": "https://github.com/recommenders-team/recommenders",
+          "type": "代码",
+          "lang": "英",
+          "note": "协同过滤、双塔召回、深度排序与离线评估"
+        },
+        {
+          "title": "TensorFlow Recommenders",
+          "url": "https://www.tensorflow.org/recommenders",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google 推荐系统官方库 · 召回与排序指南"
+        },
+        {
+          "title": "XGBoost · Learning to Rank",
+          "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "梯度提升树排序目标、位置偏差与分组训练"
+        },
+        {
+          "title": "scikit-learn · Ranking Metrics (NDCG)",
+          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "NDCG 相关性排序指标官方定义与实现参考"
+        }
+      ]
+    }
+  ]
+}

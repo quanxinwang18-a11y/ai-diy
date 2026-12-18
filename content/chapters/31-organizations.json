@@ -1,0 +1,130 @@
+{
+  "id": "31",
+  "slug": "organizations",
+  "title": "AI 组织与研发管理",
+  "summary": "AI 研发角色分工、团队拓扑与知识协作、工程可靠性文化、交付效能与组织实证研究。",
+  "requires": [
+    "21",
+    "23",
+    "25",
+    "30"
+  ],
+  "scope": [
+    "研究与工程角色分工",
+    "团队拓扑与认知负荷",
+    "价值流与研发交付",
+    "开发者效能实证度量",
+    "故障复盘与文档文化"
+  ],
+  "sections": [
+    {
+      "id": "books-courses",
+      "title": "工程管理教材与课程",
+      "resources": [
+        {
+          "title": "Software Engineering at Google",
+          "url": "https://abseil.io/resources/swe-book/html/toc.html",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · 知识共享、团队领导、评审、效能与文档"
+        },
+        {
+          "title": "Site Reliability Engineering",
+          "url": "https://sre.google/sre-book/table-of-contents/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · SLO、无指责事后复盘与可靠性工程"
+        },
+        {
+          "title": "The Site Reliability Workbook",
+          "url": "https://sre.google/workbook/table-of-contents/",
+          "type": "教材",
+          "lang": "英",
+          "note": "Google · SRE 团队协作模式与组织变革实践"
+        },
+        {
+          "title": "Full Stack Deep Learning 2022",
+          "url": "https://fullstackdeeplearning.com/course/2022/",
+          "type": "课程",
+          "lang": "英",
+          "note": "FSDL · 机器学习团队分工、项目管理与持续迭代"
+        }
+      ]
+    },
+    {
+      "id": "org-practices",
+      "title": "团队拓扑与工程实践",
+      "resources": [
+        {
+          "title": "Team Topologies · Key Concepts",
+          "url": "https://teamtopologies.com/key-concepts",
+          "type": "文档",
+          "lang": "英",
+          "note": "Skelton & Pais · 四类团队拓扑与跨团队交互模式"
+        },
+        {
+          "title": "DORA · DevOps Research and Assessment",
+          "url": "https://dora.dev/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Google Cloud · 软件交付指标、价值流与 AI 采纳"
+        },
+        {
+          "title": "Google · 机器学习规则",
+          "url": "https://developers.google.com/machine-learning/guides/rules-of-ml?hl=zh-cn",
+          "type": "文档",
+          "lang": "中",
+          "note": "Google · ML 产品与工程团队最佳实践"
+        },
+        {
+          "title": "Applied LLMs · A Year of Building with LLMs",
+          "url": "https://applied-llms.org/",
+          "type": "文章",
+          "lang": "英",
+          "note": "2024 · LLM 研发战术、运维与战略"
+        },
+        {
+          "title": "Andrew Ng · AI Engineering Skills Map",
+          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-andrew-ng-m479c/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Andrew Ng · AI 工程师核心能力地图与岗位分工"
+        },
+        {
+          "title": "Martin Fowler · Conway's Law",
+          "url": "https://martinfowler.com/bliki/ConwaysLaw.html",
+          "type": "文章",
+          "lang": "英",
+          "note": "Martin Fowler · 组织沟通结构与系统架构映射"
+        }
+      ]
+    },
+    {
+      "id": "productivity-research",
+      "title": "研发效能实证研究",
+      "resources": [
+        {
+          "title": "The SPACE of Developer Productivity",
+          "url": "https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/",
+          "type": "论文",
+          "lang": "英",
+          "note": "ACM Queue 2021 · 开发者效能五维框架"
+        },
+        {
+          "title": "Impact of Early-2025 AI on Developer Productivity",
+          "url": "https://arxiv.org/abs/2507.09089",
+          "type": "论文",
+          "lang": "英",
+          "note": "METR, 2025 · 开源维护者 AI 工具随机对照实证"
+        },
+        {
+          "title": "Generative AI at Work",
+          "url": "https://arxiv.org/abs/2304.11771",
+          "type": "论文",
+          "lang": "英",
+          "note": "2023 · 新人与熟手生产率差异实证"
+        }
+      ]
+    }
+  ]
+}

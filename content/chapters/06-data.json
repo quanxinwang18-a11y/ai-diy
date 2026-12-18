@@ -1,0 +1,156 @@
+{
+  "id": "06",
+  "slug": "data",
+  "title": "数据科学与数据工程",
+  "summary": "抽样统计、关系查询、批流数据流水线、特征存储、数据质量治理与大规模预训练语料构建。",
+  "requires": [
+    "03"
+  ],
+  "scope": [
+    "抽样与关系查询",
+    "批流流水线与数据契约",
+    "特征存储与时间边界",
+    "标注质量与标签噪声",
+    "预训练语料清洗去重",
+    "数据集文档化规范"
+  ],
+  "sections": [
+    {
+      "id": "courses-textbooks",
+      "title": "课程与教材",
+      "resources": [
+        {
+          "title": "UC Berkeley Data 100 · Principles and Techniques of Data Science",
+          "url": "https://ds100.org/",
+          "type": "课程",
+          "lang": "英",
+          "note": "UC Berkeley · 抽样、SQL、可视化与建模"
+        },
+        {
+          "title": "Harvard CS50's Introduction to Databases with SQL",
+          "url": "https://cs50.harvard.edu/sql/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Harvard · 关系模式、多表连接与 SQL 公开课"
+        },
+        {
+          "title": "Data Engineering Zoomcamp",
+          "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+          "type": "课程",
+          "lang": "英",
+          "note": "DataTalksClub · 数据摄取、数仓与批流工程"
+        },
+        {
+          "title": "MIT · Introduction to Data-Centric AI",
+          "url": "https://dcai.csail.mit.edu/",
+          "type": "课程",
+          "lang": "英",
+          "note": "MIT · 标签纠错、数据策展与大模型语料课程"
+        },
+        {
+          "title": "Stanford CS336 · Language Modeling from Scratch",
+          "url": "https://cs336.stanford.edu/spring2025/",
+          "type": "课程",
+          "lang": "英",
+          "note": "Stanford 2025 · 预训练语料抽取与去重模块"
+        },
+        {
+          "title": "Python Data Science Handbook",
+          "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+          "type": "教材",
+          "lang": "英",
+          "note": "VanderPlas · Python 数据科学开源教材"
+        }
+      ]
+    },
+    {
+      "id": "papers-reports",
+      "title": "论文与语料报告",
+      "resources": [
+        {
+          "title": "Datasheets for Datasets",
+          "url": "https://arxiv.org/abs/1803.09010",
+          "type": "论文",
+          "lang": "英",
+          "note": "Gebru 等 2018 · 数据集来源、构成与维护规范"
+        },
+        {
+          "title": "Confident Learning: Estimating Uncertainty in Dataset Labels",
+          "url": "https://arxiv.org/abs/1911.00068",
+          "type": "论文",
+          "lang": "英",
+          "note": "Northcutt 等 2019 · 标签噪声置信学习"
+        },
+        {
+          "title": "Deduplicating Training Data Makes Language Models Better",
+          "url": "https://arxiv.org/abs/2107.06499",
+          "type": "论文",
+          "lang": "英",
+          "note": "Lee 等 2021 · 预训练文本去重与记忆化研究"
+        },
+        {
+          "title": "Dolma: an Open Corpus of Three Trillion Tokens",
+          "url": "https://arxiv.org/abs/2402.00159",
+          "type": "论文",
+          "lang": "英",
+          "note": "AI2 2024 · 3T Token 开源预训练语料"
+        },
+        {
+          "title": "Hugging Face · The FineWeb Datasets",
+          "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1",
+          "type": "报告",
+          "lang": "英",
+          "note": "Hugging Face · 15T 网页语料构造与消融"
+        }
+      ]
+    },
+    {
+      "id": "tools-docs",
+      "title": "工程文档与开源工具",
+      "resources": [
+        {
+          "title": "dbt 官方文档",
+          "url": "https://docs.getdbt.com/",
+          "type": "文档",
+          "lang": "英",
+          "note": "dbt Labs · SQL 数据转换、血缘与数据测试"
+        },
+        {
+          "title": "Feast 官方文档",
+          "url": "https://docs.feast.dev/",
+          "type": "文档",
+          "lang": "英",
+          "note": "开源特征存储 · 在线离线特征与时间点连接"
+        },
+        {
+          "title": "DuckDB 官方文档",
+          "url": "https://duckdb.org/docs/",
+          "type": "文档",
+          "lang": "英",
+          "note": "进程内分析型 SQL 引擎 · 本地大规模表处理"
+        },
+        {
+          "title": "Apache Spark 官方文档",
+          "url": "https://spark.apache.org/docs/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Apache · 分布式批流数据处理与分析引擎"
+        },
+        {
+          "title": "Hugging Face DataTrove",
+          "url": "https://github.com/huggingface/datatrove",
+          "type": "代码",
+          "lang": "英",
+          "note": "Hugging Face · 大规模文本过滤与去重框架"
+        },
+        {
+          "title": "Cleanlab",
+          "url": "https://github.com/cleanlab/cleanlab",
+          "type": "代码",
+          "lang": "英",
+          "note": "开源标签错误检测与数据质量审计工具库"
+        }
+      ]
+    }
+  ]
+}
