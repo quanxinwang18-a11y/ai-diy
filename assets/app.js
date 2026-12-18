@@ -263,81 +263,297 @@
     }
   }
 
-  /* Interactive SVG Prerequisite DAG (read/atlas.html) */
-  const dagSvg = $("#atlasDag");
+  /* Interactive 7-Domain Swimlane Knowledge Map (read/atlas.html) */
+  const atlasBoard = $("#atlasBoard");
   const dagDataEl = $("#atlas-graph-data");
-  if (dagSvg && dagDataEl) {
+  if (atlasBoard && dagDataEl) {
+    const SVG_NS = "http://www.w3.org/2000/svg";
     const graph = JSON.parse(dagDataEl.textContent);
-    const nodeEls = new Map($$(".dag-node", dagSvg).map(el => [el.dataset.id, el]));
-    const edgeEls = $$(".dag-edge", dagSvg);
+    const edgesBg = $("#atlasEdgesBg");
+    const edgesFg = $("#atlasEdgesFg");
+    const bgLayer = edgesBg?.querySelector(".edges-layer");
+    const fgLayer = edgesFg?.querySelector(".edges-layer");
     const presetSelect = $("#dagPreset");
-    const infoEl = $("#dagInfo");
-    const zoomInBtn = $("#dagZoomIn");
-    const zoomOutBtn = $("#dagZoomOut");
-    const zoomValEl = $("#dagZoomVal");
+    const skeletonCheck = $("#dagSkeleton");
     const resetBtn = $("#dagReset");
-    const defaultHintHtml = '<span class="dag-hint">点击任意节点聚焦上游先修链与下游延伸 · 双击节点打开本篇 · 按 <code>Esc</code> 重置</span>';
+    const focusEl = $("#dagFocus");
+    const nodeEls = new Map($$(".lane-node", atlasBoard).map(el => [el.dataset.id, el]));
+    const laneBtns = new Map($$(".lane-label", atlasBoard).map(el => [el.dataset.laneGroup, el]));
+    const defaultHintHtml = '<p class="dag-hint">悬停任意篇目预览上下游先修连线 · 点击固定聚焦局部流图 · 双击直达本篇 · 按 <code>Esc</code> 重置</p>';
 
     let lockedId = null;
+    let hoverId = null;
     let activePreset = "";
-    let zoom = 100;
+    let activeEdges = [];
+    let boxes = new Map();
+    let boardW = 0;
+    let boardH = 0;
+    let rafRedraw = 0;
 
-    const getUpstream = id => {
-      const up = new Set();
-      const stack = [...(graph.nodes[id]?.requires || [])];
-      while (stack.length) {
-        const cur = stack.pop();
-        if (up.has(cur)) continue;
-        up.add(cur);
-        for (const r of (graph.nodes[cur]?.requires || [])) stack.push(r);
+    const measureBoard = () => {
+      const rect = atlasBoard.getBoundingClientRect();
+      boardW = Math.max(1, Math.round(rect.width));
+      boardH = Math.max(1, Math.round(rect.height));
+      const vb = `0 0 ${boardW} ${boardH}`;
+      if (edgesBg) edgesBg.setAttribute("viewBox", vb);
+      if (edgesFg) edgesFg.setAttribute("viewBox", vb);
+      boxes = new Map();
+      for (const [id, el] of nodeEls) {
+        const r = el.getBoundingClientRect();
+        boxes.set(id, {
+          left: r.left - rect.left,
+          right: r.right - rect.left,
+          top: r.top - rect.top,
+          bottom: r.bottom - rect.top,
+          cx: (r.left + r.right) / 2 - rect.left,
+          cy: (r.top + r.bottom) / 2 - rect.top,
+          w: r.width,
+          h: r.height
+        });
       }
-      return up;
     };
 
-    const setEdgeMarker = (el, state) => {
-      if (state === "up") el.setAttribute("marker-end", "url(#dag-arrow-up)");
-      else if (state === "down") el.setAttribute("marker-end", "url(#dag-arrow-down)");
-      else el.setAttribute("marker-end", "url(#dag-arrow)");
+    const drawEdgeList = (layer, edgeList) => {
+      if (!layer) return;
+      layer.replaceChildren();
+      if (!edgeList.length || !boardW || !boxes.size) return;
+
+      const items = [];
+      const outPorts = new Map();
+      const inPorts = new Map();
+      const pushPort = (map, key, item) => {
+        let arr = map.get(key);
+        if (!arr) { arr = []; map.set(key, arr); }
+        arr.push(item);
+      };
+
+      for (const edge of edgeList) {
+        const uBox = boxes.get(edge.u);
+        const vBox = boxes.get(edge.v);
+        if (!uBox || !vBox) continue;
+        let dir = "down";
+        if (Math.abs(uBox.top - vBox.top) < 12) dir = "same";
+        else if (uBox.top >= vBox.bottom - 2) dir = "up";
+
+        const outSide = dir === "down" ? "bottom" : "top";
+        const inSide = dir === "up" ? "bottom" : "top";
+        const item = { u: edge.u, v: edge.v, kind: edge.kind, dir, uBox, vBox, outSide, inSide };
+        items.push(item);
+        pushPort(outPorts, `${edge.u}:${outSide}`, item);
+        pushPort(inPorts, `${edge.v}:${inSide}`, item);
+      }
+
+      const sortOut = arr => {
+        arr.sort((a, b) => {
+          if (a.dir === "same" && b.dir === "same") {
+            const aRight = a.vBox.cx >= a.uBox.cx;
+            const bRight = b.vBox.cx >= b.uBox.cx;
+            if (aRight !== bRight) return aRight ? 1 : -1;
+            return b.vBox.cx - a.vBox.cx;
+          }
+          return a.vBox.cx - b.vBox.cx;
+        });
+      };
+      const sortIn = arr => {
+        arr.sort((a, b) => {
+          if (a.dir === "same" && b.dir === "same") {
+            const aFromLeft = a.uBox.cx <= a.vBox.cx;
+            const bFromLeft = b.uBox.cx <= b.vBox.cx;
+            if (aFromLeft !== bFromLeft) return aFromLeft ? -1 : 1;
+            return b.uBox.cx - a.uBox.cx;
+          }
+          return a.uBox.cx - b.uBox.cx;
+        });
+      };
+
+      for (const arr of outPorts.values()) sortOut(arr);
+      for (const arr of inPorts.values()) sortIn(arr);
+
+      const portX = (box, arr, item) => {
+        const total = arr.length;
+        if (total <= 1) return box.cx;
+        const idx = arr.indexOf(item);
+        const pad = Math.min(18, box.w * 0.2);
+        const span = Math.max(0, box.w - pad * 2);
+        return box.left + pad + (span * idx) / (total - 1);
+      };
+
+      const frag = document.createDocumentFragment();
+      for (const item of items) {
+        const uX = portX(item.uBox, outPorts.get(`${item.u}:${item.outSide}`), item);
+        const vX = portX(item.vBox, inPorts.get(`${item.v}:${item.inSide}`), item);
+        let d = "";
+        if (item.dir === "same") {
+          const dx = Math.abs(vX - uX);
+          const lift = Math.min(18, 9.5 + dx * 0.014);
+          const topY = Math.min(item.uBox.top, item.vBox.top);
+          const uY = item.uBox.top - 1;
+          const vY = item.vBox.top - 2;
+          const cY = topY - lift;
+          const c1X = uX + (vX - uX) * 0.14;
+          const c2X = vX - (vX - uX) * 0.14;
+          d = `M${uX.toFixed(1)} ${uY.toFixed(1)} C${c1X.toFixed(1)} ${cY.toFixed(1)}, ${c2X.toFixed(1)} ${cY.toFixed(1)}, ${vX.toFixed(1)} ${vY.toFixed(1)}`;
+        } else if (item.dir === "down") {
+          const uY = item.uBox.bottom + 1;
+          const vY = item.vBox.top - 2;
+          const dy = Math.max(8, vY - uY);
+          const bend = Math.min(54, Math.max(14, dy * 0.44));
+          d = `M${uX.toFixed(1)} ${uY.toFixed(1)} C${uX.toFixed(1)} ${(uY + bend).toFixed(1)}, ${vX.toFixed(1)} ${(vY - bend).toFixed(1)}, ${vX.toFixed(1)} ${vY.toFixed(1)}`;
+        } else {
+          const uY = item.uBox.top - 1;
+          const vY = item.vBox.bottom + 2;
+          const dy = Math.max(8, uY - vY);
+          const bend = Math.min(54, Math.max(14, dy * 0.44));
+          d = `M${uX.toFixed(1)} ${uY.toFixed(1)} C${uX.toFixed(1)} ${(uY - bend).toFixed(1)}, ${vX.toFixed(1)} ${(vY + bend).toFixed(1)}, ${vX.toFixed(1)} ${vY.toFixed(1)}`;
+        }
+
+        const path = document.createElementNS(SVG_NS, "path");
+        path.setAttribute("d", d);
+        path.setAttribute("class", `dag-edge dag-edge-${item.kind}`);
+        const marker = item.kind === "skel"
+          ? "url(#dag-arrow-skel)"
+          : item.kind === "up"
+            ? "url(#dag-arrow-up)"
+            : "url(#dag-arrow-down)";
+        path.setAttribute("marker-end", marker);
+        frag.append(path);
+      }
+      layer.append(frag);
+    };
+
+    const renderSkeleton = () => {
+      if (!bgLayer) return;
+      if (skeletonCheck?.checked) {
+        drawEdgeList(bgLayer, graph.hasseEdges.map(([u, v]) => ({ u, v, kind: "skel" })));
+      } else {
+        bgLayer.replaceChildren();
+      }
+    };
+
+    const redrawAllEdges = () => {
+      measureBoard();
+      renderSkeleton();
+      drawEdgeList(fgLayer, activeEdges);
+    };
+
+    const scheduleRedraw = () => {
+      if (rafRedraw) return;
+      rafRedraw = requestAnimationFrame(() => {
+        rafRedraw = 0;
+        redrawAllEdges();
+      });
+    };
+
+    const updateAriaPressed = () => {
+      for (const [id, el] of nodeEls) {
+        el.setAttribute("aria-pressed", id === lockedId ? "true" : "false");
+      }
+      const activeGroup = activePreset.startsWith("group:") ? activePreset.slice(6) : "";
+      for (const [code, btn] of laneBtns) {
+        btn.setAttribute("aria-pressed", code === activeGroup ? "true" : "false");
+      }
     };
 
     const clearVisualState = () => {
+      activeEdges = [];
+      delete atlasBoard.dataset.hasFocus;
       for (const el of nodeEls.values()) el.removeAttribute("data-state");
-      for (const el of edgeEls) {
-        el.removeAttribute("data-state");
-        setEdgeMarker(el, "");
-      }
+      if (fgLayer) fgLayer.replaceChildren();
+      updateAriaPressed();
     };
 
-    const makeJumpButtons = ids => {
-      const frag = document.createDocumentFragment();
-      ids.forEach((id, i) => {
-        if (i > 0) frag.append("、");
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "dag-jump";
-        btn.textContent = `${id} ${graph.nodes[id].title}`;
-        btn.onclick = () => lockNode(id);
-        frag.append(btn);
-      });
-      return frag;
+    const makeFocusButton = (targetId, extraClass) => {
+      const n = graph.nodes[targetId];
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = extraClass ? `focus-item ${extraClass}` : "focus-item";
+      const idSpan = document.createElement("span");
+      idSpan.className = "focus-item-id";
+      idSpan.textContent = n.id;
+      const tSpan = document.createElement("span");
+      tSpan.textContent = n.title;
+      btn.append(idSpan, tSpan);
+      btn.onclick = () => lockNode(targetId);
+      return btn;
     };
 
-    const renderNodeInfo = (id, upSet, downSet) => {
-      if (!infoEl) return;
+    const renderFocusFlow = id => {
+      if (!focusEl) return;
       const n = graph.nodes[id];
-      const top = document.createElement("div");
-      top.className = "dag-info-top";
+      const flow = document.createElement("div");
+      flow.className = "focus-flow";
 
-      const title = document.createElement("span");
-      title.className = "dag-info-title";
+      /* Column 1: Upstream prerequisites */
+      const colUp = document.createElement("div");
+      colUp.className = "focus-col";
+      const headUp = document.createElement("div");
+      headUp.className = "focus-col-head up-head";
+      headUp.textContent = `上游先修（${n.allAncestors.length}）`;
+      colUp.append(headUp);
+
+      if (!n.allAncestors.length) {
+        const empty = document.createElement("div");
+        empty.className = "focus-empty";
+        empty.textContent = "无前置 · 起点专题";
+        colUp.append(empty);
+      } else {
+        const directSet = new Set(n.directRequires);
+        if (n.directRequires.length) {
+          const sub = document.createElement("div");
+          sub.className = "focus-subhead";
+          sub.textContent = "直接先修";
+          const list = document.createElement("div");
+          list.className = "focus-list";
+          for (const rid of [...n.directRequires].sort()) {
+            list.append(makeFocusButton(rid, "is-direct"));
+          }
+          colUp.append(sub, list);
+        }
+        const earlier = n.allAncestors
+          .filter(aid => !directSet.has(aid))
+          .sort((a, b) => (graph.nodes[a].depth - graph.nodes[b].depth) || a.localeCompare(b));
+        if (earlier.length) {
+          const sub = document.createElement("div");
+          sub.className = "focus-subhead";
+          sub.textContent = "更早基础";
+          const list = document.createElement("div");
+          list.className = "focus-list";
+          for (const aid of earlier) {
+            list.append(makeFocusButton(aid, ""));
+          }
+          colUp.append(sub, list);
+        }
+      }
+
+      /* Arrow 1 */
+      const arrowUp = document.createElement("div");
+      arrowUp.className = "focus-arrow is-up";
+      arrowUp.setAttribute("aria-hidden", "true");
+      arrowUp.textContent = "→";
+
+      /* Column 2: Focused node detail */
+      const colCenter = document.createElement("div");
+      colCenter.className = "focus-col focus-col-center";
+      const headCenter = document.createElement("div");
+      headCenter.className = "focus-col-head";
+      headCenter.textContent = `当前聚焦 · ${n.groupTitle}`;
+      const title = document.createElement("h3");
+      title.className = "focus-title";
       title.textContent = `${n.id} ${n.title}`;
-      const sub = document.createElement("span");
-      sub.className = "cell-muted";
-      sub.textContent = ` · ${n.groupTitle}`;
-      title.append(sub);
+      const summary = document.createElement("p");
+      summary.className = "focus-summary";
+      summary.textContent = n.summary;
+      colCenter.append(headCenter, title, summary);
+
+      if (n.scope && n.scope.length) {
+        const scope = document.createElement("p");
+        scope.className = "focus-scope";
+        scope.textContent = `涵盖议题：${n.scope.join("、")}`;
+        colCenter.append(scope);
+      }
 
       const actions = document.createElement("div");
-      actions.className = "dag-info-actions";
+      actions.className = "focus-actions";
       const openLink = document.createElement("a");
       openLink.className = "doc-link";
       openLink.href = n.href;
@@ -348,160 +564,191 @@
       clearBtn.textContent = "重置聚焦";
       clearBtn.onclick = resetAll;
       actions.append(openLink, clearBtn);
-      top.append(title, actions);
+      colCenter.append(actions);
 
-      const summary = document.createElement("p");
-      summary.className = "dag-info-summary";
-      summary.textContent = n.summary;
+      /* Arrow 2 */
+      const arrowDown = document.createElement("div");
+      arrowDown.className = "focus-arrow is-down";
+      arrowDown.setAttribute("aria-hidden", "true");
+      arrowDown.textContent = "→";
 
-      const chains = document.createElement("div");
-      chains.className = "dag-info-chains";
+      /* Column 3: Direct downstream dependents */
+      const colDown = document.createElement("div");
+      colDown.className = "focus-col";
+      const headDown = document.createElement("div");
+      headDown.className = "focus-col-head down-head";
+      headDown.textContent = `后续延伸（${n.directDependents.length}）`;
+      colDown.append(headDown);
 
-      const upSorted = Array.from(upSet).sort();
-      const upSpan = document.createElement("span");
-      upSpan.append("上游先修：");
-      if (upSorted.length) upSpan.append(makeJumpButtons(upSorted));
-      else upSpan.append("无（起点）");
+      if (!n.directDependents.length) {
+        const empty = document.createElement("div");
+        empty.className = "focus-empty";
+        empty.textContent = "终末专题";
+        colDown.append(empty);
+      } else {
+        const list = document.createElement("div");
+        list.className = "focus-list";
+        for (const did of [...n.directDependents].sort()) {
+          list.append(makeFocusButton(did, "is-down"));
+        }
+        colDown.append(list);
+      }
 
-      const downSorted = Array.from(downSet).sort();
-      const downSpan = document.createElement("span");
-      downSpan.append("下游延伸：");
-      if (downSorted.length) downSpan.append(makeJumpButtons(downSorted));
-      else downSpan.append("无（终末专题）");
-
-      chains.append(upSpan, downSpan);
-      infoEl.replaceChildren(top, summary, chains);
+      flow.append(colUp, arrowUp, colCenter, arrowDown, colDown);
+      focusEl.replaceChildren(flow);
     };
 
-    const renderPresetInfo = (titleText, descText, ids) => {
-      if (!infoEl) return;
-      const top = document.createElement("div");
-      top.className = "dag-info-top";
+    const renderPresetStrip = (titleText, descText, ids) => {
+      if (!focusEl) return;
+      const strip = document.createElement("div");
+      strip.className = "preset-strip";
+
+      const head = document.createElement("div");
+      head.className = "preset-head";
       const title = document.createElement("span");
-      title.className = "dag-info-title";
-      title.textContent = titleText;
-      const actions = document.createElement("div");
-      actions.className = "dag-info-actions";
+      title.className = "preset-title";
+      title.textContent = `${titleText}（${ids.length} 篇）`;
       const clearBtn = document.createElement("button");
       clearBtn.type = "button";
       clearBtn.className = "text-btn";
       clearBtn.textContent = "重置视角";
       clearBtn.onclick = resetAll;
-      actions.append(clearBtn);
-      top.append(title, actions);
+      head.append(title, clearBtn);
 
-      const summary = document.createElement("p");
-      summary.className = "dag-info-summary";
-      summary.textContent = descText;
+      const desc = document.createElement("p");
+      desc.className = "preset-desc";
+      desc.textContent = descText;
 
-      const chains = document.createElement("div");
-      chains.className = "dag-info-chains";
-      const span = document.createElement("span");
-      span.append(`包含篇目（${ids.length} 篇）：`);
-      span.append(makeJumpButtons(ids));
-      chains.append(span);
-      infoEl.replaceChildren(top, summary, chains);
+      const links = document.createElement("div");
+      links.className = "preset-links";
+      for (const cid of ids) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "dag-jump";
+        btn.textContent = `${cid} ${graph.nodes[cid].title}`;
+        btn.onclick = () => lockNode(cid);
+        links.append(btn);
+      }
+
+      strip.append(head, desc, links);
+      focusEl.replaceChildren(strip);
     };
 
-    const highlightNode = (id, updateInfo) => {
-      const upSet = getUpstream(id);
-      const downSet = new Set(graph.nodes[id]?.next || []);
+    const highlightNode = (id, showFlow) => {
+      const n = graph.nodes[id];
+      if (!n) return;
+      const upSet = new Set(n.allAncestors);
       const upScope = new Set(upSet);
       upScope.add(id);
+      const downSet = new Set(n.directDependents);
 
+      atlasBoard.dataset.hasFocus = "1";
       for (const [nid, el] of nodeEls) {
         if (nid === id) el.dataset.state = "active";
         else if (upSet.has(nid)) el.dataset.state = "up";
         else if (downSet.has(nid)) el.dataset.state = "down";
         else el.dataset.state = "dim";
       }
-      for (const el of edgeEls) {
-        const u = el.dataset.from;
-        const v = el.dataset.to;
-        let state = "dim";
-        if (upSet.has(u) && upScope.has(v)) state = "up";
-        else if (u === id && downSet.has(v)) state = "down";
-        el.dataset.state = state;
-        setEdgeMarker(el, state);
-        if (state !== "dim") el.parentNode.append(el);
+
+      const edges = [];
+      const coveredDown = new Set();
+      for (const [u, v] of graph.hasseEdges) {
+        if (upSet.has(u) && upScope.has(v)) {
+          edges.push({ u, v, kind: "up" });
+        } else if ((u === id || downSet.has(u)) && downSet.has(v)) {
+          edges.push({ u, v, kind: "down" });
+          coveredDown.add(v);
+        }
       }
-      if (updateInfo) renderNodeInfo(id, upSet, downSet);
+      for (const v of downSet) {
+        if (!coveredDown.has(v)) edges.push({ u: id, v, kind: "down" });
+      }
+
+      activeEdges = edges;
+      measureBoard();
+      drawEdgeList(fgLayer, activeEdges);
+      updateAriaPressed();
+      if (showFlow) renderFocusFlow(id);
     };
 
     const applyPreset = val => {
       activePreset = val;
       lockedId = null;
+      hoverId = null;
+      if (presetSelect && presetSelect.value !== val) presetSelect.value = val;
       if (!val) {
         clearVisualState();
-        if (infoEl) infoEl.innerHTML = defaultHintHtml;
+        if (focusEl) focusEl.innerHTML = defaultHintHtml;
         return;
       }
       const [kind, key] = val.split(":");
       const meta = kind === "track" ? graph.tracks[key] : graph.groups[key];
       if (!meta) return;
+
       const mainSet = new Set(meta.ids);
       const extraUp = new Set();
-      for (const id of meta.ids) {
-        for (const r of getUpstream(id)) {
-          if (!mainSet.has(r)) extraUp.add(r);
+      for (const cid of meta.ids) {
+        for (const anc of graph.nodes[cid].allAncestors) {
+          if (!mainSet.has(anc)) extraUp.add(anc);
         }
       }
-      const allActive = new Set([...mainSet, ...extraUp]);
+
+      atlasBoard.dataset.hasFocus = "1";
       for (const [nid, el] of nodeEls) {
         if (mainSet.has(nid)) el.dataset.state = "preset";
         else if (extraUp.has(nid)) el.dataset.state = "up";
         else el.dataset.state = "dim";
       }
-      for (const el of edgeEls) {
-        const u = el.dataset.from;
-        const v = el.dataset.to;
-        let state = "dim";
-        if (mainSet.has(u) && mainSet.has(v)) state = "down";
-        else if (allActive.has(u) && allActive.has(v)) state = "up";
-        el.dataset.state = state;
-        setEdgeMarker(el, state);
+
+      const edges = [];
+      for (const [u, v] of graph.hasseEdges) {
+        if (mainSet.has(u) && mainSet.has(v)) {
+          edges.push({ u, v, kind: "preset" });
+        } else if (extraUp.has(u) && (extraUp.has(v) || mainSet.has(v))) {
+          edges.push({ u, v, kind: "up" });
+        }
       }
-      renderPresetInfo(meta.title, meta.summary, meta.ids);
+
+      activeEdges = edges;
+      measureBoard();
+      drawEdgeList(fgLayer, activeEdges);
+      updateAriaPressed();
+      renderPresetStrip(meta.title, meta.summary, meta.ids);
     };
 
     const lockNode = id => {
       if (lockedId === id) {
-        lockedId = null;
-        if (activePreset) applyPreset(activePreset);
-        else {
-          clearVisualState();
-          if (infoEl) infoEl.innerHTML = defaultHintHtml;
-        }
+        resetAll();
         return;
       }
       lockedId = id;
+      hoverId = null;
       activePreset = "";
       if (presetSelect) presetSelect.value = "";
       highlightNode(id, true);
     };
 
-    const applyZoom = next => {
-      zoom = Math.max(85, Math.min(180, next));
-      dagSvg.style.width = `${zoom}%`;
-      dagSvg.style.minWidth = `${Math.round((720 * zoom) / 100)}px`;
-      if (zoomValEl) zoomValEl.textContent = `${zoom}%`;
-    };
-
     const resetAll = () => {
       lockedId = null;
+      hoverId = null;
       activePreset = "";
       if (presetSelect) presetSelect.value = "";
       clearVisualState();
-      applyZoom(100);
-      if (infoEl) infoEl.innerHTML = defaultHintHtml;
+      if (focusEl) focusEl.innerHTML = defaultHintHtml;
     };
 
     for (const [id, el] of nodeEls) {
       el.addEventListener("mouseenter", () => {
-        if (!lockedId && !activePreset) highlightNode(id, false);
+        if (!lockedId && !activePreset) {
+          hoverId = id;
+          highlightNode(id, false);
+        }
       });
       el.addEventListener("mouseleave", () => {
-        if (!lockedId && !activePreset) clearVisualState();
+        if (!lockedId && !activePreset && hoverId === id) {
+          hoverId = null;
+          clearVisualState();
+        }
       });
       el.addEventListener("click", e => {
         e.stopPropagation();
@@ -512,20 +759,24 @@
         const href = el.dataset.href;
         if (href) location.href = href;
       });
-      el.addEventListener("keydown", e => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          lockNode(id);
-        }
+    }
+
+    for (const [code, btn] of laneBtns) {
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        const next = `group:${code}`;
+        applyPreset(activePreset === next ? "" : next);
       });
     }
 
-    dagSvg.addEventListener("click", e => {
-      if (e.target === dagSvg && (lockedId || activePreset)) resetAll();
+    atlasBoard.addEventListener("click", e => {
+      if ((e.target === atlasBoard || e.target.id === "atlasLanes") && (lockedId || activePreset)) {
+        resetAll();
+      }
     });
+
     if (presetSelect) presetSelect.onchange = () => applyPreset(presetSelect.value);
-    if (zoomInBtn) zoomInBtn.onclick = () => applyZoom(zoom + 20);
-    if (zoomOutBtn) zoomOutBtn.onclick = () => applyZoom(zoom - 15);
+    if (skeletonCheck) skeletonCheck.onchange = () => { measureBoard(); renderSkeleton(); };
     if (resetBtn) resetBtn.onclick = resetAll;
 
     document.addEventListener("keydown", e => {
@@ -533,6 +784,13 @@
         resetAll();
       }
     });
+
+    if (typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(scheduleRedraw).observe(atlasBoard);
+    }
+    window.addEventListener("resize", scheduleRedraw, { passive: true });
+    document.fonts?.ready?.then(scheduleRedraw);
+    measureBoard();
   }
 
   /* Global search modal (⌘K / Ctrl+K / '/') */
@@ -936,7 +1194,7 @@
 
       document.addEventListener("click", e => {
         if (document.hidden || reducedMotion.matches) return;
-        if (e.target instanceof Element && e.target.closest("a,button,input,select,summary,label,dialog,.dag-node")) return;
+        if (e.target instanceof Element && e.target.closest("a,button,input,select,summary,label,dialog,.lane-node,.lane-label,.focus-item")) return;
         spawnStarburst(e.clientX, e.clientY);
       });
 

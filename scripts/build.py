@@ -363,102 +363,74 @@ def catalog_page():
     return body
 
 
+LANE_SHORT = {
+    "A": "数理基础",
+    "B": "感知检索",
+    "C": "大模型",
+    "D": "计算系统",
+    "E": "评估产品",
+    "F": "物理行业",
+    "G": "产业研究",
+}
+
+
 def render_atlas_dag():
+    # Compute topological depth, full ancestors, direct dependents, and Hasse transitive reduction
     depth = {}
+    ancestors = {}
     for cid, ch in chapters.items():
         depth[cid] = 0 if not ch["requires"] else 1 + max(depth[r] for r in ch["requires"])
-    layers = {}
-    for cid, d in depth.items():
-        layers.setdefault(d, []).append(cid)
+        anc = set()
+        stack = list(ch["requires"])
+        while stack:
+            x = stack.pop()
+            if x not in anc:
+                anc.add(x)
+                stack.extend(chapters[x]["requires"])
+        ancestors[cid] = sorted(anc, key=lambda x: (depth[x], int(x)))
 
-    children = {cid: [] for cid in chapters}
+    direct_deps = {cid: [] for cid in chapters}
     for cid, ch in chapters.items():
         for r in ch["requires"]:
-            children[r].append(cid)
+            direct_deps[r].append(cid)
 
-    pos = {}
-    max_d = max(layers)
-    for d in sorted(layers):
-        layers[d].sort()
-        for i, cid in enumerate(layers[d]):
-            pos[cid] = (i + 0.5) / len(layers[d])
-    for _ in range(6):
-        for d in range(1, max_d + 1):
-            layers[d].sort(
-                key=lambda cid: (
-                    sum(pos[r] for r in chapters[cid]["requires"]) / max(1, len(chapters[cid]["requires"])),
-                    int(cid),
-                )
-            )
-            for i, cid in enumerate(layers[d]):
-                pos[cid] = (i + 0.5) / len(layers[d])
-        for d in range(max_d - 1, -1, -1):
-            layers[d].sort(
-                key=lambda cid: (
-                    sum(pos[c] for c in children[cid]) / max(1, len(children[cid])) if children[cid] else pos[cid],
-                    int(cid),
-                )
-            )
-            for i, cid in enumerate(layers[d]):
-                pos[cid] = (i + 0.5) / len(layers[d])
-
-    w, h_svg = 1060, 720
-    nw, nh = 136, 46
-    py, row_step = 24, 88
-    coords = {}
-    for d in sorted(layers):
-        row = layers[d]
-        k = len(row)
-        gap = 12 if k >= 7 else (24 if k >= 5 else 40)
-        total_w = k * nw + (k - 1) * gap
-        x0 = (w - total_w) / 2
-        y = py + d * row_step
-        for i, cid in enumerate(row):
-            x = x0 + i * (nw + gap)
-            coords[cid] = (x, y, x + nw / 2, y + nh / 2)
-
-    # Distribute outgoing & incoming anchor X offsets cleanly by peer X position
-    out_edges = {cid: sorted(children[cid], key=lambda c: coords[c][2]) for cid in chapters}
-    in_edges = {cid: sorted(chapters[cid]["requires"], key=lambda r: coords[r][2]) for cid in chapters}
-
-    def anchor_x(cid, peer, peers):
-        cx = coords[cid][2]
-        deg = len(peers)
-        if deg <= 1:
-            return cx
-        idx = peers.index(peer)
-        spread = min(nw * 0.64, (deg - 1) * 12)
-        return cx - spread / 2 + idx * (spread / (deg - 1))
-
-    edge_paths = []
+    # Transitive reduction (Hasse minimal skeleton): keep (u, v) iff u is not an ancestor of another req of v
+    hasse_edges = []
+    hasse_req = {cid: [] for cid in chapters}
+    hasse_deps = {cid: [] for cid in chapters}
+    anc_sets = {cid: set(v) for cid, v in ancestors.items()}
     for cid, ch in chapters.items():
-        for r in ch["requires"]:
-            x1 = anchor_x(r, cid, out_edges[r])
-            y1 = coords[r][1] + nh
-            x2 = anchor_x(cid, r, in_edges[cid])
-            y2 = coords[cid][1] - 2
-            dy = max(28, (y2 - y1) * 0.48)
-            d_attr = f"M{x1:.1f} {y1:.1f} C{x1:.1f} {y1 + dy:.1f}, {x2:.1f} {y2 - dy:.1f}, {x2:.1f} {y2:.1f}"
-            edge_paths.append(
-                f'<path class="dag-edge" data-from="{r}" data-to="{cid}" d="{d_attr}" marker-end="url(#dag-arrow)"/>'
-            )
+        reqs = ch["requires"]
+        for u in reqs:
+            if not any(u in anc_sets[w] for w in reqs if w != u):
+                hasse_edges.append([u, cid])
+                hasse_req[cid].append(u)
+                hasse_deps[u].append(cid)
 
-    node_elems = []
-    for d in sorted(layers):
-        for cid in layers[d]:
+    # Build 7 horizontal domain swimlanes (native crisp HTML nodes)
+    lanes_html = []
+    for row_idx, g in enumerate(groups):
+        code = g["code"]
+        short_lbl = LANE_SHORT.get(code, g["title"])
+        nodes_html = []
+        for cid in g["ids"]:
             ch = chapters[cid]
-            x, y, _, _ = coords[cid]
-            gcode = chapter_group[cid]["code"]
             href = f"{root}{pages[cid]}"
-            node_elems.append(
-                f'<g class="dag-node" data-id="{cid}" data-group="{h(gcode)}" data-href="{h(href)}" '
-                f'tabindex="0" role="button" aria-label="{cid} {h(ch["title"])}">'
-                f'<rect x="{x:.1f}" y="{y:.1f}" width="{nw}" height="{nh}" rx="4"/>'
-                f'<text class="dag-id" x="{x + 9:.1f}" y="{y + 16:.1f}">{cid}</text>'
-                f'<text class="dag-grp" x="{x + nw - 9:.1f}" y="{y + 16:.1f}" text-anchor="end">{h(gcode)}</text>'
-                f'<text class="dag-title" x="{x + 9:.1f}" y="{y + 34:.1f}">{h(ch["title"])}</text>'
-                "</g>"
+            nodes_html.append(
+                f'<button type="button" class="lane-node" data-id="{cid}" data-group="{h(code)}" '
+                f'data-row="{row_idx}" data-href="{h(href)}" aria-pressed="false">'
+                f'<span class="ln-id">{cid}</span>'
+                f'<span class="ln-t">{h(ch["title"])}</span>'
+                "</button>"
             )
+        lanes_html.append(
+            f'<div class="swimlane" data-group="{h(code)}" data-row="{row_idx}">'
+            f'<button type="button" class="lane-label" data-lane-group="{h(code)}" title="点击高亮 {h(g["title"])}">'
+            f'<span class="lane-code">{h(code)}</span><span class="lane-name">{h(short_lbl)}</span>'
+            "</button>"
+            f'<div class="lane-nodes">{"".join(nodes_html)}</div>'
+            "</div>"
+        )
 
     preset_opts = ['<option value="">全部领域（32 篇）</option>']
     preset_opts.append(
@@ -473,15 +445,21 @@ def render_atlas_dag():
     )
 
     graph_payload = {
+        "hasseEdges": hasse_edges,
         "nodes": {
             cid: {
                 "id": cid,
                 "title": ch["title"],
                 "summary": ch["summary"],
+                "scope": ch["scope"],
                 "group": chapter_group[cid]["code"],
                 "groupTitle": chapter_group[cid]["title"],
-                "requires": ch["requires"],
-                "next": children[cid],
+                "depth": depth[cid],
+                "directRequires": ch["requires"],
+                "hasseRequires": hasse_req[cid],
+                "allAncestors": ancestors[cid],
+                "directDependents": direct_deps[cid],
+                "hasseDependents": hasse_deps[cid],
                 "href": f"{root}{pages[cid]}",
             }
             for cid, ch in chapters.items()
@@ -491,37 +469,41 @@ def render_atlas_dag():
     }
     json_blob = json.dumps(graph_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
+    bg_defs = (
+        "<defs>"
+        '<marker id="dag-arrow-skel" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="5" markerHeight="4.5" orient="auto"><path class="dag-mark-base" d="M0 0.5 5.5 2.5 0 4.5Z"/></marker>'
+        "</defs>"
+    )
+    fg_defs = (
+        "<defs>"
+        '<marker id="dag-arrow-up" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="6" markerHeight="5.5" orient="auto"><path class="dag-mark-up" d="M0 0.4 5.5 2.5 0 4.6Z"/></marker>'
+        '<marker id="dag-arrow-down" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="6" markerHeight="5.5" orient="auto"><path class="dag-mark-down" d="M0 0.4 5.5 2.5 0 4.6Z"/></marker>'
+        "</defs>"
+    )
+
     return (
-        '<section class="dag-wrap" aria-label="知识依赖有向图">'
+        '<section class="atlas-map" id="atlasMap" aria-label="7 大领域先修关系知识地图">'
         '<div class="dag-toolbar">'
         '<div class="dag-controls-left">'
         '<label class="dag-label" for="dagPreset">视角</label>'
         f'<select id="dagPreset" aria-label="按专题或领域高亮子图">{"".join(preset_opts)}</select>'
+        '<label class="check-opt"><input type="checkbox" id="dagSkeleton">显示骨架连线</label>'
+        "</div>"
+        '<div class="dag-controls-right">'
         '<span class="dag-legend" aria-hidden="true">'
         '<span class="leg-item"><i class="leg-line leg-up"></i>上游先修</span>'
         '<span class="leg-item"><i class="leg-line leg-down"></i>下游延伸</span>'
         "</span>"
-        "</div>"
-        '<div class="dag-controls-right">'
-        '<button type="button" class="dag-btn" id="dagZoomOut" aria-label="缩小图谱">−</button>'
-        '<span class="dag-zoom-val" id="dagZoomVal">100%</span>'
-        '<button type="button" class="dag-btn" id="dagZoomIn" aria-label="放大图谱">+</button>'
         '<button type="button" class="text-btn" id="dagReset">重置</button>'
         "</div>"
         "</div>"
-        '<div class="dag-stage" id="dagStage">'
-        f'<svg id="atlasDag" viewBox="0 0 {w} {h_svg}" role="img" aria-label="AI 全领域 32 篇先修有向无环图">'
-        "<defs>"
-        '<marker id="dag-arrow" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="5.5" markerHeight="5" orient="auto"><path class="dag-mark-base" d="M0 0.4 5.5 2.5 0 4.6Z"/></marker>'
-        '<marker id="dag-arrow-up" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="6" markerHeight="5.5" orient="auto"><path class="dag-mark-up" d="M0 0.4 5.5 2.5 0 4.6Z"/></marker>'
-        '<marker id="dag-arrow-down" viewBox="0 0 6 5" refX="5" refY="2.5" markerWidth="6" markerHeight="5.5" orient="auto"><path class="dag-mark-down" d="M0 0.4 5.5 2.5 0 4.6Z"/></marker>'
-        "</defs>"
-        f'<g class="dag-edges">{"".join(edge_paths)}</g>'
-        f'<g class="dag-nodes">{"".join(node_elems)}</g>'
-        "</svg>"
+        '<div class="atlas-board" id="atlasBoard">'
+        f'<svg class="lane-edges lane-edges-bg" id="atlasEdgesBg" aria-hidden="true">{bg_defs}<g class="edges-layer"></g></svg>'
+        f'<div class="swimlanes" id="atlasLanes">{"".join(lanes_html)}</div>'
+        f'<svg class="lane-edges lane-edges-fg" id="atlasEdgesFg" aria-hidden="true">{fg_defs}<g class="edges-layer"></g></svg>'
         "</div>"
-        '<div class="dag-info" id="dagInfo" role="status" aria-live="polite">'
-        '<span class="dag-hint">点击任意节点聚焦上游先修链与下游延伸 · 双击节点打开本篇 · 按 <code>Esc</code> 重置</span>'
+        '<div class="focus-panel" id="dagFocus" role="status" aria-live="polite">'
+        '<p class="dag-hint">悬停任意篇目预览上下游先修连线 · 点击固定聚焦局部流图 · 双击直达本篇 · 按 <code>Esc</code> 重置</p>'
         "</div>"
         f'<script type="application/json" id="atlas-graph-data">{json_blob}</script>'
         "</section>"
@@ -566,8 +548,8 @@ def guide_body():
 
     if page == "atlas":
         body = doc_head(title, f"开始 · 7 大领域 · 32 篇专题 · {len(all_ch_resources)} 条资源")
-        body += "<p>按先修依赖与 7 大领域一览 32 篇知识坐标。点击有向图节点可聚焦其完整上游先修链与下游延伸，折叠左右栏可获更宽阅图视野。</p>"
-        body += heading("dag", "先修关系有向图")
+        body += "<p>按 7 大领域泳道一览 32 篇知识坐标；默认静谧无乱线，悬停预览精准先修边，点击锁定下方零交叉三列聚焦流图。</p>"
+        body += heading("dag", "领域泳道与先修图谱")
         body += render_atlas_dag()
         for g in groups:
             area_id = f'area-{g["code"].lower()}'
