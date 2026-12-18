@@ -23,10 +23,10 @@
       "resources": [
         {
           "title": "S. Keshav · How to Read a Paper",
-          "url": "https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf",
+          "url": "https://svr-sk818-web.cl.cam.ac.uk/keshav/papers/07/paper-reading.pdf",
           "type": "文章",
           "lang": "英",
-          "note": "Waterloo · 学术论文三遍阅读法指南"
+          "note": "Keshav · 学术论文三遍阅读法指南"
         },
         {
           "title": "Joelle Pineau · ML Reproducibility Checklist",
@@ -47,21 +47,21 @@
           "url": "https://jmlr.org/papers/v22/20-303.html",
           "type": "论文",
           "lang": "英",
-          "note": "JMLR 2021 · 顶会复现计划实证总结"
-        },
-        {
-          "title": "Testing Statistical Significance in NLP",
-          "url": "https://aclanthology.org/P18-1128/",
-          "type": "论文",
-          "lang": "英",
-          "note": "ACL 2018 · NLP 显著性检验选择指南"
+          "note": "Pineau 等 JMLR 2021 · 顶会复现计划实证总结"
         },
         {
           "title": "Reproduced Papers",
           "url": "https://reproducedpapers.org/",
-          "type": "基准",
+          "type": "文档",
           "lang": "英",
           "note": "TU Delft · 开放机器学习论文独立复现报告库"
+        },
+        {
+          "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+          "url": "https://arxiv.org/abs/2504.01848",
+          "type": "论文",
+          "lang": "英",
+          "note": "OpenAI 2025 · ICML 论文独立复现基准论文"
         }
       ]
     },
@@ -91,25 +91,18 @@
           "note": "Hugging Face · 社区每日高关注论文聚合"
         },
         {
+          "title": "alphaXiv",
+          "url": "https://www.alphaxiv.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "面向 arXiv 论文的开放学术讨论、批注与前沿追踪平台"
+        },
+        {
           "title": "RUCAIBox · A Survey of Large Language Models",
           "url": "https://github.com/RUCAIBox/LLMSurvey",
-          "type": "代码",
+          "type": "文档",
           "lang": "英",
           "note": "中国人民大学 · 大语言模型系统综述与文献脉络"
-        },
-        {
-          "title": "Anthropic Research",
-          "url": "https://www.anthropic.com/research",
-          "type": "文章",
-          "lang": "英",
-          "note": "Anthropic · 对齐、可解释性与前沿模型研究"
-        },
-        {
-          "title": "Google DeepMind Research",
-          "url": "https://deepmind.google/research/",
-          "type": "文章",
-          "lang": "英",
-          "note": "Google DeepMind · 前沿基础研究与发表索引"
         }
       ]
     },
@@ -122,35 +115,35 @@
           "url": "https://arxiv.org/abs/2408.03314",
           "type": "论文",
           "lang": "英",
-          "note": "Snell et al., 2024 · 测试时计算最优分配规律"
+          "note": "Snell 等 2024 · 测试时计算最优分配规律"
         },
         {
           "title": "Mamba: Linear-Time Sequence Modeling",
           "url": "https://arxiv.org/abs/2312.00752",
           "type": "论文",
           "lang": "英",
-          "note": "Gu & Dao, 2023 · 选择性状态空间线性序列架构"
+          "note": "Gu & Dao 2023 · 选择性状态空间线性序列架构"
         },
         {
-          "title": "Lost in the Middle: Long Contexts",
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
           "url": "https://aclanthology.org/2024.tacl-1.9/",
           "type": "论文",
           "lang": "英",
-          "note": "TACL 2024 · 长上下文位置敏感度对照"
+          "note": "Liu 等 TACL 2024 · 长上下文位置敏感度对照"
         },
         {
-          "title": "Masked Autoencoders Are Scalable Vision Learners",
-          "url": "https://arxiv.org/abs/2111.06377",
+          "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+          "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
           "type": "论文",
           "lang": "英",
-          "note": "CVPR 2022 · 视觉自监督预训练与消融"
+          "note": "Anthropic 2025 · 跨层归因图与计算机制追踪"
         },
         {
-          "title": "OpenAI · Why We No Longer Evaluate SWE-bench Verified",
-          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
-          "type": "文章",
+          "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery",
+          "url": "https://arxiv.org/abs/2504.08066",
+          "type": "论文",
           "lang": "英",
-          "note": "OpenAI, 2026 · 基准测试污染与缺陷复核分析"
+          "note": "Sakana AI 2025 · 智能体树搜索自动化科研"
         }
       ]
     }

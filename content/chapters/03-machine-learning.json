@@ -21,10 +21,10 @@
       "resources": [
         {
           "title": "Stanford CS229 · Machine Learning",
-          "url": "https://cs229.stanford.edu/",
+          "url": "https://see.stanford.edu/Course/CS229",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford · 监督学习、学习理论与无监督方法"
+          "note": "Stanford · 公开 20 讲录像、讲义与习题集"
         },
         {
           "title": "Google 机器学习速成课",
@@ -70,7 +70,7 @@
         },
         {
           "title": "Datawhale 南瓜书 (PumpkinBook)",
-          "url": "https://github.com/datawhalechina/pumpkin-book",
+          "url": "https://datawhalechina.github.io/pumpkin-book/",
           "type": "教材",
           "lang": "中",
           "note": "Datawhale · 《机器学习》数学公式开源推导"
@@ -101,6 +101,13 @@
           "type": "论文",
           "lang": "英",
           "note": "Grinsztajn 等 2022 · 表格数据模型评测"
+        },
+        {
+          "title": "TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models",
+          "url": "https://arxiv.org/abs/2511.08667",
+          "type": "论文",
+          "lang": "英",
+          "note": "Prior Labs 2025 · 表格基础模型与上下文学习"
         }
       ]
     },
@@ -134,7 +141,21 @@
           "url": "https://github.com/shap/shap",
           "type": "代码",
           "lang": "英",
-          "note": "开源模型可解释性库 · 树模型与通用归因计算"
+          "note": "SHAP · 开源模型可解释性与特征归因库"
+        },
+        {
+          "title": "TabPFN",
+          "url": "https://github.com/PriorLabs/TabPFN",
+          "type": "代码",
+          "lang": "英",
+          "note": "Prior Labs · 开源表格基础模型推理与微调库"
+        },
+        {
+          "title": "TabArena",
+          "url": "https://github.com/autogluon/tabarena",
+          "type": "基准",
+          "lang": "英",
+          "note": "AutoGluon 2025 · 表格模型持续评测基准"
         }
       ]
     }

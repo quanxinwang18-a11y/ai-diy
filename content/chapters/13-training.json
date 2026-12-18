@@ -23,24 +23,17 @@
       "resources": [
         {
           "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
+          "url": "https://cs336.stanford.edu/",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford 2025 · 含缩放律、对齐与 RLVR 作业"
-        },
-        {
-          "title": "CMU 10-714 · Deep Learning Systems",
-          "url": "https://dlsyscourse.org/",
-          "type": "课程",
-          "lang": "英",
-          "note": "CMU 课程 · 含大模型训练、低精度与检查点"
+          "note": "Stanford 2026 · 含缩放律、对齐与 RLVR 作业"
         },
         {
           "title": "RLHF Book",
           "url": "https://rlhfbook.com/",
           "type": "教材",
           "lang": "英",
-          "note": "Nathan Lambert · 奖励模型、RLHF 与直接对齐"
+          "note": "Nathan Lambert · RLHF 与 RLVR 教材"
         },
         {
           "title": "Happy-LLM",
@@ -63,18 +56,18 @@
           "note": "Microsoft 2021 · 低秩参数高效微调方法"
         },
         {
-          "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
-          "url": "https://arxiv.org/abs/2212.10560",
-          "type": "论文",
-          "lang": "英",
-          "note": "UW & AI2 2022 · 合成指令数据构造范式"
-        },
-        {
           "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
           "url": "https://arxiv.org/abs/2305.14314",
           "type": "论文",
           "lang": "英",
           "note": "UW 2023 · 4-bit 量化权重与低秩适配器训练"
+        },
+        {
+          "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
+          "url": "https://arxiv.org/abs/2411.15124",
+          "type": "论文",
+          "lang": "英",
+          "note": "Ai2 2024 · 全开源 SFT、DPO 与 RLVR 配方"
         }
       ]
     },
@@ -116,6 +109,20 @@
           "type": "论文",
           "lang": "英",
           "note": "DeepSeek 2025 · 可验证奖励强化学习与蒸馏"
+        },
+        {
+          "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+          "url": "https://arxiv.org/abs/2503.14476",
+          "type": "论文",
+          "lang": "英",
+          "note": "ByteDance 2025 · 动态采样与解耦裁剪 RLVR"
+        },
+        {
+          "title": "Group Sequence Policy Optimization (GSPO)",
+          "url": "https://arxiv.org/abs/2507.18071",
+          "type": "论文",
+          "lang": "英",
+          "note": "Qwen 2025 · 序列级重要性采样与 MoE RL 稳定化"
         }
       ]
     },
@@ -131,11 +138,11 @@
           "note": "开源中文微调框架 · SFT、LoRA 与偏好对齐"
         },
         {
-          "title": "Hugging Face TRL 官方文档",
-          "url": "https://huggingface.co/docs/trl/index",
+          "title": "Hugging Face TRL 中文文档",
+          "url": "https://huggingface.co/docs/trl/zh/index",
           "type": "文档",
-          "lang": "英",
-          "note": "HF 后训练库 · SFT、DPO 与 GRPO 文档"
+          "lang": "中",
+          "note": "HF 官方中文 · SFT、DPO 与 GRPO 后训练库"
         },
         {
           "title": "veRL (Volcano Engine Reinforcement Learning)",
@@ -145,11 +152,11 @@
           "note": "大规模 LLM 强化学习后训练开源框架"
         },
         {
-          "title": "PyTorch Automatic Mixed Precision",
-          "url": "https://docs.pytorch.org/tutorials/recipes/recipes/amp_recipe.html",
+          "title": "NVIDIA Transformer Engine 官方文档",
+          "url": "https://docs.nvidia.com/deeplearning/transformer-engine/",
           "type": "文档",
           "lang": "英",
-          "note": "PyTorch 官方 · 自动混合精度与梯度缩放手册"
+          "note": "NVIDIA · FP8/FP4 混合精度训练加速库"
         }
       ]
     }

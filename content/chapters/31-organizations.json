@@ -19,22 +19,8 @@
   "sections": [
     {
       "id": "books-courses",
-      "title": "工程管理教材与课程",
+      "title": "工程管理与领导力教材",
       "resources": [
-        {
-          "title": "Software Engineering at Google",
-          "url": "https://abseil.io/resources/swe-book/html/toc.html",
-          "type": "教材",
-          "lang": "英",
-          "note": "Google · 知识共享、团队领导、评审、效能与文档"
-        },
-        {
-          "title": "Site Reliability Engineering",
-          "url": "https://sre.google/sre-book/table-of-contents/",
-          "type": "教材",
-          "lang": "英",
-          "note": "Google · SLO、无指责事后复盘与可靠性工程"
-        },
         {
           "title": "The Site Reliability Workbook",
           "url": "https://sre.google/workbook/table-of-contents/",
@@ -43,11 +29,11 @@
           "note": "Google · SRE 团队协作模式与组织变革实践"
         },
         {
-          "title": "Full Stack Deep Learning 2022",
-          "url": "https://fullstackdeeplearning.com/course/2022/",
-          "type": "课程",
+          "title": "Staff Engineer: Leadership Beyond the Management Track",
+          "url": "https://staffeng.com/",
+          "type": "教材",
           "lang": "英",
-          "note": "FSDL · 机器学习团队分工、项目管理与持续迭代"
+          "note": "Will Larson · 资深技术负责人架构决策与跨团队协作"
         }
       ]
     },
@@ -58,37 +44,37 @@
         {
           "title": "Team Topologies · Key Concepts",
           "url": "https://teamtopologies.com/key-concepts",
-          "type": "文档",
+          "type": "文章",
           "lang": "英",
           "note": "Skelton & Pais · 四类团队拓扑与跨团队交互模式"
         },
         {
-          "title": "DORA · DevOps Research and Assessment",
-          "url": "https://dora.dev/",
-          "type": "文档",
+          "title": "DORA · State of AI-Assisted Software Development 2025",
+          "url": "https://dora.dev/research/2025/dora-report/",
+          "type": "报告",
           "lang": "英",
-          "note": "Google Cloud · 软件交付指标、价值流与 AI 采纳"
+          "note": "DORA 2025 · AI 作为组织平台能力放大器的年度实证"
         },
         {
-          "title": "Google · 机器学习规则",
-          "url": "https://developers.google.com/machine-learning/guides/rules-of-ml?hl=zh-cn",
-          "type": "文档",
-          "lang": "中",
-          "note": "Google · ML 产品与工程团队最佳实践"
+          "title": "DX Core 4 Framework",
+          "url": "https://getdx.com/news/introducing-the-dx-core-4/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Noda 等 · 融合 DORA/SPACE 与 AI 效能框架"
+        },
+        {
+          "title": "How Anthropic Teams Use Claude Code",
+          "url": "https://claude.com/resources/articles/how-anthropic-teams-use-claude-code",
+          "type": "文章",
+          "lang": "英",
+          "note": "Anthropic · 研发、安全与非技术团队智能体协作实录"
         },
         {
           "title": "Applied LLMs · A Year of Building with LLMs",
           "url": "https://applied-llms.org/",
           "type": "文章",
           "lang": "英",
-          "note": "2024 · LLM 研发战术、运维与战略"
-        },
-        {
-          "title": "Andrew Ng · AI Engineering Skills Map",
-          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-andrew-ng-m479c/",
-          "type": "文章",
-          "lang": "英",
-          "note": "Andrew Ng · AI 工程师核心能力地图与岗位分工"
+          "note": "Yan 等 2024 · LLM 研发战术、运维与战略"
         },
         {
           "title": "Martin Fowler · Conway's Law",
@@ -108,21 +94,21 @@
           "url": "https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/",
           "type": "论文",
           "lang": "英",
-          "note": "ACM Queue 2021 · 开发者效能五维框架"
+          "note": "Forsgren 等 2021 · 开发者效能五维框架"
         },
         {
-          "title": "Impact of Early-2025 AI on Developer Productivity",
-          "url": "https://arxiv.org/abs/2507.09089",
-          "type": "论文",
+          "title": "Stack Overflow Developer Survey 2026",
+          "url": "https://survey.stackoverflow.co/2026",
+          "type": "报告",
           "lang": "英",
-          "note": "METR, 2025 · 开源维护者 AI 工具随机对照实证"
+          "note": "Stack Overflow 2026 · 开发者调研"
         },
         {
-          "title": "Generative AI at Work",
-          "url": "https://arxiv.org/abs/2304.11771",
-          "type": "论文",
+          "title": "GitHub Octoverse Report",
+          "url": "https://blog.github.com/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/",
+          "type": "报告",
           "lang": "英",
-          "note": "2023 · 新人与熟手生产率差异实证"
+          "note": "GitHub · 全球仓库 AI SDK 与研发协作生态年度报告"
         }
       ]
     }

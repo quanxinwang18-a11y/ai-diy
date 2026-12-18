@@ -21,10 +21,10 @@
       "resources": [
         {
           "title": "Stanford CS147 · Human-Computer Interaction Design",
-          "url": "https://hci.stanford.edu/courses/cs147/2025/au/",
+          "url": "https://cs147.stanford.edu/",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford · 人机交互、原型设计与启发式评估课程"
+          "note": "Stanford · 人机交互、原型设计与启发式评估公开课"
         },
         {
           "title": "Google · 机器学习问题构建",
@@ -34,11 +34,18 @@
           "note": "Google ML · 任务建模、用户需求与成功指标界定"
         },
         {
-          "title": "FSDL · UX for Language User Interfaces",
-          "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/ux-for-luis/",
-          "type": "课程",
-          "lang": "英",
-          "note": "FSDL 2023 · 语言交互界面的形态与设计模式"
+          "title": "Apple HIG · 生成式 AI",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/generative-ai",
+          "type": "文档",
+          "lang": "中",
+          "note": "Apple · 生成式界面、透明归因与用户控制官方中文规范"
+        },
+        {
+          "title": "Apple HIG · 机器学习",
+          "url": "https://developer.apple.com/cn/design/human-interface-guidelines/machine-learning",
+          "type": "文档",
+          "lang": "中",
+          "note": "Apple · 端侧与系统级 AI 交互设计官方中文规范"
         },
         {
           "title": "Google PAIR · People + AI Guidebook",
@@ -53,13 +60,6 @@
           "type": "文档",
           "lang": "英",
           "note": "Microsoft · 人机交互四阶段设计工具包与案例库"
-        },
-        {
-          "title": "Apple HIG · Machine Learning",
-          "url": "https://developer.apple.com/design/human-interface-guidelines/machine-learning",
-          "type": "文档",
-          "lang": "英",
-          "note": "Apple · 端侧与系统级 AI 交互设计规范"
         }
       ]
     },
@@ -87,13 +87,6 @@
           "type": "文档",
           "lang": "英",
           "note": "GOV.UK · 主持式可用性测试设计与执行指南"
-        },
-        {
-          "title": "Andrew Ng · Shaping What to Build",
-          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-shaping-build-andrew-ng-td7uc",
-          "type": "文章",
-          "lang": "英",
-          "note": "Andrew Ng · AI 产品定义与用户价值边界"
         }
       ]
     },
@@ -106,28 +99,28 @@
           "url": "https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/",
           "type": "论文",
           "lang": "英",
-          "note": "CHI 2019 · 18 条人机交互准则"
+          "note": "Amershi 等 CHI 2019 · 18 条人机交互准则"
         },
         {
           "title": "To Trust or to Think",
           "url": "https://arxiv.org/abs/2102.09692",
           "type": "论文",
           "lang": "英",
-          "note": "CSCW 2021 · 认知强制与过度依赖"
+          "note": "Buçinca 等 CSCW 2021 · 认知强制与过度依赖"
         },
         {
-          "title": "Generative AI at Work",
-          "url": "https://arxiv.org/abs/2304.11771",
+          "title": "Measuring and Mitigating Overreliance to Build Human-Compatible AI",
+          "url": "https://arxiv.org/abs/2509.08010",
           "type": "论文",
           "lang": "英",
-          "note": "2023 · 企业客服现场生产率实证"
+          "note": "Oxford 等 2025 · 认知退化与过度依赖缓解"
         },
         {
-          "title": "Twelve Common Metric Interpretation Pitfalls",
-          "url": "https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/",
+          "title": "Interaction Context Often Increases Sycophancy in LLMs",
+          "url": "https://arxiv.org/abs/2509.12517",
           "type": "论文",
           "lang": "英",
-          "note": "KDD 2017 · 线上实验指标解释陷阱"
+          "note": "ACM CHI · 对话交互语境对大模型谄媚行为的影响"
         }
       ]
     }

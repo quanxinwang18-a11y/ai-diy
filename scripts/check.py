@@ -1,7 +1,7 @@
 """Validate built HTML, links, anchors, search index, and strict content schemas."""
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -51,6 +51,9 @@ class Page(HTMLParser):
                 self.refs.append(d[attr])
 
 
+url_occurrences = defaultdict(list)
+
+
 def check_resource(r, ctx):
     assert isinstance(r, dict), (ctx, "resource not dict")
     keys = set(r)
@@ -71,6 +74,7 @@ def check_resource(r, ctx):
         assert isinstance(note, str) and 1 <= len(note) <= 32, (ctx, "bad note length", note)
         for bad in BANNED_NOTE_WORDS:
             assert bad not in note, (ctx, f"banned lecturing word '{bad}' in note", note)
+    url_occurrences[u].append((ctx, title, r["type"], r["lang"]))
 
 
 # 1. HTML, local links, anchors, search index
@@ -184,7 +188,28 @@ for i, line in enumerate(glossary_lines, 1):
     cols = line.split("\t")
     assert len(cols) == 4 and cols[0] in chapter_ids and all(c.strip() for c in cols), ("glossary line", i, cols)
 
-# 5. Summary stats
+# 5. Cross-file same-URL metadata consistency (chapters + library.json)
+url_conflicts = []
+for u, entries in sorted(url_occurrences.items()):
+    if len(entries) < 2:
+        continue
+    if len({(title, kind, lang) for _, title, kind, lang in entries}) > 1:
+        diff_fields = [
+            field
+            for field, idx in (("title", 1), ("type", 2), ("lang", 3))
+            if len({e[idx] for e in entries}) > 1
+        ]
+        lines = [f"  URL: {u} (mismatch: {', '.join(diff_fields)})"]
+        for ctx, title, kind, lang in entries:
+            loc = f"{ctx[0]}#{ctx[1]}" if isinstance(ctx, tuple) else str(ctx)
+            lines.append(f"    - {loc}: title={title!r}, type={kind!r}, lang={lang!r}")
+        url_conflicts.append("\n".join(lines))
+assert not url_conflicts, (
+    f"cross-file metadata mismatch on {len(url_conflicts)} URL(s):\n"
+    + "\n".join(url_conflicts)
+)
+
+# 6. Summary stats
 zh_cnt = sum(1 for r in all_resources if r["lang"] == "中")
 print(
     f"{len(pages)} pages, {len(search)} search entries, "

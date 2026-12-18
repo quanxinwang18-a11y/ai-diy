@@ -37,11 +37,11 @@
           "note": "Google · 线性规划、车辆路径与人员排班优化库"
         },
         {
-          "title": "Chronos: Learning the Language of Time Series",
-          "url": "https://arxiv.org/abs/2403.07815",
+          "title": "Chronos-2: From Univariate to Universal Forecasting",
+          "url": "https://arxiv.org/abs/2510.15821",
           "type": "论文",
           "lang": "英",
-          "note": "Amazon 2024 · 预训练时序基础模型"
+          "note": "Amazon 2025 · 多变量与协变量通用时序基础模型"
         },
         {
           "title": "M5 Forecasting Accuracy",
@@ -49,6 +49,13 @@
           "type": "基准",
           "lang": "英",
           "note": "Walmart · 零售层级需求预测标准评测竞赛"
+        },
+        {
+          "title": "GIFT-Eval",
+          "url": "https://github.com/SalesforceAIResearch/gift-eval",
+          "type": "基准",
+          "lang": "英",
+          "note": "Salesforce · 通用时序基础模型跨领域标准评测基准"
         }
       ]
     },
@@ -58,10 +65,10 @@
       "resources": [
         {
           "title": "MVTec Anomaly Detection Datasets",
-          "url": "https://www.mvtec.com/company/research/datasets",
+          "url": "https://www.mvtec.com/research-teaching/datasets",
           "type": "基准",
           "lang": "英",
-          "note": "MVTec · 工业表面缺陷检测与定位基准数据集家族"
+          "note": "MVTec · 含 AD 2 的工业表面缺陷检测基准数据集家族"
         },
         {
           "title": "Machine Learning for Credit Card Fraud Detection",
@@ -71,11 +78,11 @@
           "note": "ULB · 不平衡样本、日期切分与延迟标签风控手册"
         },
         {
-          "title": "MIT 6.S897 · Machine Learning for Healthcare",
-          "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/",
-          "type": "课程",
+          "title": "Google · Health AI Developer Foundations",
+          "url": "https://developers.google.com/health-ai-developer-foundations",
+          "type": "文档",
           "lang": "英",
-          "note": "MIT · 电子病历与临床队列建模课程"
+          "note": "Google · MedGemma 等开源医疗基础模型文档"
         },
         {
           "title": "PhysioNet",
@@ -85,11 +92,11 @@
           "note": "MIT · MIMIC 等公开临床生理信号与医疗数据平台"
         },
         {
-          "title": "High-Performance Medicine: Human and AI",
-          "url": "https://www.nature.com/articles/s41591-018-0300-7",
+          "title": "HealthBench: Evaluating LLMs for Human Health",
+          "url": "https://arxiv.org/abs/2505.08775",
           "type": "论文",
           "lang": "英",
-          "note": "Nature Medicine 2019 · 临床 AI 综述"
+          "note": "OpenAI 2025 · 5000 组临床多轮医生评测论文"
         }
       ]
     },
@@ -97,13 +104,6 @@
       "id": "service-geospatial",
       "title": "服务、教育与遥感",
       "resources": [
-        {
-          "title": "Generative AI at Work",
-          "url": "https://arxiv.org/abs/2304.11771",
-          "type": "论文",
-          "lang": "英",
-          "note": "2023 · 企业客服现场生产率实证"
-        },
         {
           "title": "Riiid Answer Correctness Prediction",
           "url": "https://www.kaggle.com/competitions/riiid-test-answer-prediction/overview",
@@ -113,17 +113,31 @@
         },
         {
           "title": "Earth Data Science · Multispectral Remote Sensing",
-          "url": "https://www.earthdatascience.org/courses/use-data-open-source-python/multispectral-remote-sensing/",
+          "url": "https://earthdatascience.org/courses/use-data-open-source-python/multispectral-remote-sensing/",
           "type": "课程",
           "lang": "英",
           "note": "CU Boulder · 开源 Python 遥感栅格处理课程"
         },
         {
-          "title": "Google Earth Engine Guides",
-          "url": "https://developers.google.com/earth-engine/guides",
+          "title": "Google Earth Engine 中文指南",
+          "url": "https://developers.google.com/earth-engine/guides?hl=zh-cn",
           "type": "文档",
+          "lang": "中",
+          "note": "Google · 卫星影像云计算与地理空间分析中文文档"
+        },
+        {
+          "title": "AlphaEarth Foundations",
+          "url": "https://arxiv.org/abs/2507.22291",
+          "type": "论文",
           "lang": "英",
-          "note": "Google · 卫星影像云计算与地理空间分析平台"
+          "note": "DeepMind 2025 · 全球 10 米遥感基础模型"
+        },
+        {
+          "title": "TorchGeo",
+          "url": "https://github.com/torchgeo/torchgeo",
+          "type": "代码",
+          "lang": "英",
+          "note": "PyTorch · 遥感影像数据集、采样器与预训练模型库"
         }
       ]
     }

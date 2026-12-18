@@ -67,11 +67,18 @@
           "note": "开源权重、数据集与在线演示"
         },
         {
-          "title": "Full Stack Deep Learning · Cloud GPUs",
-          "url": "https://fullstackdeeplearning.com/cloud-gpus/",
-          "type": "文章",
+          "title": "ModelScope 魔搭社区",
+          "url": "https://modelscope.cn/",
+          "type": "文档",
+          "lang": "中",
+          "note": "开源模型权重、数据集与中文社区在线算力平台"
+        },
+        {
+          "title": "SkyPilot Documentation",
+          "url": "https://docs.skypilot.ai/en/latest/",
+          "type": "文档",
           "lang": "英",
-          "note": "主流云厂商 GPU 选型与成本对比"
+          "note": "跨多云与 K8s 集群的 GPU 算力调度与成本优化框架"
         },
         {
           "title": "vLLM Ascend 官方文档",
@@ -122,6 +129,55 @@
           "type": "文章",
           "lang": "英",
           "note": "开源模型、视觉与系统研究"
+        },
+        {
+          "title": "DeepSeek (GitHub)",
+          "url": "https://github.com/deepseek-ai",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepSeek · 开源前沿推理模型与底层训练推理设施"
+        },
+        {
+          "title": "Qwen (通义千问)",
+          "url": "https://qwen.ai/",
+          "type": "文章",
+          "lang": "英",
+          "note": "阿里通义千问 · 多模态、代码与开源权重技术发布"
+        },
+        {
+          "title": "字节跳动 Seed",
+          "url": "https://seed.bytedance.com/zh/",
+          "type": "文章",
+          "lang": "中",
+          "note": "字节跳动基础模型、多模态与世界模型研究团队"
+        },
+        {
+          "title": "Allen Institute for AI (Ai2)",
+          "url": "https://allenai.org/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Ai2 · OLMo/Molmo 全开源透明路线非营利研究机构"
+        },
+        {
+          "title": "BAAI 智源研究院",
+          "url": "https://www.baai.ac.cn/zh-cn/",
+          "type": "文章",
+          "lang": "中",
+          "note": "智源研究院 · 大模型、评测与具身智能开放研究"
+        },
+        {
+          "title": "NVIDIA Research",
+          "url": "https://www.nvidia.com/en-us/research/",
+          "type": "文章",
+          "lang": "英",
+          "note": "NVIDIA · 芯片、图形、机器人与科学计算前沿研究"
+        },
+        {
+          "title": "Thinking Machines Lab Blog",
+          "url": "https://thinkingmachines.ai/blog/",
+          "type": "文章",
+          "lang": "英",
+          "note": "Thinking Machines · 前沿训练与系统博客"
         },
         {
           "title": "Transformer Circuits Thread",
@@ -179,6 +235,13 @@
           "note": "社区每日高关注论文聚合"
         },
         {
+          "title": "alphaXiv",
+          "url": "https://www.alphaxiv.org/",
+          "type": "文档",
+          "lang": "英",
+          "note": "arXiv 论文开放评审、社区批注与前沿追踪平台"
+        },
+        {
           "title": "Semantic Scholar",
           "url": "https://www.semanticscholar.org/",
           "type": "文档",
@@ -193,6 +256,13 @@
           "note": "斯坦福年度 AI 产业与技术报告"
         },
         {
+          "title": "State of AI Report",
+          "url": "https://www.stateof.ai/",
+          "type": "报告",
+          "lang": "英",
+          "note": "Air Street · 全球 AI 研究与产业年度报告"
+        },
+        {
           "title": "Epoch AI",
           "url": "https://epoch.ai/",
           "type": "报告",
@@ -200,9 +270,9 @@
           "note": "算力趋势、训练成本与数据规模研究"
         },
         {
-          "title": "RUCAIBox · LLM Survey",
+          "title": "RUCAIBox · A Survey of Large Language Models",
           "url": "https://github.com/RUCAIBox/LLMSurvey",
-          "type": "代码",
+          "type": "文档",
           "lang": "英",
           "note": "人大开源大语言模型文献综述库"
         }

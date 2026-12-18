@@ -28,25 +28,11 @@
           "note": "陈天奇团队 · 机器学习编译中文开源教材"
         },
         {
-          "title": "CMU 10-714 · Deep Learning Systems",
+          "title": "CMU 10-414/714 · Deep Learning Systems",
           "url": "https://dlsyscourse.org/",
           "type": "课程",
           "lang": "英",
           "note": "CMU · 自动微分、计算图与 NDArray 框架实现"
-        },
-        {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 含算子、Triton 与编译讲义"
-        },
-        {
-          "title": "How to Scale Your Model",
-          "url": "https://jax-ml.github.io/scaling-book/",
-          "type": "教材",
-          "lang": "英",
-          "note": "Google DeepMind · 含 JAX 编译与性能剖析"
         }
       ]
     },
@@ -74,6 +60,13 @@
           "type": "论文",
           "lang": "英",
           "note": "ASPLOS 2024 · Dynamo 与 Inductor"
+        },
+        {
+          "title": "FlexAttention: A Programming Model for Generating Optimized Attention Kernels",
+          "url": "https://arxiv.org/abs/2412.05496",
+          "type": "论文",
+          "lang": "英",
+          "note": "PyTorch 2024 · 编译驱动的可编程融合注意力模型"
         }
       ]
     },
@@ -122,6 +115,20 @@
           "type": "代码",
           "lang": "英",
           "note": "Apache · 端到端张量程序与多硬件编译栈"
+        },
+        {
+          "title": "TileLang",
+          "url": "https://github.com/tile-ai/tilelang",
+          "type": "代码",
+          "lang": "英",
+          "note": "基于 TVM 的数据流与调度解耦分块内核编译 DSL"
+        },
+        {
+          "title": "PyTorch Helion",
+          "url": "https://github.com/pytorch/helion",
+          "type": "代码",
+          "lang": "英",
+          "note": "PyTorch · 自动调优编译至 Triton 的分块 DSL"
         }
       ]
     }

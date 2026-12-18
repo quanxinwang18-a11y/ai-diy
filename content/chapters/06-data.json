@@ -48,18 +48,11 @@
           "note": "MIT · 标签纠错、数据策展与大模型语料课程"
         },
         {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 预训练语料抽取与去重模块"
-        },
-        {
-          "title": "Python Data Science Handbook",
-          "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+          "title": "Python for Data Analysis, 3E",
+          "url": "https://wesmckinney.com/book/",
           "type": "教材",
           "lang": "英",
-          "note": "VanderPlas · Python 数据科学开源教材"
+          "note": "Wes McKinney · Python/pandas 教材"
         }
       ]
     },
@@ -98,9 +91,23 @@
         {
           "title": "Hugging Face · The FineWeb Datasets",
           "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1",
-          "type": "报告",
+          "type": "文章",
           "lang": "英",
           "note": "Hugging Face · 15T 网页语料构造与消融"
+        },
+        {
+          "title": "DataComp-LM (DCLM)",
+          "url": "https://arxiv.org/abs/2406.11794",
+          "type": "论文",
+          "lang": "英",
+          "note": "Li 等 2024 · 240T 语料与可控数据配方基准"
+        },
+        {
+          "title": "FineWeb2: Adapting Pre-Training Data Processing to Every Language",
+          "url": "https://arxiv.org/abs/2506.20920",
+          "type": "论文",
+          "lang": "英",
+          "note": "Hugging Face 2025 · 千语种预训练语料流水线"
         }
       ]
     },
@@ -127,7 +134,14 @@
           "url": "https://duckdb.org/docs/",
           "type": "文档",
           "lang": "英",
-          "note": "进程内分析型 SQL 引擎 · 本地大规模表处理"
+          "note": "DuckDB · 进程内分析型 SQL 引擎与本地表处理"
+        },
+        {
+          "title": "Polars 官方用户指南",
+          "url": "https://docs.pola.rs/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Polars · Rust 高性能 DataFrame 引擎"
         },
         {
           "title": "Apache Spark 官方文档",
@@ -135,6 +149,13 @@
           "type": "文档",
           "lang": "英",
           "note": "Apache · 分布式批流数据处理与分析引擎"
+        },
+        {
+          "title": "Apache Iceberg 官方文档",
+          "url": "https://iceberg.apache.org/docs/latest/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Apache · 开放数据湖表格式与时间旅行快照"
         },
         {
           "title": "Hugging Face DataTrove",
@@ -148,7 +169,7 @@
           "url": "https://github.com/cleanlab/cleanlab",
           "type": "代码",
           "lang": "英",
-          "note": "开源标签错误检测与数据质量审计工具库"
+          "note": "Cleanlab · 开源标签错误检测与数据质量审计库"
         }
       ]
     }

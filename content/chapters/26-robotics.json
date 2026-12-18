@@ -60,35 +60,35 @@
           "url": "https://arxiv.org/abs/2304.13705",
           "type": "论文",
           "lang": "英",
-          "note": "RSS 2023 · 动作分块与时间聚合策略"
+          "note": "Zhao 等 RSS 2023 · 动作分块与时间聚合策略"
         },
         {
           "title": "Diffusion Policy: Visuomotor Policy via Diffusion",
           "url": "https://arxiv.org/abs/2303.04137",
           "type": "论文",
           "lang": "英",
-          "note": "RSS 2023 · 基于扩散的多峰动作策略"
+          "note": "Chi 等 RSS 2023 · 基于扩散的多峰动作策略"
         },
         {
           "title": "RT-2: Vision-Language-Action Models",
           "url": "https://arxiv.org/abs/2307.15818",
           "type": "论文",
           "lang": "英",
-          "note": "DeepMind 2023 · 视觉语言动作建模"
+          "note": "Google DeepMind 2023 · 视觉语言动作建模"
         },
         {
           "title": "Open X-Embodiment & RT-X Models",
           "url": "https://arxiv.org/abs/2310.08864",
           "type": "论文",
           "lang": "英",
-          "note": "2023 · 跨构型机器人开放数据集与模型"
+          "note": "DeepMind 等 2023 · 跨构型机器人数据与模型"
         },
         {
           "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
           "url": "https://arxiv.org/abs/2406.09246",
           "type": "论文",
           "lang": "英",
-          "note": "2024 · 开源 7B 视觉语言动作基础模型"
+          "note": "Kim 等 2024 · 开源 7B 视觉语言动作基础模型"
         },
         {
           "title": "π0: A Vision-Language-Action Flow Model",
@@ -96,47 +96,82 @@
           "type": "论文",
           "lang": "英",
           "note": "PI 2024 · 流匹配通用机器人动作策略"
+        },
+        {
+          "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
+          "url": "https://arxiv.org/abs/2504.16054",
+          "type": "论文",
+          "lang": "英",
+          "note": "PI 2025 · 异构共训与开放家庭环境泛化 VLA"
+        },
+        {
+          "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+          "url": "https://arxiv.org/abs/2503.14734",
+          "type": "论文",
+          "lang": "英",
+          "note": "NVIDIA 2025 · 开源双系统通用人形机器人基础模型"
         }
       ]
     },
     {
       "id": "simulators-code",
-      "title": "开源框架与仿真",
+      "title": "开源框架、仿真与基准",
       "resources": [
         {
-          "title": "NxRLab / ModernRobotics",
+          "title": "ModernRobotics",
           "url": "https://github.com/NxRLab/ModernRobotics",
           "type": "代码",
           "lang": "英",
-          "note": "官方 Python/C++/MATLAB 算法库"
+          "note": "NxRLab · 官方 Python/C++/MATLAB 库"
         },
         {
-          "title": "Hugging Face / LeRobot",
+          "title": "ROS 2 (Robot Operating System)",
+          "url": "https://github.com/ros2/ros2",
+          "type": "代码",
+          "lang": "英",
+          "note": "Open Robotics · 机器人通信中间件与工程软件栈"
+        },
+        {
+          "title": "LeRobot",
           "url": "https://github.com/huggingface/lerobot",
           "type": "代码",
           "lang": "英",
-          "note": "机器人数据集、仿真与模仿学习端到端代码库"
+          "note": "Hugging Face · 机器人数据集、仿真与模仿学习代码库"
         },
         {
-          "title": "Meta / Habitat-Lab",
-          "url": "https://github.com/facebookresearch/habitat-lab",
-          "type": "代码",
-          "lang": "英",
-          "note": "Meta FAIR · 3D 室内具身导航与操作仿真平台"
-        },
-        {
-          "title": "Google DeepMind / MuJoCo",
+          "title": "MuJoCo",
           "url": "https://github.com/google-deepmind/mujoco",
           "type": "代码",
           "lang": "英",
-          "note": "开源高精度多体动力学与接触物理仿真引擎"
+          "note": "Google DeepMind · 高精度多体动力学物理仿真引擎"
         },
         {
-          "title": "NVIDIA / Isaac Lab",
+          "title": "MuJoCo Playground",
+          "url": "https://github.com/google-deepmind/mujoco_playground",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepMind · MJX/Warp GPU 仿真与迁移"
+        },
+        {
+          "title": "Isaac Lab",
           "url": "https://github.com/isaac-sim/IsaacLab",
           "type": "代码",
           "lang": "英",
           "note": "NVIDIA · GPU 并行机器人强化与模仿学习框架"
+        },
+        {
+          "title": "LIBERO",
+          "url": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+          "type": "基准",
+          "lang": "英",
+          "note": "NeurIPS 2023 · 130 项机器人操作评测基准"
+        },
+        {
+          "title": "ManiSkill",
+          "url": "https://github.com/mani-skill/ManiSkill",
+          "type": "基准",
+          "lang": "英",
+          "note": "SAPIEN · GPU 并行灵巧操作仿真与具身评测基准"
         }
       ]
     }

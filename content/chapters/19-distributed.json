@@ -34,13 +34,6 @@
           "type": "教材",
           "lang": "英",
           "note": "Hugging Face · 大模型 5D 并行与集群训练手册"
-        },
-        {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 含并行训练讲义与系统作业"
         }
       ]
     },
@@ -75,6 +68,13 @@
           "type": "论文",
           "lang": "英",
           "note": "Jiang 等 NSDI 2024 · 万卡集群训练与容错实践"
+        },
+        {
+          "title": "TorchTitan: PyTorch Native Solution for Production LLM Pre-training",
+          "url": "https://arxiv.org/abs/2410.06511",
+          "type": "论文",
+          "lang": "英",
+          "note": "Meta 2024 · PyTorch 原生 FSDP2 并行"
         }
       ]
     },
@@ -90,11 +90,11 @@
           "note": "PyTorch · DDP、FSDP、TP、检查点与容错总览"
         },
         {
-          "title": "PyTorch · Activation Checkpointing Techniques",
-          "url": "https://pytorch.org/blog/activation-checkpointing-techniques/",
-          "type": "文章",
+          "title": "PyTorch FSDP2 Official Tutorial",
+          "url": "https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html",
+          "type": "文档",
           "lang": "英",
-          "note": "PyTorch · 激活重算策略与显存吞吐权衡"
+          "note": "PyTorch 官方 · FSDP2/DTensor 并行指南"
         },
         {
           "title": "NVIDIA NCCL User Guide",
@@ -123,6 +123,20 @@
           "type": "代码",
           "lang": "英",
           "note": "DeepSpeed · ZeRO 分片与大规模训练优化库"
+        },
+        {
+          "title": "DeepEP",
+          "url": "https://github.com/deepseek-ai/DeepEP",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepSeek · MoE 专家并行全对全通信库"
+        },
+        {
+          "title": "DualPipe",
+          "url": "https://github.com/deepseek-ai/DualPipe",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepSeek · 双向流水线并行与计算通信全重叠算法"
         }
       ]
     }

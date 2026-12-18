@@ -25,21 +25,14 @@
           "url": "https://github.com/CMU-MultiComp-Lab/mmml-course",
           "type": "课程",
           "lang": "英",
-          "note": "CMU MultiComp Lab · 多模态表示、对齐与融合"
+          "note": "CMU · 含至 2026 年多模态表示、对齐与融合课"
         },
         {
-          "title": "Stanford CS231n · Deep Learning for Computer Vision",
-          "url": "https://cs231n.stanford.edu/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 视觉课 · 含图文对齐与视频理解讲义"
-        },
-        {
-          "title": "Hugging Face · 视觉语言模型详解",
-          "url": "https://huggingface.co/blog/zh/vlms",
+          "title": "Hugging Face · 视觉语言模型 (更好、更快、更强)",
+          "url": "https://huggingface.co/blog/zh/vlms-2025",
           "type": "文章",
           "lang": "中",
-          "note": "官方中文长文 · VLM 编码、投影与训练架构"
+          "note": "HF 官方中文 2025 · 推理 VLM 与全模态进展"
         }
       ]
     },
@@ -55,25 +48,11 @@
           "note": "OpenAI 2021 · 大规模图文对比学习与零样本"
         },
         {
-          "title": "Sigmoid Loss for Language Image Pre-Training (SigLIP)",
-          "url": "https://arxiv.org/abs/2303.15343",
-          "type": "论文",
-          "lang": "英",
-          "note": "Google 2023 · 成对 Sigmoid 视觉语言预训练"
-        },
-        {
           "title": "Large-Scale Contrastive Language-Audio Pretraining (CLAP)",
           "url": "https://arxiv.org/abs/2211.06687",
           "type": "论文",
           "lang": "英",
           "note": "LAION 2023 · 文本与通用音频双塔对比表示"
-        },
-        {
-          "title": "BLIP-2: Bootstrapping Language-Image Pre-training",
-          "url": "https://arxiv.org/abs/2301.12597",
-          "type": "论文",
-          "lang": "英",
-          "note": "Salesforce 2023 · 冻结视觉与语言桥接"
         },
         {
           "title": "Visual Instruction Tuning (LLaVA)",
@@ -83,11 +62,32 @@
           "note": "Liu 等 2023 · 两阶段视觉指令微调架构"
         },
         {
-          "title": "Qwen2.5-VL Technical Report",
-          "url": "https://arxiv.org/abs/2502.13923",
+          "title": "SigLIP 2: Multilingual Vision-Language Encoders",
+          "url": "https://arxiv.org/abs/2502.14786",
           "type": "论文",
           "lang": "英",
-          "note": "阿里通义 2025 · 动态分辨率、文档与长视频"
+          "note": "Google 2025 · 多语言语义、定位与密集特征编码器"
+        },
+        {
+          "title": "BAGEL: Emerging Properties in Unified Multimodal Pretraining",
+          "url": "https://arxiv.org/abs/2505.14683",
+          "type": "论文",
+          "lang": "英",
+          "note": "ByteDance 2025 · 统一多模态理解与生成模型"
+        },
+        {
+          "title": "Qwen3-Omni Technical Report",
+          "url": "https://arxiv.org/abs/2509.17765",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里通义 2025 · Thinker-Talker 全模态架构"
+        },
+        {
+          "title": "Qwen3-VL Technical Report",
+          "url": "https://arxiv.org/abs/2511.21631",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里通义 2025 · 交错 MRoPE、长文档与时空视频理解"
         }
       ]
     },
@@ -116,32 +116,32 @@
       "title": "评测框架与基准",
       "resources": [
         {
-          "title": "MMMU: Massive Multi-discipline Multimodal Understanding",
-          "url": "https://arxiv.org/abs/2311.16502",
+          "title": "MMMU-Pro",
+          "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro",
           "type": "基准",
           "lang": "英",
-          "note": "CVPR 2024 · 大学学科与专业图表多模态基准"
+          "note": "2024 · 剔除纯文本捷径的十选一与纯视觉多模态基准"
         },
         {
-          "title": "POPE: Evaluating Object Hallucination in Large VLMs",
-          "url": "https://arxiv.org/abs/2305.10355",
+          "title": "POPE: Object Hallucination Evaluation Benchmark",
+          "url": "https://github.com/RUCAIBox/POPE",
           "type": "基准",
           "lang": "英",
-          "note": "EMNLP 2023 · 多模态物体幻觉系统评测方法"
+          "note": "EMNLP 2023 · 多模态物体幻觉系统评测基准与代码"
         },
         {
-          "title": "Video-MME: Comprehensive Evaluation Benchmark for Video MLLMs",
-          "url": "https://arxiv.org/abs/2405.21075",
+          "title": "Video-MME",
+          "url": "https://video-mme.github.io/",
           "type": "基准",
           "lang": "英",
-          "note": "CVPR 2025 · 含多时长、字幕与音轨视频基准"
+          "note": "CVPR 2025 · 含多时长、字幕与音轨视频评测基准"
         },
         {
           "title": "lmms-eval",
           "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
           "type": "代码",
           "lang": "英",
-          "note": "开源多模态大模型统一评测工具套件"
+          "note": "EvolvingLMMs-Lab · 开源多模态统一评测套件"
         }
       ]
     }

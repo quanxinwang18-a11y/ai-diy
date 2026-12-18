@@ -52,14 +52,21 @@
           "url": "https://arxiv.org/abs/2212.10156",
           "type": "论文",
           "lang": "英",
-          "note": "CVPR 2023 最佳论文 · 端到端规划"
+          "note": "Hu 等 CVPR 2023 最佳论文 · 端到端规划"
         },
         {
           "title": "BEVFormer: Spatiotemporal Transformers for BEV",
           "url": "https://arxiv.org/abs/2203.17270",
           "type": "论文",
           "lang": "英",
-          "note": "ECCV 2022 · 多相机鸟瞰图时空感知"
+          "note": "Li 等 ECCV 2022 · 多相机鸟瞰图时空感知"
+        },
+        {
+          "title": "WOD-E2E: Waymo Open Dataset for End-to-End Driving",
+          "url": "https://arxiv.org/abs/2510.26125",
+          "type": "论文",
+          "lang": "英",
+          "note": "Waymo 2025 · 复杂长尾场景端到端驾驶基准论文"
         },
         {
           "title": "Waymo Open Dataset",
@@ -76,18 +83,25 @@
           "note": "Motional · 多传感器自动驾驶感知与预测基准"
         },
         {
+          "title": "NAVSIM",
+          "url": "https://github.com/autonomousvision/navsim",
+          "type": "基准",
+          "lang": "英",
+          "note": "CoRL 2025 · 端到端自动驾驶数据驱动伪仿真评测基准"
+        },
+        {
           "title": "CARLA Simulator Documentation",
           "url": "https://carla.readthedocs.io/en/latest/",
           "type": "文档",
           "lang": "英",
-          "note": "开源城市自动驾驶仿真器、传感器与交通流文档"
+          "note": "CARLA · 开源城市自动驾驶仿真器与交通流文档"
         },
         {
           "title": "Autoware",
           "url": "https://github.com/autowarefoundation/autoware",
           "type": "代码",
           "lang": "英",
-          "note": "开源全栈自动驾驶软件与工具链"
+          "note": "Autoware · 开源全栈自动驾驶软件与工具链"
         }
       ]
     },
@@ -103,11 +117,25 @@
           "note": "PyTorch · 移动端与嵌入式设备端侧推理运行时"
         },
         {
-          "title": "ggml-org / llama.cpp",
+          "title": "llama.cpp",
           "url": "https://github.com/ggml-org/llama.cpp",
           "type": "代码",
           "lang": "英",
-          "note": "C/C++ 跨平台本地与端侧大语言模型量化引擎"
+          "note": "ggml-org · C/C++ 跨平台端侧大模型量化推理引擎"
+        },
+        {
+          "title": "MLX",
+          "url": "https://github.com/ml-explore/mlx",
+          "type": "代码",
+          "lang": "英",
+          "note": "Apple · 面向统一内存架构的端侧推理与微调框架"
+        },
+        {
+          "title": "MNN",
+          "url": "https://github.com/alibaba/MNN",
+          "type": "代码",
+          "lang": "英",
+          "note": "阿里开源 · 移动端与嵌入式高性能轻量推理引擎"
         },
         {
           "title": "ONNX Runtime",
@@ -118,7 +146,7 @@
         },
         {
           "title": "Google AI Edge · LiteRT",
-          "url": "https://ai.google.dev/edge/litert",
+          "url": "https://developers.google.com/edge/litert",
           "type": "文档",
           "lang": "英",
           "note": "Google · 移动端与微控制器端侧推理框架"

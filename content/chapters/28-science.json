@@ -40,14 +40,14 @@
           "url": "https://www.nature.com/articles/s41586-023-06221-2",
           "type": "论文",
           "lang": "英",
-          "note": "Nature 2023 · AI 科学发现全景综述"
+          "note": "Wang 等 Nature 2023 · AI 科学发现全景综述"
         },
         {
-          "title": "Google DeepMind · GraphCast Overview",
-          "url": "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+          "title": "Google Research · AI Co-Scientist",
+          "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
           "type": "文章",
           "lang": "英",
-          "note": "Google DeepMind · 全球中期气象预报模型解析"
+          "note": "Google 2025 · 多智能体科研假设生成与演进系统"
         }
       ]
     },
@@ -60,42 +60,49 @@
           "url": "https://arxiv.org/abs/1711.10561",
           "type": "论文",
           "lang": "英",
-          "note": "2017 · 物理方程残差约束神经网络"
+          "note": "Raissi 等 2017 · 物理方程残差约束神经网络"
         },
         {
           "title": "Fourier Neural Operator for Parametric PDEs",
           "url": "https://arxiv.org/abs/2010.08895",
           "type": "论文",
           "lang": "英",
-          "note": "ICLR 2021 · 傅里叶神经算子求解框架"
+          "note": "Li 等 ICLR 2021 · 傅里叶神经算子求解框架"
         },
         {
           "title": "Highly Accurate Protein Structure Prediction (AlphaFold 2)",
           "url": "https://www.nature.com/articles/s41586-021-03819-2",
           "type": "论文",
           "lang": "英",
-          "note": "Nature 2021 · 原子级蛋白质结构预测"
+          "note": "Jumper 等 Nature 2021 · 原子级蛋白结构预测"
         },
         {
           "title": "Biomolecular Interactions with AlphaFold 3",
           "url": "https://www.nature.com/articles/s41586-024-07487-w",
           "type": "论文",
           "lang": "英",
-          "note": "Nature 2024 · 生物分子复合物扩散模型"
+          "note": "DeepMind Nature 2024 · 生物分子扩散模型"
         },
         {
           "title": "Global Weather Forecasting with GraphCast",
           "url": "https://arxiv.org/abs/2212.12794",
           "type": "论文",
           "lang": "英",
-          "note": "Science 2023 · 图网络全球中期天气预报"
+          "note": "Lam 等 Science 2023 · 图网络全球中期天气预报"
+        },
+        {
+          "title": "Aurora: A Foundation Model for the Earth System",
+          "url": "https://arxiv.org/abs/2405.13063",
+          "type": "论文",
+          "lang": "英",
+          "note": "Microsoft Nature 2025 · 地球系统基础模型"
         },
         {
           "title": "Scaling Deep Learning for Materials Discovery (GNoME)",
           "url": "https://www.nature.com/articles/s41586-023-06735-9",
           "type": "论文",
           "lang": "英",
-          "note": "Nature 2023 · 晶体材料稳定性发现"
+          "note": "DeepMind Nature 2023 · 晶体材料稳定性发现"
         }
       ]
     },
@@ -104,25 +111,46 @@
       "title": "开源框架与基准",
       "resources": [
         {
-          "title": "neuraloperator / neuraloperator",
+          "title": "neuraloperator",
           "url": "https://github.com/neuraloperator/neuraloperator",
           "type": "代码",
           "lang": "英",
-          "note": "PyTorch 神经算子与 FNO 官方库"
+          "note": "PyTorch 神经算子与 FNO 官方开源库"
         },
         {
-          "title": "lululxvi / DeepXDE",
+          "title": "DeepXDE",
           "url": "https://github.com/lululxvi/deepxde",
           "type": "代码",
           "lang": "英",
-          "note": "物理信息神经网络与 DeepONet 科学机器学习库"
+          "note": "DeepXDE · PINN 与 DeepONet 科学计算库"
         },
         {
-          "title": "Google DeepMind / WeatherNext",
+          "title": "WeatherNext",
           "url": "https://github.com/google-deepmind/weathernext",
           "type": "代码",
           "lang": "英",
-          "note": "GraphCast 与 GenCast 气象模型官方代码仓库"
+          "note": "DeepMind · GraphCast 与 GenCast"
+        },
+        {
+          "title": "Boltz",
+          "url": "https://github.com/jwohlwend/boltz",
+          "type": "代码",
+          "lang": "英",
+          "note": "MIT · 开源生物分子复合物结构与结合亲和力联合预测"
+        },
+        {
+          "title": "Evo 2",
+          "url": "https://github.com/ArcInstitute/evo2",
+          "type": "代码",
+          "lang": "英",
+          "note": "Arc Institute 2025 · 跨生命域基因组模型"
+        },
+        {
+          "title": "MatterGen",
+          "url": "https://github.com/microsoft/mattergen",
+          "type": "代码",
+          "lang": "英",
+          "note": "Nature 2025 · 条件扩散无机晶体材料生成"
         },
         {
           "title": "WeatherBench 2",
@@ -137,6 +165,13 @@
           "type": "基准",
           "lang": "英",
           "note": "NeurIPS 2022 · 偏微分方程科学计算基准数据集"
+        },
+        {
+          "title": "The Well",
+          "url": "https://github.com/PolymathicAI/the_well",
+          "type": "基准",
+          "lang": "英",
+          "note": "Polymathic AI · 15TB 多物理场仿真基准"
         }
       ]
     }

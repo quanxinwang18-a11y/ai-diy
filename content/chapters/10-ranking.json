@@ -35,24 +35,24 @@
         },
         {
           "title": "Datawhale Fun-Rec",
-          "url": "https://github.com/datawhalechina/fun-rec",
+          "url": "https://datawhalechina.github.io/fun-rec/",
           "type": "教材",
           "lang": "中",
-          "note": "开源中文推荐教程 · 召回、排序与重排实践"
+          "note": "Datawhale 中文教材 · 从级联召回排序到生成式推荐"
         },
         {
           "title": "Networks, Crowds, and Markets",
           "url": "https://www.cs.cornell.edu/home/kleinber/networks-book/",
           "type": "教材",
           "lang": "英",
-          "note": "Easley & Kleinberg · 含匹配市场与广告拍卖"
+          "note": "Easley 等 · 网络效应、匹配市场与广告拍卖"
         },
         {
           "title": "Stanford MS&E 233 · Game Theory, Data Science and AI",
-          "url": "https://web.stanford.edu/class/msande233/",
+          "url": "https://stanford-msande233.github.io/spring26/",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford 课程 · 拍卖理论、定价与市场机制"
+          "note": "Stanford 2026 · 拍卖理论、定价与数据市场机制"
         },
         {
           "title": "Tim Roughgarden · Algorithmic Game Theory",
@@ -94,6 +94,27 @@
           "type": "论文",
           "lang": "英",
           "note": "Joachims 等 2017 · 位置偏差与逆倾向加权"
+        },
+        {
+          "title": "Sampling-Bias-Corrected Neural Modeling for Large Corpus Item Recommendations",
+          "url": "https://research.google/pubs/sampling-bias-corrected-neural-modeling-for-large-corpus-item-recommendations/",
+          "type": "论文",
+          "lang": "英",
+          "note": "Yi 等 2019 · 双塔召回与批内负采样纠偏"
+        },
+        {
+          "title": "Actions Speak Louder than Words (HSTU Generative Recommenders)",
+          "url": "https://arxiv.org/abs/2402.17152",
+          "type": "论文",
+          "lang": "英",
+          "note": "Meta 2024 · 万亿参数序列转导生成式推荐"
+        },
+        {
+          "title": "OneRec-V2 Technical Report",
+          "url": "https://arxiv.org/abs/2508.20900",
+          "type": "论文",
+          "lang": "英",
+          "note": "快手 2025 · 端到端解码器生成式推荐架构与 RL 对齐"
         }
       ]
     },
@@ -106,28 +127,35 @@
           "url": "https://github.com/recommenders-team/recommenders",
           "type": "代码",
           "lang": "英",
-          "note": "协同过滤、双塔召回、深度排序与离线评估"
+          "note": "Microsoft · 协同过滤、双塔召回、深度排序与评估"
         },
         {
-          "title": "TensorFlow Recommenders",
-          "url": "https://www.tensorflow.org/recommenders",
+          "title": "TorchRec",
+          "url": "https://github.com/meta-pytorch/torchrec",
+          "type": "代码",
+          "lang": "英",
+          "note": "Meta · 工业级大规模稀疏嵌入与推荐训练库"
+        },
+        {
+          "title": "Keras Recommenders (KerasRS)",
+          "url": "https://keras.io/keras_rs/",
           "type": "文档",
           "lang": "英",
-          "note": "Google 推荐系统官方库 · 召回与排序指南"
+          "note": "Keras 3 官方 · 多后端现代推荐系统框架"
+        },
+        {
+          "title": "RecBole",
+          "url": "https://github.com/RUCAIBox/RecBole",
+          "type": "代码",
+          "lang": "英",
+          "note": "人大高瓴 · 覆盖召回、排序与序列推荐的统一开源框架"
         },
         {
           "title": "XGBoost · Learning to Rank",
           "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
           "type": "文档",
           "lang": "英",
-          "note": "梯度提升树排序目标、位置偏差与分组训练"
-        },
-        {
-          "title": "scikit-learn · Ranking Metrics (NDCG)",
-          "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ndcg_score.html",
-          "type": "文档",
-          "lang": "英",
-          "note": "NDCG 相关性排序指标官方定义与实现参考"
+          "note": "XGBoost · 梯度提升树排序目标、位置偏差与分组训练"
         }
       ]
     }

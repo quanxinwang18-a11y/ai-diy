@@ -28,13 +28,6 @@
           "note": "官方中文课 · 智能体循环与主流编排框架"
         },
         {
-          "title": "Stanford CS146S · The Modern Software Developer",
-          "url": "https://themodernsoftware.dev/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford · MCP、Skills 与智能体工程"
-        },
-        {
           "title": "深入理解 AI Agent（李博杰）",
           "url": "https://github.com/bojieli/ai-agent-book",
           "type": "教材",
@@ -49,11 +42,11 @@
           "note": "开源中文教程 · 主循环、子智能体与上下文压缩"
         },
         {
-          "title": "Datawhale LLM Cookbook",
-          "url": "https://github.com/datawhalechina/llm-cookbook",
-          "type": "课程",
+          "title": "Microsoft · MCP for Beginners 中文教程",
+          "url": "https://github.com/microsoft/mcp-for-beginners/blob/main/translations/zh-CN/README.md",
+          "type": "教材",
           "lang": "中",
-          "note": "中文实践课 · 提示工程、工具调用与系统构建"
+          "note": "微软开源中文指南 · MCP Server 与 Client"
         }
       ]
     },
@@ -69,25 +62,11 @@
           "note": "ICLR 2023 · 推理轨迹与外部动作交替范式"
         },
         {
-          "title": "Lilian Weng · Prompt Engineering",
-          "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
-          "type": "文章",
-          "lang": "英",
-          "note": "Lilian Weng · 提示设计、思维链与工具增强"
-        },
-        {
           "title": "Anthropic · Building Effective Agents",
           "url": "https://www.anthropic.com/engineering/building-effective-agents",
           "type": "文章",
           "lang": "英",
           "note": "Anthropic 工程指南 · 五种工作流与智能体边界"
-        },
-        {
-          "title": "Anthropic · Writing Effective Tools for Agents",
-          "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
-          "type": "文章",
-          "lang": "英",
-          "note": "Anthropic 工程长文 · 工具接口与错误语义设计"
         },
         {
           "title": "Anthropic · Effective Context Engineering for AI Agents",
@@ -97,24 +76,17 @@
           "note": "Anthropic 工程长文 · 上下文筛选、压缩与隔离"
         },
         {
-          "title": "Anthropic · How We Built Our Multi-Agent Research System",
-          "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
-          "type": "文章",
+          "title": "OpenAI · A Practical Guide to Building Agents",
+          "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+          "type": "文档",
           "lang": "英",
-          "note": "Anthropic 案例 · 多智能体并行检索与编排"
-        },
-        {
-          "title": "Anthropic · Effective Harnesses for Long-Running Agents",
-          "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
-          "type": "文章",
-          "lang": "英",
-          "note": "Anthropic 长文 · 跨会话进度持久化与验证支架"
+          "note": "OpenAI 2025 · 智能体架构、工具编排与安全护栏指南"
         }
       ]
     },
     {
       "id": "protocols-frameworks",
-      "title": "协议规范与开源框架",
+      "title": "协议规范、框架与沙箱",
       "resources": [
         {
           "title": "Model Context Protocol (MCP)",
@@ -122,13 +94,6 @@
           "type": "文档",
           "lang": "英",
           "note": "智能体连接工具、资源与数据源开放协议规范"
-        },
-        {
-          "title": "Microsoft · MCP for Beginners 中文教程",
-          "url": "https://github.com/microsoft/mcp-for-beginners/blob/main/translations/zh-CN/README.md",
-          "type": "教材",
-          "lang": "中",
-          "note": "微软开源中文指南 · MCP Server 与 Client"
         },
         {
           "title": "Agent2Agent (A2A) Protocol",
@@ -152,11 +117,25 @@
           "note": "状态图编排、检查点持久化、中断与耐久执行"
         },
         {
-          "title": "nanoAgent",
-          "url": "https://github.com/sanbuphy/nanoAgent",
+          "title": "OpenAI Agents SDK",
+          "url": "https://github.com/openai/openai-agents-python",
           "type": "代码",
           "lang": "英",
-          "note": "极简开源智能体主循环与工具调用参考实现"
+          "note": "OpenAI · 轻量多智能体交接、追踪与工具编排 SDK"
+        },
+        {
+          "title": "Kubernetes Agent Sandbox",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+          "type": "代码",
+          "lang": "英",
+          "note": "K8s SIG Apps · 有状态隔离智能体沙箱控制器标准"
+        },
+        {
+          "title": "E2B",
+          "url": "https://github.com/e2b-dev/E2B",
+          "type": "代码",
+          "lang": "英",
+          "note": "E2B · Firecracker MicroVM 智能体沙箱"
         }
       ]
     },
@@ -165,18 +144,25 @@
       "title": "可执行环境评测基准",
       "resources": [
         {
-          "title": "SWE-bench",
-          "url": "https://github.com/swe-bench/SWE-bench",
+          "title": "Terminal-Bench",
+          "url": "https://github.com/harbor-framework/terminal-bench",
           "type": "基准",
           "lang": "英",
-          "note": "Princeton · 真实开源仓库问题修复评测基准"
+          "note": "开源沙箱命令行多步工程任务执行基准"
         },
         {
-          "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks",
-          "url": "https://arxiv.org/abs/2404.07972",
+          "title": "OSWorld 2.0",
+          "url": "https://github.com/xlang-ai/OSWorld-V2",
           "type": "基准",
           "lang": "英",
-          "note": "NeurIPS 2024 · 真实操作系统桌面操作基准"
+          "note": "XLANG 2026 · 长周期真实桌面计算机使用智能体基准"
+        },
+        {
+          "title": "τ²-Bench",
+          "url": "https://github.com/sierra-research/tau2-bench",
+          "type": "基准",
+          "lang": "英",
+          "note": "Sierra 2025 · 双控工具调用与策略遵从可靠性基准"
         }
       ]
     }

@@ -21,7 +21,7 @@
       "title": "课程与教材",
       "resources": [
         {
-          "title": "Speech and Language Processing (3rd Edition)",
+          "title": "Speech and Language Processing (3rd ed.)",
           "url": "https://web.stanford.edu/~jurafsky/slp3/",
           "type": "教材",
           "lang": "英",
@@ -46,14 +46,7 @@
           "url": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1",
           "type": "课程",
           "lang": "中",
-          "note": "HF 官方中文版 · 分词器、微调与经典 NLP"
-        },
-        {
-          "title": "Happy-LLM",
-          "url": "https://github.com/datawhalechina/happy-llm",
-          "type": "教材",
-          "lang": "中",
-          "note": "Datawhale · 中文 NLP 表示与预训练模型教材"
+          "note": "Hugging Face 中文版 · 分词器、微调与经典 NLP"
         }
       ]
     },
@@ -95,6 +88,13 @@
           "type": "论文",
           "lang": "英",
           "note": "Raffel 等 2019 · 统一文本到文本迁移范式"
+        },
+        {
+          "title": "ModernBERT: Smarter, Better, Faster, Longer",
+          "url": "https://arxiv.org/abs/2412.13663",
+          "type": "论文",
+          "lang": "英",
+          "note": "Answer.AI 2024 · 长上下文现代双向编码器"
         }
       ]
     },
@@ -103,39 +103,39 @@
       "title": "分词器与工具文档",
       "resources": [
         {
-          "title": "Hugging Face Transformers · Chat Templates",
-          "url": "https://huggingface.co/docs/transformers/chat_templating",
+          "title": "Hugging Face Transformers · 聊天模板",
+          "url": "https://huggingface.co/docs/transformers/zh/chat_templating",
           "type": "文档",
-          "lang": "英",
-          "note": "Hugging Face · 对话模板、角色标记与格式化"
+          "lang": "中",
+          "note": "Hugging Face 中文版 · 对话模板与角色格式化"
         },
         {
           "title": "Hugging Face Tokenizers",
           "url": "https://huggingface.co/docs/tokenizers/",
           "type": "文档",
           "lang": "英",
-          "note": "HF · Rust 后端多算法子词分词库文档"
+          "note": "Hugging Face · Rust 后端多算法子词分词库文档"
         },
         {
-          "title": "karpathy/minbpe",
+          "title": "minbpe",
           "url": "https://github.com/karpathy/minbpe",
           "type": "代码",
           "lang": "英",
           "note": "Karpathy · 字节级 BPE 分词器极简实现"
         },
         {
-          "title": "OpenAI tiktoken",
-          "url": "https://github.com/openai/tiktoken",
-          "type": "代码",
-          "lang": "英",
-          "note": "OpenAI · 开源高性能 BPE 分词器实现"
-        },
-        {
           "title": "spaCy 官方文档",
-          "url": "https://spacy.io/usage",
+          "url": "https://spacy.io/usage/spacy-101",
           "type": "文档",
           "lang": "英",
-          "note": "工业级分词、词性标注、实体识别与依存分析"
+          "note": "spaCy · 分词、词性标注、实体识别与依存分析"
+        },
+        {
+          "title": "Universal Dependencies",
+          "url": "https://universaldependencies.org/",
+          "type": "基准",
+          "lang": "英",
+          "note": "UD · 150+ 语言词性、形态与依存句法统一标准"
         }
       ]
     }

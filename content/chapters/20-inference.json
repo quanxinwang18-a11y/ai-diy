@@ -28,25 +28,18 @@
           "note": "Google DeepMind · 推理显存、延迟与服务缩放"
         },
         {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 含大模型推理与解码讲义"
+          "title": "NVIDIA · 掌握 LLM 技术：推理优化",
+          "url": "https://developer.nvidia.cn/blog/mastering-llm-techniques-inference-optimization/",
+          "type": "文章",
+          "lang": "中",
+          "note": "NVIDIA 官方中文 · KV Cache 与连续批处理优化"
         },
         {
-          "title": "Mastering LLM Techniques: Inference Optimization",
-          "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+          "title": "Hugging Face · 用 KV 缓存量化解锁长文本生成",
+          "url": "https://huggingface.co/blog/zh/kv-cache-quantization",
           "type": "文章",
-          "lang": "英",
-          "note": "NVIDIA · KV Cache、批处理与推理瓶颈解析"
-        },
-        {
-          "title": "Hugging Face · KV Cache Quantization",
-          "url": "https://huggingface.co/blog/kv-cache-quantization",
-          "type": "文章",
-          "lang": "英",
-          "note": "Hugging Face · KV 缓存低比特量化与显存分析"
+          "lang": "中",
+          "note": "HF 官方中文 · KV 缓存低比特量化与显存分析"
         }
       ]
     },
@@ -95,6 +88,20 @@
           "type": "论文",
           "lang": "英",
           "note": "MIT MLSys 2024 · 激活感知 4-bit 量化"
+        },
+        {
+          "title": "EAGLE-3: Scaling up Inference Acceleration via Training-Time Test",
+          "url": "https://arxiv.org/abs/2503.01840",
+          "type": "论文",
+          "lang": "英",
+          "note": "2025 · 多层特征融合与直接词元预测投机解码"
+        },
+        {
+          "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+          "url": "https://arxiv.org/abs/2407.00079",
+          "type": "论文",
+          "lang": "英",
+          "note": "月之暗面 USENIX · KV 缓存中心化分离推理架构"
         }
       ]
     },
@@ -117,13 +124,6 @@
           "note": "vLLM Project · 高吞吐开源大模型推理引擎"
         },
         {
-          "title": "vLLM Ascend 官方文档",
-          "url": "https://docs.vllm.ai/projects/ascend/zh-cn/main/",
-          "type": "文档",
-          "lang": "中",
-          "note": "vLLM Ascend · 昇腾 NPU 推理后端中文文档"
-        },
-        {
           "title": "SGLang Documentation",
           "url": "https://docs.sglang.io/",
           "type": "文档",
@@ -131,11 +131,11 @@
           "note": "SGLang · RadixCache 与 PD 分离文档"
         },
         {
-          "title": "SGLang Learning Materials",
-          "url": "https://github.com/sgl-project/sgl-learning-materials",
-          "type": "文档",
+          "title": "SGLang",
+          "url": "https://github.com/sgl-project/sglang",
+          "type": "代码",
           "lang": "英",
-          "note": "SGLang 团队 · 调度、并行与服务架构资料汇编"
+          "note": "SGLang · RadixAttention 与结构化推理引擎"
         },
         {
           "title": "NVIDIA TensorRT-LLM",
@@ -152,11 +152,18 @@
           "note": "NVIDIA · 分布式分离推理编排与缓存感知路由"
         },
         {
-          "title": "llama.cpp",
-          "url": "https://github.com/ggml-org/llama.cpp",
+          "title": "LMCache",
+          "url": "https://github.com/LMCache/LMCache",
           "type": "代码",
           "lang": "英",
-          "note": "ggml-org · GGUF 量化与本地推理引擎"
+          "note": "跨 GPU/CPU/存储分层 KV 缓存共享中间件"
+        },
+        {
+          "title": "llm-d",
+          "url": "https://github.com/llm-d/llm-d",
+          "type": "代码",
+          "lang": "英",
+          "note": "CNCF · K8s 原生缓存感知路由与 PD 分离框架"
         }
       ]
     },
@@ -177,6 +184,13 @@
           "type": "基准",
           "lang": "英",
           "note": "MLCommons · Server 与 Offline 基准"
+        },
+        {
+          "title": "SemiAnalysis · InferenceX",
+          "url": "https://inferencex.semianalysis.com/",
+          "type": "基准",
+          "lang": "英",
+          "note": "SemiAnalysis · 开源多芯片 FP8/FP4 基准"
         }
       ]
     }

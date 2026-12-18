@@ -76,18 +76,25 @@
           "note": "Yang 等 NeurIPS 2024 · 智能体计算机接口设计"
         },
         {
-          "title": "OpenAI · Harness Engineering",
-          "url": "https://openai.com/index/harness-engineering/",
-          "type": "文章",
+          "title": "AGENTS.md Specification",
+          "url": "https://github.com/agentsmd/agents.md",
+          "type": "文档",
           "lang": "英",
-          "note": "OpenAI · 面向编码智能体的仓库环境与反馈建设"
+          "note": "开放格式 · 面向编码智能体的仓库上下文与构建规范"
         },
         {
-          "title": "Andrew Ng · Using Coding Agents",
-          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-using-coding-agents-andrew-ng-h8yxc/",
+          "title": "OpenAI · Harness Engineering（中文版）",
+          "url": "https://openai.com/zh-Hans-CN/index/harness-engineering/",
           "type": "文章",
-          "lang": "英",
-          "note": "Andrew Ng · 编码智能体工作流与技能图谱"
+          "lang": "中",
+          "note": "OpenAI 2026 · 编码智能体仓库环境与反馈闭环"
+        },
+        {
+          "title": "Claude Code 最佳实践",
+          "url": "https://code.claude.com/docs/zh-CN/best-practices",
+          "type": "文档",
+          "lang": "中",
+          "note": "Anthropic · 编码智能体上下文、验证与迭代工程实践"
         }
       ]
     },
@@ -110,6 +117,20 @@
           "note": "Princeton NLP · 仓库级补丁评测数据集与测试容器"
         },
         {
+          "title": "SWE-bench Pro",
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+          "type": "基准",
+          "lang": "英",
+          "note": "Scale AI · 长程多文件复杂代码库防污染评测基准"
+        },
+        {
+          "title": "Multi-SWE-bench",
+          "url": "https://github.com/multi-swe-bench/multi-swe-bench",
+          "type": "基准",
+          "lang": "英",
+          "note": "多语言真实 GitHub Issue 补丁评测基准"
+        },
+        {
           "title": "Evaluating Large Language Models Trained on Code (HumanEval)",
           "url": "https://arxiv.org/abs/2107.03374",
           "type": "论文",
@@ -117,25 +138,25 @@
           "note": "Chen 等 2021 · 函数级代码生成与 pass@k 指标"
         },
         {
-          "title": "RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems",
-          "url": "https://arxiv.org/abs/2306.03091",
-          "type": "论文",
-          "lang": "英",
-          "note": "Liu 等 ICLR 2024 · 跨文件仓库级代码上下文基准"
-        },
-        {
-          "title": "Why We No Longer Evaluate SWE-bench Verified",
-          "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+          "title": "OpenAI · 我们为何不再评估 SWE-bench Verified",
+          "url": "https://openai.com/zh-Hans-CN/index/why-we-no-longer-evaluate-swe-bench-verified/",
           "type": "文章",
-          "lang": "英",
-          "note": "OpenAI · Verified 子集覆盖与污染复核"
+          "lang": "中",
+          "note": "OpenAI 2026 · Verified 污染与缺陷复核"
         },
         {
-          "title": "METR · Impact of Early-2025 AI on Open-Source Developer Productivity",
+          "title": "Impact of Early-2025 AI on Open-Source Developer Productivity",
           "url": "https://arxiv.org/abs/2507.09089",
           "type": "论文",
           "lang": "英",
           "note": "METR 2025 · 开源开发者 AI 辅助随机对照研究"
+        },
+        {
+          "title": "METR · Changing Developer Productivity Experiment Design",
+          "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+          "type": "文章",
+          "lang": "英",
+          "note": "METR 2026 · 多智能体并发下研发效能对照实验复盘"
         }
       ]
     }

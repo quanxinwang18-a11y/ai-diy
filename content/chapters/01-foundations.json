@@ -26,7 +26,7 @@
         },
         {
           "title": "3Blue1Brown · Essence of Linear Algebra",
-          "url": "https://www.3blue1brown.com/topics/linear-algebra",
+          "url": "https://www.3blue1brown.com/?topic=linear-algebra",
           "type": "课程",
           "lang": "英",
           "note": "Grant Sanderson · 线性代数几何直观系列"
@@ -39,11 +39,11 @@
           "note": "Gilbert Strang · MIT 线性代数公开课"
         },
         {
-          "title": "Stanford CS229 · Linear Algebra Review",
-          "url": "https://cs229.stanford.edu/section/cs229-linalg.pdf",
-          "type": "文档",
+          "title": "The Matrix Calculus You Need For Deep Learning",
+          "url": "https://explained.ai/matrix-calculus/",
+          "type": "文章",
           "lang": "英",
-          "note": "Stanford · 矩阵微积分、投影与特征分解讲义"
+          "note": "Parr & Howard · 向量与矩阵求导及反向传播推导"
         },
         {
           "title": "Convex Optimization",
@@ -67,11 +67,11 @@
           "note": "Allen Downey · Python 概率与统计教材"
         },
         {
-          "title": "Deep Learning",
-          "url": "https://www.deeplearningbook.org/",
+          "title": "Information Theory, Inference, and Learning Algorithms",
+          "url": "https://www.inference.org.uk/mackay/itprnn/book.html",
           "type": "教材",
           "lang": "英",
-          "note": "Goodfellow 等 · 第 2–4 章数理与数值计算"
+          "note": "David MacKay · 信息论、贝叶斯推断与编码教材"
         }
       ]
     },
@@ -114,14 +114,14 @@
           "note": "Python 官方 · 语言基础、数据结构与模块"
         },
         {
-          "title": "NumPy 官方入门文档",
-          "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "title": "NumPy 官方用户指南",
+          "url": "https://numpy.org/doc/stable/user/index.html",
           "type": "文档",
           "lang": "英",
-          "note": "NumPy 官方 · 多维数组、广播与矩阵运算"
+          "note": "NumPy 官方 · 数组内存布局、广播与数值计算"
         },
         {
-          "title": "PyTorch · Learn the Basics",
+          "title": "PyTorch 官方入门教程",
           "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
           "type": "文档",
           "lang": "英",
@@ -132,7 +132,7 @@
           "url": "https://zh.d2l.ai/",
           "type": "教材",
           "lang": "中",
-          "note": "李沐等 · 预备数理、自动微分与梯度下降"
+          "note": "李沐等 · PyTorch 中文开源深度学习教材"
         },
         {
           "title": "CVXPY 官方文档",

@@ -22,18 +22,18 @@
       "title": "课程与可靠性教材",
       "resources": [
         {
-          "title": "Full Stack Deep Learning 2022",
-          "url": "https://fullstackdeeplearning.com/course/2022/",
+          "title": "CMU 17-445/645 · Machine Learning in Production",
+          "url": "https://mlip-cmu.github.io/",
           "type": "课程",
           "lang": "英",
-          "note": "FSDL 2022 · 实验管理、部署与模型监控课程"
+          "note": "CMU · ML/LLM 与智能体生产系统开放课程与教材"
         },
         {
-          "title": "FSDL LLM Bootcamp",
-          "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/",
-          "type": "课程",
+          "title": "Chip Huyen · AI Engineering Resources",
+          "url": "https://github.com/chiphuyen/aie-book",
+          "type": "代码",
           "lang": "英",
-          "note": "FSDL 2023 · LLMOps 与大模型生产工程课程"
+          "note": "Chip Huyen 2025 · 基础模型应用生产工程资料库"
         },
         {
           "title": "MLOps Zoomcamp",
@@ -43,18 +43,11 @@
           "note": "DataTalksClub · 实验追踪、编排、部署与监控"
         },
         {
-          "title": "Google Site Reliability Engineering",
+          "title": "Site Reliability Engineering",
           "url": "https://sre.google/sre-book/table-of-contents/",
           "type": "教材",
           "lang": "英",
           "note": "Google · SLO、监控、过载处理与级联故障"
-        },
-        {
-          "title": "The Site Reliability Workbook",
-          "url": "https://sre.google/workbook/table-of-contents/",
-          "type": "教材",
-          "lang": "英",
-          "note": "Google · SLO 落地、数据流水线与灰度发布"
         }
       ]
     },
@@ -67,14 +60,14 @@
           "url": "https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/",
           "type": "论文",
           "lang": "英",
-          "note": "Google NeurIPS 2015 · ML 系统技术债"
+          "note": "Sculley 等 2015 · ML 系统技术债"
         },
         {
           "title": "The ML Test Score: A Rubric for ML Production Readiness",
           "url": "https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/",
           "type": "论文",
           "lang": "英",
-          "note": "Google 2017 · 生产就绪测试与债务清单"
+          "note": "Breck 等 2017 · 生产就绪测试与债务清单"
         },
         {
           "title": "Google 机器学习规则",
@@ -82,20 +75,6 @@
           "type": "文档",
           "lang": "中",
           "note": "Google · 机器学习工程与训练服务偏差实践指南"
-        },
-        {
-          "title": "OpenAI · Harness Engineering",
-          "url": "https://openai.com/index/harness-engineering/",
-          "type": "文章",
-          "lang": "英",
-          "note": "OpenAI · AI 工程环境、约束与反馈闭环实践"
-        },
-        {
-          "title": "Andrew Ng · Building and Deploying Applications",
-          "url": "https://www.linkedin.com/pulse/ai-engineering-skills-map-building-deploying-applications-andrew-ng-gyn5e",
-          "type": "文章",
-          "lang": "英",
-          "note": "Andrew Ng · AI 应用构建与生产部署能力框架"
         }
       ]
     },
@@ -118,11 +97,25 @@
           "note": "LiteLLM · 多模型统一网关、路由与预算控制"
         },
         {
+          "title": "Agent Router",
+          "url": "https://theagentrouter.ai/",
+          "type": "文档",
+          "lang": "英",
+          "note": "AAIF · 基于 Envoy 的多模型统一推理网关"
+        },
+        {
           "title": "Kubernetes 概念概览",
           "url": "https://kubernetes.io/zh-cn/docs/concepts/overview/",
           "type": "文档",
           "lang": "中",
           "note": "CNCF · 容器编排、滚动更新与弹性伸缩中文文档"
+        },
+        {
+          "title": "Kubernetes Gateway API Inference Extension",
+          "url": "https://gateway-api-inference-extension.sigs.k8s.io/",
+          "type": "文档",
+          "lang": "英",
+          "note": "K8s SIG · KV 缓存与 LoRA 感知推理路由规范"
         },
         {
           "title": "KServe Documentation",
@@ -133,10 +126,10 @@
         },
         {
           "title": "MLflow Documentation",
-          "url": "https://mlflow.org/docs/latest/ml/",
+          "url": "https://mlflow.org/docs/latest/",
           "type": "文档",
           "lang": "英",
-          "note": "MLflow · 实验追踪、制品管理与模型注册中心"
+          "note": "MLflow · 实验追踪、模型注册与 GenAI 观测文档"
         },
         {
           "title": "Langfuse Documentation",
@@ -144,6 +137,13 @@
           "type": "文档",
           "lang": "英",
           "note": "Langfuse · LLM 链路追踪、提示版本与可观测平台"
+        },
+        {
+          "title": "OpenTelemetry · GenAI Semantic Conventions",
+          "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+          "type": "文档",
+          "lang": "英",
+          "note": "OpenTelemetry · LLM 与智能体可观测性语义标准"
         }
       ]
     }

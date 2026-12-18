@@ -21,32 +21,39 @@
       "title": "检索引擎与向量索引",
       "resources": [
         {
-          "title": "Practical BM25: The BM25 Algorithm and Its Variables",
-          "url": "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables",
-          "type": "文章",
+          "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+          "url": "https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf",
+          "type": "论文",
           "lang": "英",
-          "note": "Elastic · BM25 词频饱和与长度归一化原理"
+          "note": "Robertson 等 2009 · BM25 概率检索专著"
         },
         {
           "title": "Elasticsearch · Ranking and Reranking",
           "url": "https://www.elastic.co/docs/solutions/search/ranking",
           "type": "文档",
           "lang": "英",
-          "note": "多路召回、RRF 倒数排名融合与重排文档"
+          "note": "Elastic · 多路召回、RRF 倒数排名融合与重排文档"
         },
         {
           "title": "Sentence Transformers 官方文档",
           "url": "https://www.sbert.net/",
           "type": "文档",
           "lang": "英",
-          "note": "双编码器稠密检索、负样本训练与交叉重排"
+          "note": "SBERT · 双编码器稠密检索、负样本训练与重排"
         },
         {
           "title": "Efficient and Robust ANN Search Using HNSW Graphs",
           "url": "https://arxiv.org/abs/1603.09320",
           "type": "论文",
           "lang": "英",
-          "note": "Malkov & Yashunin · 分层导航小世界图索引"
+          "note": "Malkov 等 2016 · 分层导航小世界图索引"
+        },
+        {
+          "title": "ColBERT: Contextualized Late Interaction over BERT",
+          "url": "https://arxiv.org/abs/2004.12832",
+          "type": "论文",
+          "lang": "英",
+          "note": "Khattab 等 2020 · 多向量延迟交互神经检索"
         },
         {
           "title": "Faiss",
@@ -81,6 +88,13 @@
           "type": "论文",
           "lang": "英",
           "note": "TACL 2024 · 长上下文证据位置敏感性研究"
+        },
+        {
+          "title": "ColPali: Efficient Document Retrieval with Vision Language Models",
+          "url": "https://arxiv.org/abs/2407.01449",
+          "type": "论文",
+          "lang": "英",
+          "note": "Faysse 等 2024 · 免 OCR 视觉多向量文档检索"
         },
         {
           "title": "All-in-RAG",
@@ -140,9 +154,9 @@
         {
           "title": "Microsoft GraphRAG",
           "url": "https://microsoft.github.io/graphrag/",
-          "type": "代码",
+          "type": "文档",
           "lang": "英",
-          "note": "微软开源 · 社区摘要与全局/局部图检索框架"
+          "note": "微软开源 · 社区摘要与全局/局部图检索文档"
         }
       ]
     },
@@ -152,17 +166,38 @@
       "resources": [
         {
           "title": "BEIR: Heterogeneous Benchmark for Information Retrieval",
-          "url": "https://arxiv.org/abs/2104.08663",
+          "url": "https://github.com/beir-cellar/beir",
           "type": "基准",
           "lang": "英",
-          "note": "NeurIPS 2021 · 跨 18 数据集零样本检索基准"
+          "note": "BEIR · 跨 18 数据集零样本异构信息检索基准"
         },
         {
-          "title": "Yale Spider",
-          "url": "https://yale-lily.github.io/spider",
+          "title": "MTEB Leaderboard",
+          "url": "https://huggingface.co/spaces/mteb/leaderboard",
           "type": "基准",
           "lang": "英",
-          "note": "耶鲁大学 · 跨领域复杂 Text-to-SQL 基准"
+          "note": "Hugging Face · 多语种文本嵌入与检索评测榜单"
+        },
+        {
+          "title": "BRIGHT: Reasoning-Intensive Retrieval",
+          "url": "https://brightbenchmark.github.io/",
+          "type": "基准",
+          "lang": "英",
+          "note": "ICLR 2025 · 推理密集型复杂信息检索评测基准"
+        },
+        {
+          "title": "Spider 2.0",
+          "url": "https://spider2-sql.github.io/",
+          "type": "基准",
+          "lang": "英",
+          "note": "ICLR 2025 · 企业级 Text-to-SQL 基准"
+        },
+        {
+          "title": "BIRD-SQL",
+          "url": "https://bird-bench.github.io/",
+          "type": "基准",
+          "lang": "英",
+          "note": "港大等 · 面向大规模脏数据的 Text-to-SQL 基准"
         }
       ]
     }

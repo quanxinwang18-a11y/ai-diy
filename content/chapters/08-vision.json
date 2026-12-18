@@ -25,14 +25,7 @@
           "url": "https://cs231n.stanford.edu/",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford · 视觉识别、检测分割、视频与三维视觉"
-        },
-        {
-          "title": "Stanford CS231n 课程讲义",
-          "url": "https://cs231n.github.io/",
-          "type": "教材",
-          "lang": "英",
-          "note": "Stanford · 卷积网络与视觉深度学习开源讲义"
+          "note": "Stanford · 视觉识别、检测分割与三维视觉主页及讲义"
         },
         {
           "title": "Stanford CS231A · Computer Vision, From 3D Reconstruction to Recognition",
@@ -76,18 +69,18 @@
           "note": "He 等 2021 · 掩码自编码器视觉自监督预训练"
         },
         {
-          "title": "DINOv2: Learning Robust Visual Features without Supervision",
-          "url": "https://arxiv.org/abs/2304.07193",
+          "title": "DINOv3",
+          "url": "https://arxiv.org/abs/2508.10104",
           "type": "论文",
           "lang": "英",
-          "note": "Oquab 等 2023 · 无监督通用视觉特征基础模型"
+          "note": "Meta AI 2025 · 7B 规模自监督视觉表征基础模型"
         },
         {
-          "title": "Segment Anything (SAM)",
-          "url": "https://arxiv.org/abs/2304.02643",
+          "title": "SAM 3: Segment Anything with Concepts",
+          "url": "https://arxiv.org/abs/2511.16719",
           "type": "论文",
           "lang": "英",
-          "note": "Kirillov 等 2023 · 可提示通用图像分割模型"
+          "note": "Meta 2025 · 图像与视频开放概念提示分割及追踪"
         },
         {
           "title": "NeRF: Representing Scenes as Neural Radiance Fields",
@@ -102,6 +95,20 @@
           "type": "论文",
           "lang": "英",
           "note": "Kerbl 等 2023 · 实时三维高斯溅射重建渲染"
+        },
+        {
+          "title": "VGGT: Visual Geometry Grounded Transformer",
+          "url": "https://arxiv.org/abs/2503.11651",
+          "type": "论文",
+          "lang": "英",
+          "note": "CVPR 2025 Best Paper · 前馈三维几何重建"
+        },
+        {
+          "title": "V-JEPA 2: Self-Supervised Video Models",
+          "url": "https://arxiv.org/abs/2506.09985",
+          "type": "论文",
+          "lang": "英",
+          "note": "Meta 2025 · 自监督视频表征与世界模型预测"
         }
       ]
     },
@@ -124,11 +131,18 @@
           "note": "Hugging Face · 视觉骨干网络与预训练权重库"
         },
         {
-          "title": "Qwen3-VL",
-          "url": "https://github.com/QwenLM/Qwen3-VL",
+          "title": "COLMAP 官方文档",
+          "url": "https://colmap.github.io/",
+          "type": "文档",
+          "lang": "英",
+          "note": "COLMAP · 开源 SfM 与多视图立体三维重建"
+        },
+        {
+          "title": "gsplat",
+          "url": "https://github.com/nerfstudio-project/gsplat",
           "type": "代码",
           "lang": "英",
-          "note": "Qwen · 视觉理解、OCR 与复杂文档解析模型"
+          "note": "Nerfstudio · CUDA 加速 3D 高斯溅射库"
         },
         {
           "title": "PaddleOCR 官方文档",

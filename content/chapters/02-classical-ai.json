@@ -48,17 +48,10 @@
         },
         {
           "title": "Stanford CS221 · Artificial Intelligence",
-          "url": "https://web.stanford.edu/class/cs221/",
+          "url": "https://stanford-cs221.github.io/",
           "type": "课程",
           "lang": "英",
           "note": "Stanford · 搜索、MDP、博弈、逻辑与图模型"
-        },
-        {
-          "title": "Elements of AI",
-          "url": "https://www.elementsofai.com/",
-          "type": "课程",
-          "lang": "英",
-          "note": "赫尔辛基大学 · 人工智能基础概念与问题求解"
         }
       ]
     },
@@ -75,10 +68,10 @@
         },
         {
           "title": "CMU 10-708 · Probabilistic Graphical Models",
-          "url": "https://www.cs.cmu.edu/~epxing/Class/10708-20/",
+          "url": "https://sailinglab.github.io/pgm-spring-2019/",
           "type": "课程",
           "lang": "英",
-          "note": "CMU 2020 · 概率图模型表示、推断与学习"
+          "note": "CMU Eric Xing · 概率图模型完整公开讲义与笔记"
         },
         {
           "title": "Mastering Chess and Shogi by Self-Play (AlphaZero)",
@@ -113,6 +106,13 @@
           "type": "代码",
           "lang": "英",
           "note": "Microsoft · 开源 SMT 与自动定理证明器"
+        },
+        {
+          "title": "Online Z3 Guide",
+          "url": "https://microsoft.github.io/z3guide/",
+          "type": "文档",
+          "lang": "英",
+          "note": "Microsoft · Z3 SMT 求解器在线交互教程与手册"
         },
         {
           "title": "Red Blob Games · Introduction to A*",

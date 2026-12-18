@@ -22,31 +22,24 @@
       "resources": [
         {
           "title": "Stanford CS149 · Parallel Computing",
-          "url": "https://gfxcourses.stanford.edu/cs149/fall24/",
+          "url": "https://gfxcourses.stanford.edu/cs149/",
           "type": "课程",
           "lang": "英",
-          "note": "Stanford 2024 · 多核与 GPU 并行架构"
+          "note": "Stanford 2025 · 多核、GPU 与加速器架构"
         },
         {
-          "title": "CMU 10-714 · Deep Learning Systems",
+          "title": "CMU 10-414/714 · Deep Learning Systems",
           "url": "https://dlsyscourse.org/",
           "type": "课程",
           "lang": "英",
           "note": "CMU · 深度学习硬件加速与系统课程"
         },
         {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 含 GPU 体系结构与算子讲义"
-        },
-        {
           "title": "How to Scale Your Model",
           "url": "https://jax-ml.github.io/scaling-book/",
           "type": "教材",
           "lang": "英",
-          "note": "DeepMind · Roofline、TPU 与 GPU"
+          "note": "DeepMind · Roofline、并行训练与推理缩放"
         }
       ]
     },
@@ -76,6 +69,13 @@
           "note": "NVIDIA · 核函数剖析、访存分析与 Roofline"
         },
         {
+          "title": "NVIDIA Blackwell Architecture",
+          "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/",
+          "type": "文档",
+          "lang": "英",
+          "note": "NVIDIA · Blackwell 架构与 NVFP4"
+        },
+        {
           "title": "Making Deep Learning Go Brrrr From First Principles",
           "url": "https://horace.io/brrr_intro.html",
           "type": "文章",
@@ -96,11 +96,11 @@
           "note": "Dao 等 2022 · IO 感知分块精确注意力"
         },
         {
-          "title": "FlashAttention-2: Faster Attention with Better Parallelism",
-          "url": "https://arxiv.org/abs/2307.08691",
+          "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design",
+          "url": "https://arxiv.org/abs/2603.05451",
           "type": "论文",
           "lang": "英",
-          "note": "Tri Dao ICLR 2024 · 线程块并行与工作划分优化"
+          "note": "Dao 等 2026 · Blackwell 非对称缩放内核设计"
         },
         {
           "title": "Triton Language",
@@ -122,6 +122,13 @@
           "type": "代码",
           "lang": "英",
           "note": "NVIDIA · GEMM 与 Tensor Core 模板库"
+        },
+        {
+          "title": "DeepGEMM",
+          "url": "https://github.com/deepseek-ai/DeepGEMM",
+          "type": "代码",
+          "lang": "英",
+          "note": "DeepSeek · FP8 细粒度缩放 GEMM 核库"
         },
         {
           "title": "MLPerf Inference: Datacenter",

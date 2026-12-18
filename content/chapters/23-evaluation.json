@@ -28,25 +28,39 @@
           "note": "Stanford CRFM · 多场景多指标语言模型透明评测"
         },
         {
-          "title": "τ-bench: Tool-Agent-User Interaction Benchmark",
-          "url": "https://arxiv.org/abs/2406.12045",
+          "title": "LiveBench 2.0",
+          "url": "https://livebench.ai/",
           "type": "基准",
           "lang": "英",
-          "note": "Yao 等 2024 · 工具终态验证与 pass^k"
+          "note": "动态更新、防数据污染的长程智能体与推理基准"
         },
         {
-          "title": "EleutherAI / lm-evaluation-harness",
+          "title": "METR · Task-Completion Time Horizons",
+          "url": "https://metr.org/time-horizons/",
+          "type": "基准",
+          "lang": "英",
+          "note": "METR · 以人类耗时标定前沿智能体自主任务时长"
+        },
+        {
+          "title": "lm-evaluation-harness",
           "url": "https://github.com/EleutherAI/lm-evaluation-harness",
           "type": "代码",
           "lang": "英",
           "note": "EleutherAI · 开源通用语言模型评测框架"
         },
         {
-          "title": "UK AISI / Inspect AI",
+          "title": "Inspect AI",
           "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
           "type": "代码",
           "lang": "英",
           "note": "UK AISI · 开源大模型与智能体标准化评测框架"
+        },
+        {
+          "title": "OpenCompass 中文文档",
+          "url": "https://opencompass.readthedocs.io/zh-cn/latest/",
+          "type": "文档",
+          "lang": "中",
+          "note": "上海 AI Lab · 开源大模型与多模态一站式评测平台"
         },
         {
           "title": "Anthropic · Demystifying Evals for AI Agents",
@@ -76,18 +90,32 @@
       "title": "裁判偏差与实验方法论文",
       "resources": [
         {
+          "title": "Adding Error Bars to Evals",
+          "url": "https://arxiv.org/abs/2411.00640",
+          "type": "论文",
+          "lang": "英",
+          "note": "Anthropic 2024 · 大模型评测置信区间与显著性统计"
+        },
+        {
+          "title": "Humanity's Last Exam",
+          "url": "https://arxiv.org/abs/2501.14249",
+          "type": "论文",
+          "lang": "英",
+          "note": "CAIS & Scale AI 2025 · 前沿跨学科高难评测"
+        },
+        {
           "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
           "url": "https://arxiv.org/abs/2306.05685",
           "type": "论文",
           "lang": "英",
-          "note": "NeurIPS 2023 · LLM 裁判位置与长度偏差"
+          "note": "Zheng 等 2023 · LLM 裁判位置与长度偏差"
         },
         {
           "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
           "url": "https://arxiv.org/abs/2403.04132",
           "type": "论文",
           "lang": "英",
-          "note": "ICML 2024 · 匿名成对人类偏好排序评测"
+          "note": "Chiang 等 ICML 2024 · 匿名成对人类偏好评测"
         },
         {
           "title": "The Hitchhiker's Guide to Testing Statistical Significance in NLP",
@@ -129,27 +157,6 @@
           "type": "教材",
           "lang": "英",
           "note": "Matheus Facure · Python 因果推断开源书"
-        },
-        {
-          "title": "An Introduction to Statistical Learning (ISLP)",
-          "url": "https://www.statlearning.com/",
-          "type": "教材",
-          "lang": "英",
-          "note": "James 等 · 重采样 Bootstrap 与多重检验教材"
-        },
-        {
-          "title": "Stanford CS336 · Language Modeling from Scratch",
-          "url": "https://cs336.stanford.edu/spring2025/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 2025 · 含大语言模型评测方法专题讲义"
-        },
-        {
-          "title": "Stanford CS224N · Natural Language Processing with Deep Learning",
-          "url": "https://web.stanford.edu/class/cs224n/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford · 含语言模型评测与基准分析课程材料"
         },
         {
           "title": "Evan Miller · Sample Size Calculator",

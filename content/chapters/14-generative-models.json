@@ -32,28 +32,14 @@
           "url": "https://mit-6s978.github.io/",
           "type": "课程",
           "lang": "英",
-          "note": "MIT 2024 · 生成模型算法与图像生成实现"
+          "note": "MIT 2024 · 何恺明深层生成模型课与公开讲义"
         },
         {
-          "title": "MIT 6.S184 · Generative AI with Stochastic Differential Equations",
-          "url": "https://diffusion.csail.mit.edu/",
-          "type": "课程",
+          "title": "An Introduction to Flow Matching and Diffusion Models (MIT 6.S184)",
+          "url": "https://arxiv.org/abs/2506.02070",
+          "type": "教材",
           "lang": "英",
-          "note": "MIT · 连续时间视角下的流匹配与扩散模型"
-        },
-        {
-          "title": "Stanford CS231n · Deep Learning for Computer Vision",
-          "url": "https://cs231n.stanford.edu/",
-          "type": "课程",
-          "lang": "英",
-          "note": "Stanford 视觉课 · 含生成模型、扩散与作业"
-        },
-        {
-          "title": "Hugging Face Diffusion Models Course",
-          "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
-          "type": "课程",
-          "lang": "英",
-          "note": "开源实践课 · 扩散原理、条件引导与潜扩散"
+          "note": "MIT 6.S184 官方教材 · 连续时间流匹配与扩散模型"
         }
       ]
     },
@@ -124,18 +110,25 @@
           "note": "Peebles & Xie 2023 · DiT 扩散架构"
         },
         {
+          "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+          "url": "https://arxiv.org/abs/2403.03206",
+          "type": "论文",
+          "lang": "英",
+          "note": "SD3 2024 · MMDiT 与整流流高分辨率图像生成"
+        },
+        {
+          "title": "Autoregressive Image Generation without Vector Quantization (MAR)",
+          "url": "https://arxiv.org/abs/2406.11838",
+          "type": "论文",
+          "lang": "英",
+          "note": "何恺明等 NeurIPS 2024 · 连续空间扩散自回归"
+        },
+        {
           "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
           "url": "https://arxiv.org/abs/2503.20314",
           "type": "论文",
           "lang": "英",
           "note": "阿里通义 2025 · 开源视频扩散架构与时空压缩"
-        },
-        {
-          "title": "Video Generation Models as World Simulators",
-          "url": "https://openai.com/index/video-generation-models-as-world-simulators/",
-          "type": "报告",
-          "lang": "英",
-          "note": "OpenAI 2024 · Sora 时空块表示研究报告"
         }
       ]
     },
@@ -156,6 +149,13 @@
           "type": "基准",
           "lang": "英",
           "note": "视频生成分维度基准 · 画质、运动与一致性"
+        },
+        {
+          "title": "VBench-2.0",
+          "url": "https://vchitect.github.io/VBench-2.0-project/",
+          "type": "基准",
+          "lang": "英",
+          "note": "2025 · 物理规律、常识与保真度视频生成基准"
         }
       ]
     }

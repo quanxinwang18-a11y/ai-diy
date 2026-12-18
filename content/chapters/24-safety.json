@@ -24,7 +24,7 @@
         {
           "title": "Google Secure AI Framework (SAIF)",
           "url": "https://saif.google/",
-          "type": "文档",
+          "type": "报告",
           "lang": "英",
           "note": "Google · AI 系统组件安全边界与防护控制框架"
         },
@@ -36,6 +36,13 @@
           "note": "OWASP · 大模型提示注入、越权与数据泄露风险目录"
         },
         {
+          "title": "OWASP Agentic Skills Top 10",
+          "url": "https://github.com/OWASP/www-project-agentic-skills-top-10",
+          "type": "文档",
+          "lang": "英",
+          "note": "OWASP · 智能体技能、MCP 与工具调用安全风险规范"
+        },
+        {
           "title": "MITRE ATLAS",
           "url": "https://atlas.mitre.org/",
           "type": "文档",
@@ -43,7 +50,7 @@
           "note": "MITRE · AI 系统对抗威胁战术、技术与案例库"
         },
         {
-          "title": "Microsoft PyRIT",
+          "title": "PyRIT",
           "url": "https://github.com/Azure/PyRIT",
           "type": "代码",
           "lang": "英",
@@ -67,13 +74,13 @@
           "url": "https://arxiv.org/abs/1810.03993",
           "type": "论文",
           "lang": "英",
-          "note": "FAccT 2019 · 模型适用范围与评测披露"
+          "note": "Mitchell 等 2019 · 模型适用范围与评测披露"
         },
         {
-          "title": "Hugging Face Hub · Model Cards",
-          "url": "https://huggingface.co/docs/hub/model-cards",
+          "title": "Hugging Face Hub · 模型卡片",
+          "url": "https://huggingface.co/docs/hub/zh/model-cards",
           "type": "文档",
-          "lang": "英",
+          "lang": "中",
           "note": "Hugging Face · 模型卡规范、数据来源与评测元数据"
         },
         {
@@ -82,13 +89,6 @@
           "type": "文档",
           "lang": "英",
           "note": "Fairlearn · 群体公平性指标评估与偏差缓解工具"
-        },
-        {
-          "title": "Google 机器学习速成课 · 公平性",
-          "url": "https://developers.google.com/machine-learning/crash-course/fairness?hl=zh-cn",
-          "type": "课程",
-          "lang": "中",
-          "note": "Google · 机器学习偏差识别与分组评估中文模块"
         }
       ]
     },
@@ -111,18 +111,39 @@
           "note": "Anthropic · 前沿模型能力阈值与安全等级政策"
         },
         {
+          "title": "Google DeepMind · Frontier Safety Framework",
+          "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
+          "type": "报告",
+          "lang": "英",
+          "note": "DeepMind 2026 · 能力阈值与权重安全防线"
+        },
+        {
           "title": "NIST AI Risk Management Framework (AI RMF)",
           "url": "https://www.nist.gov/itl/ai-risk-management-framework",
           "type": "报告",
           "lang": "英",
-          "note": "NIST · 涵盖治理、映射、度量与管理的可信 AI 框架"
+          "note": "NIST · AI RMF 与 AI 600-1 生成式风险框架"
         },
         {
-          "title": "国家人工智能产业综合标准化体系建设指南（2024 版）",
-          "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2024/art_87c0ceb25bea473ea732ea4a6fb5e470.html",
+          "title": "International AI Safety Report",
+          "url": "https://internationalaisafetyreport.org/",
+          "type": "报告",
+          "lang": "英",
+          "note": "Bengio 等 · 跨国前沿 AI 风险与安全缓解综合年报"
+        },
+        {
+          "title": "EU AI Act Official Portal",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+          "type": "报告",
+          "lang": "英",
+          "note": "欧盟委员会 · 风险分级监管与 GPAI 合规法案官方入口"
+        },
+        {
+          "title": "人工智能安全治理框架（2.0 版）",
+          "url": "https://www.cac.gov.cn/2025-09/15/c_1759653448369123.htm",
           "type": "报告",
           "lang": "中",
-          "note": "工信部等四部门 2024 · 中国 AI 标准与安全治理"
+          "note": "TC260 / 网信办 2025 · 风险分级与防失控治理框架"
         }
       ]
     }

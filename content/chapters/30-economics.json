@@ -25,35 +25,42 @@
           "url": "https://epoch.ai/",
           "type": "报告",
           "lang": "英",
-          "note": "训练算力趋势、硬件供给与 AI 经济数据研究"
+          "note": "Epoch AI · 训练算力趋势、硬件供给与 AI 经济数据"
         },
         {
           "title": "Stanford HAI · AI Index",
           "url": "https://hai.stanford.edu/ai-index",
           "type": "报告",
           "lang": "英",
-          "note": "Stanford HAI · 全球 AI 产业与性能年报"
+          "note": "Stanford HAI · 全球 AI 产业与技术年报"
+        },
+        {
+          "title": "State of AI Report",
+          "url": "https://www.stateof.ai/",
+          "type": "报告",
+          "lang": "英",
+          "note": "Air Street · 全球 AI 研究、产业与政策年报"
         },
         {
           "title": "IEA · Energy and AI",
           "url": "https://www.iea.org/reports/energy-and-ai",
           "type": "报告",
           "lang": "英",
-          "note": "国际能源署 · 全球数据中心电力需求与能源供给"
+          "note": "国际能源署 2025 · 全球数据中心电力需求与能源供给"
         },
         {
           "title": "OECD · Competition in AI Infrastructure",
           "url": "https://www.oecd.org/en/publications/competition-in-artificial-intelligence-infrastructure_623d1874-en.html",
           "type": "报告",
           "lang": "英",
-          "note": "OECD · 芯片、云算力与基础模型上下游竞争分析"
+          "note": "OECD 2025 · 芯片、云算力与基础模型竞争分析"
         },
         {
           "title": "国家人工智能产业综合标准化体系建设指南（2024 版）",
           "url": "https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2024/art_87c0ceb25bea473ea732ea4a6fb5e470.html",
           "type": "报告",
           "lang": "中",
-          "note": "工信部等四部门 · AI 基础层与行业应用产业架构"
+          "note": "工信部等四部门 2024 · AI 基础层与行业应用架构"
         }
       ]
     },
@@ -66,14 +73,7 @@
           "url": "https://www.finops.org/wg/finops-for-ai-overview/",
           "type": "文档",
           "lang": "英",
-          "note": "FinOps · AI 算力用量与云成本治理"
-        },
-        {
-          "title": "FinOps · Cloud Unit Economics",
-          "url": "https://www.finops.org/framework/capabilities/unit-economics/",
-          "type": "文档",
-          "lang": "英",
-          "note": "FinOps Foundation · 固定成本摊薄与单任务核算"
+          "note": "FinOps · AI 算力用量、云成本与单位经济性"
         },
         {
           "title": "MLPerf Inference: Datacenter",
@@ -107,7 +107,7 @@
           "url": "https://www.cs.cornell.edu/home/kleinber/networks-book/",
           "type": "教材",
           "lang": "英",
-          "note": "Cornell · 网络效应、平台与市场结构"
+          "note": "Cornell · 网络效应、平台与市场结构教材"
         },
         {
           "title": "Anthropic Economic Index",
@@ -121,14 +121,21 @@
           "url": "https://arxiv.org/abs/2303.10130",
           "type": "论文",
           "lang": "英",
-          "note": "Science 2024 · 大模型职业暴露度实证"
+          "note": "OpenAI 等 Science 2024 · 职业暴露度"
         },
         {
           "title": "Generative AI at Work",
           "url": "https://arxiv.org/abs/2304.11771",
           "type": "论文",
           "lang": "英",
-          "note": "2023 · 企业现场生产率与任务实证"
+          "note": "Brynjolfsson 等 2023 · 企业现场生产率"
+        },
+        {
+          "title": "How People Use ChatGPT (Global Evidence)",
+          "url": "https://arxiv.org/abs/2609.38279",
+          "type": "论文",
+          "lang": "英",
+          "note": "2026 · 跨国对话级生成式 AI 真实使用场景实证"
         }
       ]
     }

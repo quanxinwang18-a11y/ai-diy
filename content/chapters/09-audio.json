@@ -80,6 +80,20 @@
           "type": "论文",
           "lang": "英",
           "note": "Kyutai 2024 · 全双工端到端实时语音模型"
+        },
+        {
+          "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+          "url": "https://arxiv.org/abs/2410.06885",
+          "type": "论文",
+          "lang": "英",
+          "note": "Chen 等 2024 · 非自回归 DiT 流匹配语音合成"
+        },
+        {
+          "title": "CosyVoice 3: Towards In-the-wild Speech Generation",
+          "url": "https://arxiv.org/abs/2505.17589",
+          "type": "论文",
+          "lang": "英",
+          "note": "阿里通义 2025 · 百万小时多语种语音合成与 RL 后训练"
         }
       ]
     },
@@ -92,7 +106,14 @@
           "url": "https://docs.pytorch.org/audio/stable/",
           "type": "文档",
           "lang": "英",
-          "note": "PyTorch 音频特征变换、加载与模型手册"
+          "note": "PyTorch · 音频特征变换与训练组件（非媒体 I/O）"
+        },
+        {
+          "title": "librosa 官方文档",
+          "url": "https://librosa.org/doc/latest/index.html",
+          "type": "文档",
+          "lang": "英",
+          "note": "librosa · Python 标准音频信号与梅尔频谱特征库"
         },
         {
           "title": "OpenAI Whisper",
@@ -116,11 +137,11 @@
           "note": "开源说话人分离与语音活动检测工具库"
         },
         {
-          "title": "WebRTC Overview",
-          "url": "https://webrtc.org/getting-started/overview",
+          "title": "WebRTC 使用入门",
+          "url": "https://webrtc.org/getting-started/overview?hl=zh-cn",
           "type": "文档",
-          "lang": "英",
-          "note": "实时音视频采集、媒体流与低延迟传输文档"
+          "lang": "中",
+          "note": "WebRTC 官方中文 · 实时音视频采集与低延迟传输"
         },
         {
           "title": "LibriSpeech ASR Corpus",
@@ -128,6 +149,13 @@
           "type": "基准",
           "lang": "英",
           "note": "OpenSLR · 1000 小时英语语音识别经典语料"
+        },
+        {
+          "title": "Hugging Face Open ASR Leaderboard",
+          "url": "https://huggingface.co/spaces/hf-audio/open_asr_leaderboard",
+          "type": "基准",
+          "lang": "英",
+          "note": "Hugging Face · 跨多数据集可复现 ASR 评测榜单"
         }
       ]
     }

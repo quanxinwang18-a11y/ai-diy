@@ -36,7 +36,7 @@
         },
         {
           "title": "David Silver · Reinforcement Learning Course",
-          "url": "https://www.davidsilver.uk/teaching/",
+          "url": "https://davidstarsilver.wordpress.com/teaching/",
           "type": "课程",
           "lang": "英",
           "note": "UCL · David Silver 强化学习 10 讲"
@@ -57,7 +57,7 @@
         },
         {
           "title": "蘑菇书 EasyRL",
-          "url": "https://github.com/datawhalechina/easy-rl",
+          "url": "https://datawhalechina.github.io/easy-rl/",
           "type": "教材",
           "lang": "中",
           "note": "Datawhale · 蘑菇书中文开源强化学习教程"
@@ -68,6 +68,13 @@
           "type": "教材",
           "lang": "中",
           "note": "上海交大张伟楠等 · 中文开源强化学习教材"
+        },
+        {
+          "title": "Bandit Algorithms",
+          "url": "https://tor-lattimore.com/downloads/book/book.pdf",
+          "type": "教材",
+          "lang": "英",
+          "note": "Lattimore 等 · 多臂老虎机与探索理论教材"
         }
       ]
     },
@@ -109,6 +116,13 @@
           "type": "论文",
           "lang": "英",
           "note": "Levine 等 2020 · 离线强化学习综述论文"
+        },
+        {
+          "title": "Mastering Diverse Domains through World Models (DreamerV3)",
+          "url": "https://arxiv.org/abs/2301.04104",
+          "type": "论文",
+          "lang": "英",
+          "note": "Hafner 等 2025 · 通用世界模型与 MBRL"
         }
       ]
     },
@@ -117,11 +131,11 @@
       "title": "文档与开源实现",
       "resources": [
         {
-          "title": "OpenAI Spinning Up in Deep RL",
-          "url": "https://spinningup.openai.com/",
+          "title": "TorchRL 官方文档",
+          "url": "https://docs.pytorch.org/rl/stable/index.html",
           "type": "文档",
           "lang": "英",
-          "note": "OpenAI · 深度强化学习核心概念与算法指南"
+          "note": "PyTorch 官方 · TensorDict 现代强化学习库"
         },
         {
           "title": "Gymnasium 官方文档",
@@ -135,7 +149,7 @@
           "url": "https://github.com/vwxyzjn/cleanrl",
           "type": "代码",
           "lang": "英",
-          "note": "单文件可读性导向深度强化学习算法库"
+          "note": "CleanRL · 单文件可读性导向深度强化学习库"
         },
         {
           "title": "Stable-Baselines3",
