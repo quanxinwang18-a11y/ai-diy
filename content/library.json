@@ -277,6 +277,33 @@
           "note": "人大开源大语言模型文献综述库"
         }
       ]
+    },
+    {
+      "id": "vendor-courses",
+      "title": "大厂官方课程与实践指南",
+      "resources": [
+        {
+          "title": "OpenAI Academy",
+          "url": "https://academy.openai.com/",
+          "type": "课程",
+          "lang": "英",
+          "note": "OpenAI 官方课程、工作流与开发指南"
+        },
+        {
+          "title": "Anthropic · Claude Academy",
+          "url": "https://academy.claude.com/",
+          "type": "课程",
+          "lang": "英",
+          "note": "官方免费课 · API、MCP 与 Claude Code"
+        },
+        {
+          "title": "Google · Machine Learning 课程库",
+          "url": "https://developers.google.com/machine-learning?hl=zh-cn",
+          "type": "课程",
+          "lang": "中",
+          "note": "Google 官方中文 ML 课程与工程指南总览"
+        }
+      ]
     }
   ],
   "credits": [

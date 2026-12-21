@@ -274,12 +274,21 @@ def homepage():
         "papers": f"自动汇总去重后的 {len(list_papers)} 篇里程碑学术论文与模型技术报告。",
         "projects": f"自动汇总去重后的 {len(list_projects)} 个代表开源实现与核心代码仓库。",
         "datasets": f"自动汇总去重后的 {len(list_datasets)} 项评测基准、公开数据集与评估框架。",
-        "labs": "前沿实验室研究与工程博客、论文追踪平台及全站行业报告汇总。",
+        "labs": "前沿实验室研究与工程博客、大厂官方课程指南、论文追踪平台及全站行业报告汇总。",
         "glossary": f"收录 {len(glossary)} 个中英文核心术语，按首次集中出现的领域编排。",
     }
     body += heading("reference", "参考索引")
     ref_items = "".join(f'<li>{link(k)}：{h(ref_desc[k])}</li>' for k in REFERENCE)
     body += f'<ul class="doc-list">{ref_items}</ul>'
+
+    vendor_sec = next((s for s in library["labs"] if s["id"] == "vendor-courses"), None)
+    if vendor_sec:
+        body += heading("vendor-courses", vendor_sec["title"])
+        body += (
+            "<p>前沿实验室维护的官方课程与实践指南总入口，作为各篇一手原始资料之外的常备速查；"
+            f'更多研究与工程博客见 {link("labs")}。</p>'
+        )
+        body += ref_table([ref_row(r) for r in vendor_sec["resources"]])
     return body
 
 
@@ -517,13 +526,19 @@ def guide_body():
     if page == "catalog":
         return catalog_page()
     if page == "books":
-        return aggregated_page(
+        body = aggregated_page(
             title,
             "自动去重汇总 32 篇收录的全部大学公开课与经典教材主入口，按 7 大领域归类。",
             agg_books,
             list_books,
             types_list=("课程", "教材"),
         )
+        if any(s["id"] == "vendor-courses" for s in library["labs"]):
+            body += (
+                '<p>前沿实验室官方课程总入口（OpenAI、Anthropic、Google）另见 '
+                f'{link("labs", "大厂官方课程与实践指南", anchor="#vendor-courses")}。</p>'
+            )
+        return body
     if page == "papers":
         return aggregated_page(
             title,
@@ -630,7 +645,7 @@ def guide_body():
         all_labs = [r for s in library["labs"] for r in s["resources"]] + list_reports
         present_types = [t for t in TYPES if any(r["type"] == t for r in all_labs)]
         body = doc_head(title, f"参考索引 · 共 {len(all_labs)} 条入口")
-        body += "<p>汇总前沿实验室研究与工程博客、论文检索与评审平台，并自动追加全站 32 篇收录的行业研究与治理报告。</p>"
+        body += "<p>汇总前沿实验室研究与工程博客、大厂官方课程与实践指南、论文检索与评审平台，并自动追加全站 32 篇收录的行业研究与治理报告。</p>"
         body += filter_bar("ref", show_area=False, types_list=present_types, show_zh=True)
         for sec in library["labs"]:
             body += '<section class="filter-group">'
